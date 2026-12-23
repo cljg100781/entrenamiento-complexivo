@@ -587,7 +587,7 @@ function examView(){
   app().innerHTML=`<header class="top"><button class="ic" onclick="exitExam()" aria-label="Salir">✕</button><div class="mid"><div class="kicker">${esc(EX.title)}</div><b>Pregunta ${EX.idx+1} de ${EX.ids.length}</b></div><div id="timer" class="timer ${EX.dur&&remaining()<600000?"low":""}">${EX.dur?fmt(remaining()):answered()+"/"+EX.ids.length}</div></header>
   <div class="prog"><i style="width:${answered()/EX.ids.length*100}%"></i></div>
   <main class="wrap">
-   <div class="chips"><span class="chip">${esc(AREAS[q.a]?.n)}</span>${q.s?`<span class="chip">${esc(q.s)}</span>`:""}${q.t?`<span class="chip">${esc(q.t)}</span>`:""}${TTS?`<button class="spk" onclick="speakQ()">🔊 Escuchar</button>`:""}</div>
+   <div class="chips"><span class="chip">${esc(AREAS[q.a]?.n)}</span>${EX.fb&&q.s?`<span class="chip">${esc(q.s)}</span>`:""}${EX.fb&&q.t?`<span class="chip">${esc(q.t)}</span>`:""}${TTS?`<button class="spk" onclick="speakQ()">🔊 Escuchar</button>`:""}</div>
    <div class="card"><p class="stem">${esc(q.q)}</p>
    ${p.map((oi,k)=>{let c="opt";if(a===oi)c+=" sel";if(lock){if(oi===0)c+=" ok";else if(a===oi)c+=" bad"}return `<button class="${c}" ${lock?"disabled":""} onclick="pick(${oi})"><span class="lt">${L[k]}</span><span>${esc(q.o[oi].x)}</span></button>`}).join("")}
    </div>
