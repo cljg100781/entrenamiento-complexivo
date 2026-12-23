@@ -1,4 +1,4 @@
-# Simulador Complexivo UTE · v3.9
+# Simulador Complexivo UTE · v4.0
 
 App web instalable (PWA) que funciona sin internet y descarga paquetes de preguntas nuevos cada vez que hay conexión.
 
@@ -25,3 +25,4 @@ Para una semana nueva, agrega preguntas con identificador `SIC7-01`, `SIC8-01`, 
 
 ## Casos vivos (v3.9)
 Una pregunta con el campo `historia` (`quien`, `escenas`, `pregunta`, `gana`, `pierde`, `frase`) aparece además en «Casos vivos». Ejemplo: `banco/pack-009.json`.
+Los campos opcionales `escenaImg` y `reglaImg` (texto SVG), con `escenaAlt` y `reglaAlt`, agregan la escena y el dibujo de la regla.
