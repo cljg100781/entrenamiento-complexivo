@@ -115,7 +115,8 @@ input[type=date],input[type=text]{width:100%;font:inherit;color:inherit;backgrou
 .optrow{border:1px solid var(--line);border-radius:12px;padding:10px;margin:0 0 10px}.optrow label{display:flex;gap:8px;align-items:center;font-weight:700;font-size:14px;margin:0 0 6px}
 .optrow textarea{min-height:60px;font-family:inherit;font-size:14px}
 .pk{display:flex;justify-content:space-between;gap:8px;font-size:13.5px;padding:8px 0;border-bottom:1px solid var(--line)}.pk:last-child{border:0}
-.tile.vivo{background:#2b1d3f;color:#fff;border:0;padding:20px}
+.tile.main.ronda{background:#17694a;color:#fff}
+.caus{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .esc{font-size:18px;line-height:1.6;margin:0 0 18px;animation:ap .5s ease both}
 .esc.vieja{opacity:.62;animation:none}
 @keyframes ap{from{opacity:0;transform:translateY(8px)}}
@@ -166,8 +167,8 @@ const EMB=[{"id": "pack-001", "titulo": "Paquete 1 · 42 preguntas (octubre 2026
 
 const AREAS={1:{n:"Constitucional, DD. HH. y Administrativo",k:10},2:{n:"Penal y Procesal Penal",k:13},3:{n:"Procesal y Métodos Alternativos",k:7},4:{n:"Civil (cuatro componentes)",k:12},5:{n:"Int. Privado, Mercantil, Tributario y Laboral",k:8}};
 const SIM_N=50, SIM_MIN=120, L="ABCD";
-const APP_VERSION="4.0";
-const K={exam:"cx_exam",hist:"cx_hist",errs:"cx_errs",custom:"cx_custom",last:"cx_last",remote:"cx_remote",packs:"cx_packs",sync:"cx_sync",src:"cx_src",lvl:"cx_lvl",qs:"cx_qs",srs:"cx_srs",streak:"cx_streak",daily:"cx_daily",plan:"cx_plan",bk:"cx_bk",arts:"cx_arts",mast:"cx_mast",anc:"cx_ancla",casos:"cx_casos"};
+const APP_VERSION="4.1";
+const K={exam:"cx_exam",hist:"cx_hist",errs:"cx_errs",custom:"cx_custom",last:"cx_last",remote:"cx_remote",packs:"cx_packs",sync:"cx_sync",src:"cx_src",lvl:"cx_lvl",qs:"cx_qs",srs:"cx_srs",streak:"cx_streak",daily:"cx_daily",plan:"cx_plan",bk:"cx_bk",arts:"cx_arts",mast:"cx_mast",anc:"cx_ancla",casos:"cx_casos",cau:"cx_causas"};
 /* Dirección del banco en línea. Si la app se abre desde un sitio web (GitHub Pages), usa ./banco/manifest.json del mismo sitio.
    Si se abre como archivo local, usa la dirección guardada en Banco › Actualización en línea (o DEFAULT_SRC). */
 const DEFAULT_SRC="";
@@ -379,7 +380,8 @@ function home(){
   ${sv&&!sv.done?`<div class="card warnc"><b>Tienes una evaluación en curso</b><p>${esc(sv.title)} · ${Object.keys(sv.ans).length}/${sv.ids.length} respondidas${sv.dur?" · el tiempo sigue corriendo":""}</p><div class="row"><button class="btn pri" onclick="resume()">Continuar</button><button class="btn" onclick="discard()">Descartar</button></div></div>`:""}
   ${planCard()}
   <button class="tile main" onclick="startSim()"><span class="tt">Simulacro completo</span><span class="ds">${SIM_N} preguntas · ${fmt(LEVELS[globalLv()].min*60000)} · nivel ${LEVELS[globalLv()].n} · distribución oficial</span></button>
-  <button class="tile vivo" onclick="casosView()"><span class="tt">Casos vivos</span><span class="ds">${casosSummary()}</span></button>
+  <button class="tile main ronda" onclick="startRonda()"><span class="tt">Ronda de examen</span><span class="ds">10 preguntas · 24 minutos · como el examen, en pequeño</span></button>
+  <button class="tile" onclick="casosView()"><span class="tt">Casos vivos</span><span class="ds">${casosSummary()}</span></button>
   <button class="tile" onclick="seminarView()"><span class="tt">Seminario de Integración Curricular</span><span class="ds">${semSummary()}</span></button>
   <div class="grid2">
    <button class="tile" onclick="startDaily()"><span class="tt">Sesión del día</span><span class="ds">${dailyDone()?"✓ Hecha hoy · puedes repetirla":DAILY_N+" preguntas a tu medida"}</span></button>
@@ -503,10 +505,36 @@ function newExam(mode,title,ids,dur,fb){
   EX={mode,title,ids,perm:Object.fromEntries(ids.map(id=>[id,shuffle([0,1,2,3])])),ans:{},flag:{},idx:0,start:Date.now(),dur,fb,done:false};
   saveEx();go(0,true);
 }
+/* Reparto por componentes: evita simulacros sin Bienes o sin Derechos Humanos. Las cuotas internas son un criterio de estudio, no una regla oficial. */
+const COMP={1:[[/Constitucional/,4],[/Derechos Humanos/,2],[/Administrativo/,4]],4:[[/Familia/,3],[/Sucesiones/,3],[/Bienes/,3],[/Obligaciones/,3]]};
+function pickArea(pool,a,k,lv){
+  if(!COMP[a])return pickAdaptive(pool,k,lv);
+  const slots=shuffle(COMP[a].flatMap(([re,n],i)=>Array(n).fill(i))).slice(0,k);let out=[];
+  COMP[a].forEach(([re],i)=>{const n=slots.filter(x=>x===i).length;if(n)out=out.concat(pickAdaptive(pool.filter(q=>re.test(q.s)&&!out.includes(q)),n,lv))});
+  if(out.length<k)out=out.concat(pickAdaptive(pool.filter(q=>!out.includes(q)),k-out.length,lv));
+  return out;
+}
+/* Ronda de examen: 10 preguntas, 24 minutos, mismas proporciones por área y sin ayudas hasta el final */
+const RONDA_N=10;
+function startRonda(){
+  if(!canStart())return;
+  const b=bank(),lv=levels(),k={},resto=[];let n=0;
+  for(const a in AREAS){const x=AREAS[a].k*RONDA_N/SIM_N;k[a]=Math.floor(x);n+=k[a];if(x>k[a])resto.push({a,r:x-k[a]})}
+  weightedPick(resto,RONDA_N-n,x=>x.r).forEach(x=>k[x.a]++);
+  let ids=[];for(const a in AREAS)ids=ids.concat(pickArea(b.filter(q=>q.a==a),+a,k[a],lv[a]).map(q=>q.id));
+  newExam("prac","Ronda de examen",shuffle(ids),ids.length*PACE,false);
+}
+/* Causa del error: distingue lo que falta estudiar de lo que falla al contestar */
+const CAUSAS=[["No sabía la regla","Falta contenido: estudia la norma antes de hacer más preguntas."],["Dudé entre dos","Compara las dos opciones y busca la palabra que las separa: casi siempre es un requisito, un plazo o un sujeto."],["Leí mal","Antes de ver las opciones, di con tus palabras qué te preguntan. Cuidado con «no», «excepto» y «siempre»."],["Confundí plazo o artículo","Haz una lista corta de plazos y repásala a diario."]];
+function causaBlock(id){const c=store.get(K.cau,{})[id];return `<div class="card" id="cau-${esc(id)}"><h3>¿Por qué fallaste?</h3><div class="caus">${CAUSAS.map((x,i)=>`<button class="btn ${c===i?"pri":""}" aria-pressed="${c===i}" onclick="setCausa('${esc(id)}',${i})">${x[0]}</button>`).join("")}</div>${c==null?"":`<p class="muted" style="margin:10px 0 0;line-height:1.5">${CAUSAS[c][1]}</p>`}</div>`}
+function setCausa(id,i){const c=store.get(K.cau,{});c[id]=i;store.set(K.cau,c);const e=document.getElementById("cau-"+id);if(e)e.outerHTML=causaBlock(id)}
+function causasCard(){const m=byId(),v=Object.entries(store.get(K.cau,{})).filter(([id])=>m[id]).map(x=>x[1]);if(!v.length)return"";
+  const r=CAUSAS.map((x,i)=>({t:x[0],c:x[1],n:v.filter(y=>y===i).length})).sort((x,y)=>y.n-x.n);
+  return `<div class="card"><h3>Por qué fallas</h3>${r.filter(x=>x.n).map(x=>`<div class="pk"><span>${x.t}</span><b>${Math.round(x.n/v.length*100)} %</b></div>`).join("")}<p style="margin:10px 0 0;line-height:1.5">${r[0].c}</p><p class="muted" style="font-size:12.5px;margin:6px 0 0">Según ${plural(v.length,"error","errores")} que clasificaste.</p></div>`}
 function startSim(){
   if(!canStart())return;
   const b=bank(),lv=levels(),g=globalLv();let ids=[],faltan=0;
-  for(const a in AREAS){const p=b.filter(q=>q.a==a);faltan+=Math.max(0,AREAS[a].k-p.length);ids=ids.concat(pickAdaptive(p,AREAS[a].k,lv[a]).map(q=>q.id))}
+  for(const a in AREAS){const p=b.filter(q=>q.a==a);faltan+=Math.max(0,AREAS[a].k-p.length);ids=ids.concat(pickArea(p,+a,AREAS[a].k,lv[a]).map(q=>q.id))}
   if(faltan&&!confirm(`El banco no alcanza para las 50 preguntas (faltan ${faltan}). Se tomará con ${ids.length} preguntas y tiempo proporcional. ¿Continuar?`))return;
   const dur=Math.round(LEVELS[g].min*60000*ids.length/SIM_N);
   newExam("sim","Simulacro · nivel "+LEVELS[g].n,shuffle(ids),dur,false);
@@ -641,7 +669,7 @@ function reviewView(f){
   const list=ex.ids.map((id,i)=>({id,i})).filter(o=>m[o.id]&&(f==="all"||ex.ans[o.id]!==0));
   app().innerHTML=`<header class="top"><button class="ic" onclick="resultsView(store.get(K.last))">‹</button><div class="mid"><div class="kicker">${esc(ex.title)}</div><b>Revisión · ${list.length} pregunta${list.length===1?"":"s"}</b></div></header>
   <main class="wrap">${list.length?list.map(({id,i})=>{const q=m[id],p=ex.perm[id],a=ex.ans[id];
-   return `<div class="chips"><span class="chip">Pregunta ${i+1}</span><span class="chip">${esc(q.s)}</span></div><div class="card"><p class="stem">${esc(q.q)}</p>${p.map((oi,k)=>{let c="opt";if(oi===0)c+=" ok";else if(a===oi)c+=" bad";return `<button class="${c}" disabled><span class="lt">${L[k]}</span><span>${esc(q.o[oi].x)}</span></button>`}).join("")}</div>${reviewBody(q,p,a)}`}).join(""):`<div class="card">¡Sin errores en esta evaluación!</div>`}
+   return `<div class="chips"><span class="chip">Pregunta ${i+1}</span><span class="chip">${esc(q.s)}</span></div><div class="card"><p class="stem">${esc(q.q)}</p>${p.map((oi,k)=>{let c="opt";if(oi===0)c+=" ok";else if(a===oi)c+=" bad";return `<button class="${c}" disabled><span class="lt">${L[k]}</span><span>${esc(q.o[oi].x)}</span></button>`}).join("")}</div>${a!==0?causaBlock(id):""}${reviewBody(q,p,a)}`}).join(""):`<div class="card">¡Sin errores en esta evaluación!</div>`}
   <button class="btn" style="width:100%" onclick="home()">Volver al inicio</button></main>`;
   window.scrollTo(0,0);
 }
@@ -664,7 +692,7 @@ function historyView(){
   </main>`;
 }
 function resetLv(){if(confirm(`¿Reiniciar los niveles de dificultad? Todas las áreas volverán a ${LEVELS[START_LV].n}.`)){store.set(K.lvl,{});historyView()}}
-function clearHist(){if(confirm("¿Borrar todo el historial, el repaso espaciado, la racha y las estadísticas por tema? Te recomendamos hacer un respaldo antes.")){store.set(K.hist,[]);store.set(K.errs,[]);store.set(K.srs,{});store.set(K.qs,{});store.set(K.streak,null);store.set(K.daily,null);store.set(K.mast,0);store.set(K.casos,{});store.set(K.last,null);historyView()}}
+function clearHist(){if(confirm("¿Borrar todo el historial, el repaso espaciado, la racha y las estadísticas por tema? Te recomendamos hacer un respaldo antes.")){store.set(K.hist,[]);store.set(K.errs,[]);store.set(K.srs,{});store.set(K.qs,{});store.set(K.streak,null);store.set(K.daily,null);store.set(K.mast,0);store.set(K.casos,{});store.set(K.cau,{});store.set(K.last,null);historyView()}}
 
 /* ---------- BANCO ---------- */
 const EJEMPLO=`[
@@ -744,6 +772,7 @@ function diagView(){
   app().innerHTML=head+`<main class="wrap">
   <div class="card"><h3>Subáreas para reforzar</h3>${WEAK.length?WEAK.slice(0,6).map((w,i)=>`<div class="task"><span>${esc(w.s)}<small>${esc(AREAS[w.a].n)} · ${Math.round(w.acc*100)} % en ${plural(w.n,"respuesta")}</small></span><button onclick="startWeak(${i})">Practicar</button></div>`).join(""):`<p class="muted" style="margin:0;font-size:14px">Ninguna subárea por debajo del 75 % con al menos dos respuestas. ¡Bien!</p>`}</div>
   ${weakTem.length?`<div class="card"><h3>Temas puntuales que fallas</h3>${weakTem.map(x=>`<div class="pk"><span>${esc(x.t)}<br><small class="muted">${esc(x.s)}</small></span><b style="color:var(--bad)">${x.ok}/${x.n}</b></div>`).join("")}</div>`:""}
+  ${causasCard()}
   ${tn?`<div class="card"><h3>Ritmo general</h3><p class="muted" style="font-size:14px;margin:0">Promedio de <b>${mmss(tms/tn)}</b> por pregunta en ${plural(tn,"respuesta")} cronometrada${tn===1?"":"s"} · objetivo ${mmss(PACE)}.</p></div>`:""}
   ${Object.entries(AREAS).map(([a,v])=>{const rows=Object.entries(sub).filter(([k])=>k.split("|")[0]==a).map(([k,x])=>Object.assign({s:k.split("|")[1]},x)).sort((x,y)=>x.ok/x.n-y.ok/y.n);if(!rows.length)return"";
     return `<div class="card"><h3>${esc(v.n)}</h3>${rows.map(x=>`<div class="sub2"><span>${esc(x.s)}</span><small>${x.ok}/${x.n}${x.c?" · "+mmss(x.ms/x.c):""}</small></div><div class="track ${trackCls(x.ok/x.n)}"><i style="width:${x.ok/x.n*100}%"></i></div>`).join("")}</div>`}).join("")}
