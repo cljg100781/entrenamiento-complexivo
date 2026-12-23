@@ -1,0 +1,361 @@
+{
+ "id": "pack-009",
+ "titulo": "Paquete 9 · 8 casos vivos de Bienes",
+ "bibliografia": {
+  "CC": "Congreso Nacional del Ecuador. (2005). Código Civil (Codificación 2005-010). Registro Oficial Suplemento 46, 24 de junio de 2005. Texto consultado con última reforma de 26 de noviembre de 2025. https://www.rmpplayas.gob.ec/wp-content/uploads/2026/01/C-CIVIL-05-01-2026.pdf"
+ },
+ "preguntas": [
+  {
+   "id": "CV-BIE-01",
+   "area": 4,
+   "dificultad": 3,
+   "subarea": "Bienes",
+   "tema": "Prescripción extraordinaria contra título inscrito",
+   "resultado": "Resuelve un caso real de prescripción extraordinaria contra título inscrito y sostiene la respuesta ante el cliente.",
+   "demanda": "Aplicar",
+   "enunciado": "Una persona posee un lote como dueña desde hace veintidós años, de forma pública, pacífica e ininterrumpida y sin título. Aparece el titular inscrito y le exige salir. ¿Qué defensa corresponde?",
+   "opciones": [
+    {
+     "texto": "Alegar la prescripción extraordinaria, aun contra el título inscrito.",
+     "justificacion": "Correcta. La prescripción extraordinaria procede contra título inscrito y no exige título, sino posesión material (art. 2410 del Código Civil). Requiere quince años (art. 2411 del Código Civil) y ella tiene veintidós."
+    },
+    {
+     "texto": "Negociar la salida, porque sin justo título no puede adquirir la casa.",
+     "justificacion": "Incorrecta. El justo título importa en la prescripción ordinaria; en la extraordinaria no es necesario título alguno (art. 2410 del Código Civil)."
+    },
+    {
+     "texto": "Resignarse, porque el título inscrito vence siempre a la posesión.",
+     "justificacion": "Incorrecta. La ley admite la prescripción extraordinaria contra un título inscrito (art. 2410 del Código Civil)."
+    },
+    {
+     "texto": "Esperar, porque el juez declarará de oficio la prescripción.",
+     "justificacion": "Incorrecta. Quien quiera aprovecharse de la prescripción debe alegarla; el juez no puede declararla de oficio (art. 2393 del Código Civil)."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CC"
+   ],
+   "historia": {
+    "quien": "Carmela, 71 años",
+    "escenas": [
+     "Doña Carmela llega con las manos manchadas de cemento viejo. «Hace veintidós años este lote era un basurero. Yo cargué cada bloque. Aquí velé a mi marido».",
+     "Ayer llegó un hombre con una escritura inscrita a su nombre. Nunca lo había visto. Le dio treinta días para salir.",
+     "Durante esos veintidós años nadie le reclamó nada, ella no pagó arriendo a nadie y todo el barrio la conoce como la dueña. Te mira: «¿Me van a sacar de mi casa?»"
+    ],
+    "pregunta": "¿Qué le respondes a Carmela?",
+    "gana": "Meses después, Carmela inscribe la sentencia a su nombre. No dice nada. Saca una llave oxidada, la besa y te la pone en la mano un segundo, para que la sientas.",
+    "pierde": "Carmela te creyó. Semanas después empacó su vida en cajas de fideos y entregó la casa. Tenía veintidós años de posesión y la ley de su lado; lo único que le faltó fue que su abogado lo supiera.",
+    "frase": "Quince años de dueña vencen a una escritura, pero hay que alegarlos."
+   }
+  },
+  {
+   "id": "CV-BIE-02",
+   "area": 4,
+   "dificultad": 3,
+   "subarea": "Bienes",
+   "tema": "Mera tenencia",
+   "resultado": "Resuelve un caso real de mera tenencia y sostiene la respuesta ante el cliente.",
+   "demanda": "Aplicar",
+   "enunciado": "Un cuidador ocupó una quinta durante treinta años recibiendo un sueldo mensual de los propietarios. Quiere demandar la prescripción extraordinaria. ¿Prospera?",
+   "opciones": [
+    {
+     "texto": "No prospera: cuidó la quinta en nombre del dueño, como mero tenedor.",
+     "justificacion": "Correcta. La mera tenencia se ejerce en lugar o a nombre del dueño (art. 729 del Código Civil) y el simple lapso de tiempo no la convierte en posesión (art. 731 del Código Civil). Cobrar como cuidador es reconocer dominio ajeno."
+    },
+    {
+     "texto": "Prospera: treinta años superan con holgura los quince que exige la ley.",
+     "justificacion": "Incorrecta. El tiempo solo cuenta si hay posesión, es decir, tenencia con ánimo de señor o dueño (art. 715 del Código Civil)."
+    },
+    {
+     "texto": "Prospera: con los años, la mera tenencia se transforma en posesión.",
+     "justificacion": "Incorrecta. El simple lapso de tiempo no muda la mera tenencia en posesión (art. 731 del Código Civil)."
+    },
+    {
+     "texto": "No prospera: antes debía inscribir un título de posesión a su favor.",
+     "justificacion": "Incorrecta. La prescripción extraordinaria no exige título (art. 2410 del Código Civil); lo que falta aquí es la posesión."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CC"
+   ],
+   "historia": {
+    "quien": "Segundo, 68 años",
+    "escenas": [
+     "Don Segundo cuidó treinta años la quinta de una familia que vive en Guayaquil. Plantó los aguacates. Enterró ahí a tres perros.",
+     "Cada mes, sin falta, los dueños le depositaron su sueldo de cuidador. El mes pasado murió el patrón y los hijos van a vender.",
+     "«Un primo me dijo que con quince años la tierra ya es mía. Tengo dos mil dólares ahorrados para el juicio. ¿Empezamos?»"
+    ],
+    "pregunta": "¿Qué le dices, aunque duela?",
+    "gana": "Se queda callado un rato largo. «Usted es el primero que no me quiso cobrar por una mentira». Guarda los dos mil dólares y te pide que revisen, eso sí, lo que le deben por su trabajo.",
+    "pierde": "Con ese consejo terminó en juicio. En la audiencia mostraron treinta años de depósitos con la palabra «cuidador». Segundo perdió el juicio y los dos mil dólares que eran su vejez. Te dio la mano igual, y eso fue lo peor.",
+    "frase": "Quien cuida por otro no posee, aunque pasen treinta años."
+   }
+  },
+  {
+   "id": "CV-BIE-03",
+   "area": 4,
+   "dificultad": 3,
+   "subarea": "Bienes",
+   "tema": "Tradición de inmuebles e inscripción",
+   "resultado": "Resuelve un caso real de tradición de inmuebles e inscripción y sostiene la respuesta ante el cliente.",
+   "demanda": "Aplicar",
+   "enunciado": "Una pareja compra y paga un departamento por escritura pública, pero no la inscribe ni recibe el inmueble. Después el vendedor lo vende a un tercero de buena fe, que inscribe su título de inmediato. ¿Quién es el dueño?",
+   "opciones": [
+    {
+     "texto": "Del tercero, porque fue quien inscribió su título en el Registro.",
+     "justificacion": "Correcta. La tradición del dominio de bienes raíces se efectúa por la inscripción del título en el Registro de la Propiedad (art. 702 del Código Civil). La pareja tenía título, pero le faltó el modo; conserva acciones contra el vendedor."
+    },
+    {
+     "texto": "De la pareja, porque su escritura pública es anterior a la del tercero.",
+     "justificacion": "Incorrecta. El título más antiguo prevalece solo si a ninguno se le ha hecho la entrega (art. 1757 del Código Civil); aquí hubo tradición por inscripción a favor del tercero."
+    },
+    {
+     "texto": "De la pareja, porque ya había pagado la totalidad del precio pactado.",
+     "justificacion": "Incorrecta. Pagar el precio cumple la obligación del comprador, pero no transfiere el dominio (art. 702 del Código Civil)."
+    },
+    {
+     "texto": "De nadie, porque vender dos veces la misma cosa anula ambas ventas.",
+     "justificacion": "Incorrecta. La ley no anula las dos ventas: fija a quién se prefiere (art. 1757 del Código Civil)."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CC"
+   ],
+   "historia": {
+    "quien": "Andrés y Lucía, 29 años",
+    "escenas": [
+     "Andrés y Lucía ahorraron seis años sin vacaciones. En marzo firmaron la escritura de su primer departamento y pagaron todo. Subieron la foto brindando.",
+     "Les entregarían las llaves en junio. La escritura quedó en un cajón: «lo del Registro lo hacemos después, son trámites».",
+     "En abril el vendedor firmó otra escritura del mismo departamento con un tercero, que la inscribió al día siguiente. Lucía tiene cuatro meses de embarazo. «Nosotros compramos primero. Es nuestro, ¿verdad?»"
+    ],
+    "pregunta": "¿De quién es el departamento?",
+    "gana": "Les dices la verdad antes que nadie y ese mismo día arman la demanda contra el vendedor por el dinero y los perjuicios. Lucía pega un papel en la nevera: «Firmar no es ser dueño».",
+    "pierde": "Les aseguraste que era suyo y dejaron pasar meses sin ir contra el vendedor. Cuando por fin demandaron, él ya no tenía nada a su nombre. La cuna sigue en su caja, en casa de los suegros.",
+    "frase": "La escritura te da el derecho a la casa; la inscripción te da la casa."
+   }
+  },
+  {
+   "id": "CV-BIE-04",
+   "area": 4,
+   "dificultad": 3,
+   "subarea": "Bienes",
+   "tema": "Usufructo y venta de la nuda propiedad",
+   "resultado": "Resuelve un caso real de usufructo y venta de la nuda propiedad y sostiene la respuesta ante el cliente.",
+   "demanda": "Aplicar",
+   "enunciado": "Una madre tiene el usufructo vitalicio inscrito de una casa cuya nuda propiedad es de su hijo. El hijo la vende y el comprador exige que ella la desocupe. ¿Qué corresponde?",
+   "opciones": [
+    {
+     "texto": "Puede quedarse: el comprador recibió la casa con la carga del usufructo.",
+     "justificacion": "Correcta. Si el propietario transfiere la propiedad, lo hace con la carga del usufructo constituido en ella, aunque no lo exprese (art. 793 del Código Civil)."
+    },
+    {
+     "texto": "Debe salir: al venderse la casa, el usufructo quedó extinguido.",
+     "justificacion": "Incorrecta. La venta de la nuda propiedad no figura entre las causas de extinción del usufructo (art. 820 del Código Civil)."
+    },
+    {
+     "texto": "Debe salir: el comprador nunca aceptó el usufructo en su contrato.",
+     "justificacion": "Incorrecta. La carga acompaña a la propiedad aunque el contrato no la mencione (art. 793 del Código Civil)."
+    },
+    {
+     "texto": "Puede quedarse: la venta es nula porque ella no la autorizó.",
+     "justificacion": "Incorrecta. La nuda propiedad puede transferirse por acto entre vivos (art. 787 del Código Civil); la venta vale, pero no toca el usufructo."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CC"
+   ],
+   "historia": {
+    "quien": "Elvira, 80 años",
+    "escenas": [
+     "Elvira le donó la casa a su único hijo y se reservó el usufructo vitalicio, inscrito en el Registro. «Es para que no pelee papeles cuando yo falte».",
+     "El hijo la vendió sin contarle. Se enteró cuando un desconocido entró a medir la cocina.",
+     "«Señora, yo compré esta casa. Tiene hasta fin de mes». Elvira no está enojada por la casa. Pregunta bajito: «¿Mi hijo me vendió a mí también?»"
+    ],
+    "pregunta": "¿Tiene que irse Elvira?",
+    "gana": "El comprador lee el artículo, dobla el papel y pide disculpas. Elvira pone la cafetera. Todavía le duele lo del hijo, pero esta noche duerme en su cama.",
+    "pierde": "Con esa respuesta Elvira no tuvo cómo defenderse y se fue a un cuarto prestado. Tenía inscrito el derecho a morir en su casa y nadie se lo leyó. La cafetera se quedó en la cocina.",
+    "frase": "Quien compra la casa compra también al usufructuario que vive en ella."
+   }
+  },
+  {
+   "id": "CV-BIE-05",
+   "area": 4,
+   "dificultad": 4,
+   "subarea": "Bienes",
+   "tema": "Servidumbre de tránsito",
+   "resultado": "Resuelve un caso real de servidumbre de tránsito y sostiene la respuesta ante el cliente.",
+   "demanda": "Aplicar",
+   "enunciado": "Un predio sin comunicación con el camino público usó por décadas el paso del vecino, sin título. El nuevo dueño lo cierra. ¿Qué puede hacer el propietario del predio encerrado?",
+   "opciones": [
+    {
+     "texto": "Exigir la servidumbre de tránsito, pagando el terreno y los perjuicios.",
+     "justificacion": "Correcta. El dueño de un predio sin comunicación con el camino público puede imponer la servidumbre de tránsito a los predios interpuestos, pagando el valor del terreno necesario y resarciendo todo otro perjuicio (art. 883 del Código Civil)."
+    },
+    {
+     "texto": "Exigir el paso gratuito, porque su finca no tiene ninguna otra salida.",
+     "justificacion": "Incorrecta. El encierro da derecho al paso, pero con pago del terreno y de los perjuicios (art. 883 del Código Civil)."
+    },
+    {
+     "texto": "Abrir el paso, porque décadas de uso ya le dieron la servidumbre.",
+     "justificacion": "Incorrecta. Las servidumbres discontinuas, como la de tránsito, solo se adquieren por título; ni el goce inmemorial basta (art. 926 del Código Civil)."
+    },
+    {
+     "texto": "Buscar un acuerdo, porque sin consentimiento del vecino no hay paso.",
+     "justificacion": "Incorrecta. Un acuerdo es deseable, pero la ley permite imponer esta servidumbre aunque el vecino no quiera (art. 883 del Código Civil)."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CC"
+   ],
+   "historia": {
+    "quien": "Manuel, agricultor",
+    "escenas": [
+     "La finca de Manuel no toca ningún camino público. Desde siempre salían por el lindero del vecino, de palabra, porque los abuelos eran compadres.",
+     "El vecino vendió. El nuevo dueño puso candado. Ahora la hija de Manuel, de nueve años, cruza la quebrada para ir a la escuela, y la leche se daña antes de salir.",
+     "Manuel ya compró una cizalla. La deja sobre tu escritorio. «Doctor, dígame que tengo derecho o yo abro ese candado hoy»."
+    ],
+    "pregunta": "¿Qué le aconsejas?",
+    "gana": "Se lleva la cizalla de vuelta, sin usar. Al fijarse el paso, paga lo justo. El primer lunes, la niña llega a la escuela con los zapatos secos y te manda un dibujo: un camino, y tú al lado.",
+    "pierde": "Se fue confiado en lo que le dijiste y todo empeoró: más pleito, el mismo candado. La niña siguió cruzando la quebrada en pleno invierno. Había una puerta legal abierta y solo costaba pagarla.",
+    "frase": "El encerrado tiene derecho a salir, pero paga su camino."
+   }
+  },
+  {
+   "id": "CV-BIE-06",
+   "area": 4,
+   "dificultad": 4,
+   "subarea": "Bienes",
+   "tema": "Reivindicación de muebles comprados de buena fe",
+   "resultado": "Resuelve un caso real de reivindicación de muebles comprados de buena fe y sostiene la respuesta ante el cliente.",
+   "demanda": "Aplicar",
+   "enunciado": "Un joven compra de buena fe una guitarra usada en un almacén que vende instrumentos. El verdadero dueño, a quien se la robaron, la reclama. ¿Qué corresponde?",
+   "opciones": [
+    {
+     "texto": "Mateo la restituye si le reembolsan el precio y lo gastado en ella.",
+     "justificacion": "Correcta. Quien compró un mueble en feria, tienda o almacén donde se venden cosas de la misma clase no está obligado a restituirlo si no se le reembolsa lo que dio por él y lo gastado en repararlo y mejorarlo (art. 934 del Código Civil)."
+    },
+    {
+     "texto": "Mateo la restituye sin cobrar, porque la guitarra era robada.",
+     "justificacion": "Incorrecta. Ignora la protección a quien compró en un establecimiento del ramo: tiene derecho al reembolso (art. 934 del Código Civil)."
+    },
+    {
+     "texto": "Mateo la conserva, porque la buena fe lo hizo dueño al comprarla.",
+     "justificacion": "Incorrecta. La venta de cosa ajena vale, pero sin perjuicio de los derechos del dueño (art. 1754 del Código Civil)."
+    },
+    {
+     "texto": "Mateo la conserva, porque los bienes muebles no se reivindican.",
+     "justificacion": "Incorrecta. Las cosas corporales muebles también pueden reivindicarse; el art. 934 del Código Civil solo condiciona la restitución al reembolso."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CC"
+   ],
+   "historia": {
+    "quien": "Mateo, 19 años",
+    "escenas": [
+     "Mateo trabajó todo un verano para comprarse una guitarra usada en un almacén de instrumentos. Factura, garantía, todo en regla.",
+     "Después de su primera presentación, un hombre se acerca temblando. Le muestra el número de serie y una foto: es la guitarra de su hermano fallecido. Se la robaron.",
+     "Los dos dicen la verdad. Los dos la quieren. Te miran a ti."
+    ],
+    "pregunta": "¿Qué pasa con la guitarra?",
+    "gana": "El hombre paga sin regatear y abraza el estuche. En la puerta se detiene y le dice a Mateo: «Toque una más, antes de que me la lleve». Mateo toca.",
+    "pierde": "Con tu respuesta, uno de los dos salió pisoteado sin necesidad: o el chico perdió su verano o el hombre perdió otra vez a su hermano. La ley ya había pensado en ambos.",
+    "frase": "Compraste en tienda y de buena fe: devuelves, pero te devuelven."
+   }
+  },
+  {
+   "id": "CV-BIE-07",
+   "area": 4,
+   "dificultad": 4,
+   "subarea": "Bienes",
+   "tema": "Accesión: construir en terreno ajeno con conocimiento del dueño",
+   "resultado": "Resuelve un caso real de accesión: construir en terreno ajeno con conocimiento del dueño y sostiene la respuesta ante el cliente.",
+   "demanda": "Aplicar",
+   "enunciado": "Una pareja edifica su casa en terreno ajeno durante cinco años, a vista y con aprobación del dueño. Luego él quiere recobrar el terreno. ¿Qué exige el Código Civil?",
+   "opciones": [
+    {
+     "texto": "Recobrar el terreno, pero pagando antes el valor de la casa.",
+     "justificacion": "Correcta. Si se edificó a ciencia y paciencia del dueño del terreno, este debe pagar el valor del edificio para recobrarlo (art. 685, inciso segundo, del Código Civil)."
+    },
+    {
+     "texto": "Recobrarlo sin pagar, porque quien es dueño del suelo lo es de todo.",
+     "justificacion": "Incorrecta. La accesión no autoriza a enriquecerse: si sabía y consintió, debe pagar el valor de lo edificado (art. 685 del Código Civil)."
+    },
+    {
+     "texto": "Obligar a la pareja a comprarle el terreno por su justo precio.",
+     "justificacion": "Incorrecta. Esa opción se prevé para cuando se edificó sin conocimiento del dueño (art. 685, inciso primero, del Código Civil)."
+    },
+    {
+     "texto": "Nada, porque el terreno pasó a la pareja al terminar la casa.",
+     "justificacion": "Incorrecta. Edificar en suelo ajeno no transfiere el dominio del suelo (art. 685 del Código Civil)."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CC"
+   ],
+   "historia": {
+    "quien": "Paola, 34 años",
+    "escenas": [
+     "«Construyan ahí nomás, mijos, si eso va a ser de ustedes». Lo dijo el suegro de Paola, en un almuerzo. Nadie firmó nada.",
+     "Durante cinco años levantaron la casa. Él les llevaba café a los albañiles y opinaba sobre el color de las ventanas.",
+     "Después de una pelea familiar llegó la carta: el terreno es suyo y quiere que se vayan. Paola te muestra una carpeta con cada factura. «Aquí están nuestros veintes»."
+    ],
+    "pregunta": "¿Qué puede hacer el suegro?",
+    "gana": "El suegro lee «a ciencia y paciencia» y recuerda el café. Se quedan en silencio los tres. No se arregla la familia ese día, pero nadie pierde cinco años de vida.",
+    "pierde": "Paola confió en ti y se quedó sin la defensa que sí tenía. La carpeta de facturas, sus veintes enteros, valía dinero ante un juez. Nadie le dijo que el café del suegro era su mejor prueba.",
+    "frase": "Si te vio construir y calló, para recobrar paga."
+   }
+  },
+  {
+   "id": "CV-BIE-08",
+   "area": 4,
+   "dificultad": 4,
+   "subarea": "Bienes",
+   "tema": "Despojo violento",
+   "resultado": "Resuelve un caso real de despojo violento y sostiene la respuesta ante el cliente.",
+   "demanda": "Aplicar",
+   "enunciado": "Un arrendador despoja con violencia a su inquilina, que debe un mes, cambiando la cerradura. Sostiene que, por no ser dueña ni poseedora, ella no puede reclamar. ¿Qué corresponde?",
+   "opciones": [
+    {
+     "texto": "No: puede pedir que todo vuelva a su estado anterior por el despojo.",
+     "justificacion": "Correcta. Quien fue despojado violentamente, sea de la posesión o de la mera tenencia, puede pedir que se restablezcan las cosas a su estado anterior, y le basta probar el despojo violento (art. 972 del Código Civil). El derecho prescribe en seis meses."
+    },
+    {
+     "texto": "Sí: una inquilina es mera tenedora y no tiene acción por despojo.",
+     "justificacion": "Incorrecta. El art. 972 del Código Civil protege también a la mera tenencia."
+    },
+    {
+     "texto": "No, pero ella debe probar un año completo de posesión tranquila.",
+     "justificacion": "Incorrecta. El año se exige para las acciones posesorias ordinarias (art. 962 del Código Civil); en el despojo violento basta probar el despojo (art. 972 del Código Civil)."
+    },
+    {
+     "texto": "Sí: la deuda de un mes autoriza al dueño a recuperar el inmueble.",
+     "justificacion": "Incorrecta. La deuda se cobra por la vía legal; no autoriza la fuerza ni impide pedir el restablecimiento (art. 972 del Código Civil)."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CC"
+   ],
+   "historia": {
+    "quien": "Inés, 26 años",
+    "escenas": [
+     "Inés llega del turno de noche a las seis de la mañana. Su llave no entra. Cambiaron la chapa.",
+     "Sus cosas están en fundas de basura en la vereda. El arrendador, desde la ventana: «Me debes un mes. Reclama a quien quieras, tú aquí no eres dueña de nada». Dos hombres la habían amenazado el día anterior.",
+     "Dentro quedó la medicina de su mamá. Inés te llama desde la vereda, con frío. «¿Tiene razón? ¿No puedo hacer nada?»"
+    ],
+    "pregunta": "¿Tiene razón el arrendador?",
+    "gana": "Presentas la acción con las fotos de las fundas y dos vecinos como testigos. El día que la chapa vuelve a girar, Inés entra corriendo a la refrigeradora. La medicina. Después sí, llora.",
+    "pierde": "Le dijiste algo que la dejó sin salida y ella durmió esa semana en una sala de espera. Tenía seis meses para reclamar y una sola cosa que probar. Nadie se lo dijo.",
+    "frase": "Al que sacan a la fuerza la ley lo devuelve, sea dueño o no."
+   }
+  }
+ ]
+}
