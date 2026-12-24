@@ -33,6 +33,57 @@
    ],
    "dur": 140,
    "fecha": "2026-12-24"
+  },
+  {
+   "id": "2026-12-24-1-usufructo",
+   "tema": "El usufructo",
+   "area": 4,
+   "sub": "Bienes",
+   "bloques": [
+    "Qué es",
+    "Dos derechos sobre una cosa",
+    "Cómo se constituye",
+    "Lo que está prohibido",
+    "Quién paga qué",
+    "Cómo termina",
+    "Repaso"
+   ],
+   "dur": 134,
+   "fecha": "2026-12-24"
+  },
+  {
+   "id": "2026-12-24-2-procedimiento-abreviado",
+   "tema": "Procedimiento abreviado",
+   "area": 2,
+   "sub": "Derecho Procesal Penal",
+   "bloques": [
+    "Qué es",
+    "Cuándo cabe",
+    "Requisitos del acuerdo",
+    "La pena",
+    "El trámite",
+    "Ojo en el examen",
+    "Repaso"
+   ],
+   "dur": 122,
+   "fecha": "2026-12-24"
+  },
+  {
+   "id": "2026-12-24-3-legitimas-y-mejoras",
+   "tema": "Legítimas y mejoras",
+   "area": 4,
+   "sub": "Sucesiones",
+   "bloques": [
+    "La idea central",
+    "Quiénes son legitimarios",
+    "Con hijos: cuatro cuartas",
+    "Sin hijos, pero con padres",
+    "La cuarta de mejoras",
+    "Ojo en el examen",
+    "Repaso"
+   ],
+   "dur": 115,
+   "fecha": "2026-12-24"
   }
  ]
 }
