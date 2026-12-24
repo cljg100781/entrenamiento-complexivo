@@ -3,9 +3,9 @@ import json,sys,glob,re,random,datetime,os
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..')
 h=open(R+'/index.html',encoding='utf-8').read()
 def g(n):return json.JSONDecoder().raw_decode(h,re.search(r'const '+n+r'=',h).end())[0]
-B=[dict(id=x['id'],area=x['a'],sub=x['s'],q=x['q'],o=[list(o) for o in x['o']],r=x.get('r')) for x in g('Q')]
+B=[dict(id=x['id'],area=x['a'],sub=x['s'],tema=x.get('t'),q=x['q'],o=[list(o) for o in x['o']],r=x.get('r')) for x in g('Q')]
 for f in sorted(glob.glob(R+'/banco/pack-*.json')):
-    for x in json.load(open(f,encoding='utf-8'))['preguntas']:B.append(dict(id=x['id'],area=x['area'],sub=x['subarea'],q=x['enunciado'],o=[[o['texto'],o['justificacion']] for o in x['opciones']],r=x.get('referencias')))
+    for x in json.load(open(f,encoding='utf-8'))['preguntas']:B.append(dict(id=x['id'],area=x['area'],sub=x['subarea'],tema=x.get('tema'),q=x['enunciado'],o=[[o['texto'],o['justificacion']] for o in x['opciones']],r=x.get('referencias')))
 d=(datetime.date.fromisoformat(sys.argv[1])-datetime.date(2026,12,24)).days
 G={1:['Constitucional','Administrativo','Derechos Humanos'],2:[''],3:[''],4:['Bienes','Obligaciones','Sucesiones','Familia'],5:['Laboral','Mercantil','Tributario','Internacional']}
 for a,l in G.items():
