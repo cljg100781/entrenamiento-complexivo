@@ -6,7 +6,7 @@ def caja(x,y,w,h,s,at,c='#e5f4eb',tc=INK,z=13,fx='pop'):
 esc=lambda x,y,k,c:G(x,y,k,P('M0 -46C16 -38 30 -36 40 -36C40 0 28 26 0 42C-28 26 -40 0 -40 -36C-30 -36 -16 -38 0 -46Z',c,'#fff',4))
 def hito(x,a,arriba,abajo,c=OK):return E_(C(x,96,13,c)+T(x,70,arriba,14,c)+''.join(T(x,128+i*15,q,11.5) for i,q in enumerate(abajo.split('|'))),a,'pop',0,x,96)
 D=[]
-D.append(dict(id='1-accion-de-proteccion',area='Constitucional',tema='La acción de protección',bloques=[
+D.append(dict(id='1-accion-de-proteccion',area='Constitucional',sub='Derecho Constitucional',tema='La acción de protección',bloques=[
  dict(titulo='Qué es',fondo='#cfe3f2',dib=[E_(ground('#8aa86a')),E_(esc(170,92,1.55,'#1e3a63'),0,'pop',0,170,92),E_(person(170,152,1,'#e8b330','#2b2320',1,1),0,'pop',.8,170,150),caja(10,40,96,34,'Constitución',.35,'#fff',INK,12.5),caja(234,40,96,34,'Tratados',.7,'#fff',INK,12.5),caja(10,150,88,28,'hábeas corpus',1.3,'#dfe5ee','#5a6270',11),caja(242,150,88,28,'hábeas data',1.55,'#dfe5ee','#5a6270',11)],
   puntos=[('Protege de forma directa y eficaz los derechos constitucionales','La acción de protección es la garantía que ampara, de forma directa y eficaz, los derechos reconocidos en la Constitución y en los tratados de derechos humanos.'),
           ('Actúa donde no hay otra garantía específica','Se usa cuando el caso no tiene otra garantía específica. Por ejemplo, para la libertad existe el hábeas corpus, y para los datos personales, el hábeas data.','Constitución, art. 88 · Ley de Garantías, art. 39')]),
@@ -39,7 +39,7 @@ D.append(dict(id='1-accion-de-proteccion',area='Constitucional',tema='La acción
           ('24 horas, 3 días, 48 horas, 3 días hábiles','Y cuatro números: veinticuatro horas, tres días, cuarenta y ocho horas, y tres días hábiles para apelar.'),
           ('Dilo en voz alta sin mirar','Ahora pausa el video y dilo en voz alta, sin mirar.')])]))
 pz=lambda x,y,w,s,c,a:E_(R(x,y,w,40,c,7)+T(x+w/2,y+25,s,13,'#fff'),a,'pop',0,x+w/2,y+20)
-D.append(dict(id='2-tipos-penales',area='Penal',tema='Los tipos penales',bloques=[
+D.append(dict(id='2-tipos-penales',area='Penal',sub='Derecho Penal (parte general)',tema='Los tipos penales',bloques=[
  dict(titulo='Qué es un tipo penal',fondo='#eef1f6',dib=[E_(R(26,30,120,140,'none',12,f'stroke="{INK}" stroke-width="4" stroke-dasharray="8 6"')+t(86,24,'La ley: el molde',13)),pz(40,46,92,'quién','#1e3a63',.35),pz(40,92,92,'qué hace','#17794a',.6),pz(40,138,92,'sobre qué','#b0281f',.85),E_(arrow(152,100,190,100),1.05,'izq'),E_(person(252,160,1.4,'#7a5aa0','#2b2320',arm='out')+t(252,184,'La conducta real',13),1.1,'pop',.8,252,160)],
   puntos=[('Es la descripción de una conducta penalmente relevante','Un tipo penal es un molde. La ley describe los elementos de una conducta que le importa al Derecho Penal.','Código Orgánico Integral Penal, art. 25'),
           ('Si falta un elemento, no hay tipicidad','Tú comparas lo que pasó con ese molde. Si falta una pieza, la conducta no encaja, y no hay tipicidad.')]),

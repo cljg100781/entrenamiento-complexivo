@@ -1,0 +1,38 @@
+{
+ "clases": [
+  {
+   "id": "2026-12-24-1-accion-de-proteccion",
+   "tema": "La acción de protección",
+   "area": 1,
+   "sub": "Derecho Constitucional",
+   "bloques": [
+    "Qué es",
+    "Tres requisitos",
+    "Contra quién procede",
+    "El proceso, paso a paso",
+    "Cuándo no procede",
+    "Ojo en el examen",
+    "Repaso en veinte segundos"
+   ],
+   "dur": 170,
+   "fecha": "2026-12-24"
+  },
+  {
+   "id": "2026-12-24-2-tipos-penales",
+   "tema": "Los tipos penales",
+   "area": 2,
+   "sub": "Derecho Penal (parte general)",
+   "bloques": [
+    "Qué es un tipo penal",
+    "Las piezas objetivas",
+    "La pieza subjetiva",
+    "Acción y omisión",
+    "Otras clases que preguntan",
+    "Hurto o robo",
+    "Cómo usarlo en el examen"
+   ],
+   "dur": 140,
+   "fecha": "2026-12-24"
+  }
+ ]
+}

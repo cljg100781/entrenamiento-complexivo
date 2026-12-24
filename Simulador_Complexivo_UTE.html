@@ -127,6 +127,10 @@ input[type=date],input[type=text]{width:100%;font:inherit;color:inherit;backgrou
 .fin{border-width:2px}.fin.ok{border-color:var(--ok)}.fin.bad{border-color:var(--bad)}
 .fin p{font-size:17px;line-height:1.6;margin:0}
 .vivoq{font-size:20px;line-height:1.35;font-weight:800;margin:6px 0 14px}
+.cl{display:flex;gap:12px;align-items:center;width:100%;text-align:left;padding:10px;margin:0 0 10px}
+.cl img{width:112px;height:66px;object-fit:cover;border-radius:10px;flex:none;background:#dfe5ee}.cl span{display:block}
+.vid{display:block;width:100%;max-height:72vh;background:#0f1a2c;border-radius:14px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:0 0 12px;margin:0}.chips button{flex:none;min-height:40px}
 </style>
 </head>
 <body>
@@ -167,8 +171,8 @@ const EMB=[{"id": "pack-001", "titulo": "Paquete 1 · 42 preguntas (octubre 2026
 
 const AREAS={1:{n:"Constitucional, DD. HH. y Administrativo",k:10},2:{n:"Penal y Procesal Penal",k:13},3:{n:"Procesal y Métodos Alternativos",k:7},4:{n:"Civil (cuatro componentes)",k:12},5:{n:"Int. Privado, Mercantil, Tributario y Laboral",k:8}};
 const SIM_N=50, SIM_MIN=120, L="ABCD";
-const APP_VERSION="4.2";
-const K={exam:"cx_exam",hist:"cx_hist",errs:"cx_errs",custom:"cx_custom",last:"cx_last",remote:"cx_remote",packs:"cx_packs",sync:"cx_sync",src:"cx_src",lvl:"cx_lvl",qs:"cx_qs",srs:"cx_srs",streak:"cx_streak",daily:"cx_daily",plan:"cx_plan",bk:"cx_bk",arts:"cx_arts",mast:"cx_mast",anc:"cx_ancla",casos:"cx_casos",cau:"cx_causas"};
+const APP_VERSION="4.3";
+const K={exam:"cx_exam",hist:"cx_hist",errs:"cx_errs",custom:"cx_custom",last:"cx_last",remote:"cx_remote",packs:"cx_packs",sync:"cx_sync",src:"cx_src",lvl:"cx_lvl",qs:"cx_qs",srs:"cx_srs",streak:"cx_streak",daily:"cx_daily",plan:"cx_plan",bk:"cx_bk",arts:"cx_arts",mast:"cx_mast",anc:"cx_ancla",casos:"cx_casos",cau:"cx_causas",cls:"cx_clases",vis:"cx_vistas"};
 /* Dirección del banco en línea. Si la app se abre desde un sitio web (GitHub Pages), usa ./banco/manifest.json del mismo sitio.
    Si se abre como archivo local, usa la dirección guardada en Banco › Actualización en línea (o DEFAULT_SRC). */
 const DEFAULT_SRC="";
@@ -381,6 +385,7 @@ function home(){
   ${planCard()}
   <button class="tile main" onclick="startSim()"><span class="tt">Simulacro completo</span><span class="ds">${SIM_N} preguntas · ${fmt(LEVELS[globalLv()].min*60000)} · nivel ${LEVELS[globalLv()].n} · distribución oficial</span></button>
   <button class="tile main ronda" onclick="startRonda()"><span class="tt">Ronda de examen</span><span class="ds">10 preguntas · 24 minutos · como el examen, en pequeño</span></button>
+  <button class="tile vivo" onclick="clasesView()"><span class="tt">Clases en video</span><span class="ds">${clasesSummary()}</span></button>
   <button class="tile" onclick="casosView()"><span class="tt">Casos vivos</span><span class="ds">${casosSummary()}</span></button>
   <button class="tile" onclick="seminarView()"><span class="tt">Seminario de Integración Curricular</span><span class="ds">${semSummary()}</span></button>
   <div class="grid2">
@@ -439,6 +444,39 @@ function startSem(w,fb){
   newExam("prac",t,ids,fb?0:Math.round(ids.length*144000),fb);
 }
 
+/* ---------- CLASES EN VIDEO ----------
+   Índice en videos/clases.json (se pide a la red y se guarda la última copia). Los videos se ven en línea. */
+const CLS_WEB="https://cljg100781.github.io/entrenamiento-complexivo/videos/";
+let CLF="nuevas";
+const clsBase=()=>isWeb()?new URL("videos/",location.href).href:CLS_WEB;
+const clsOk=c=>c&&/^[\w-]+$/.test(c.id)&&AREAS[c.area]&&typeof c.tema==="string";
+function clases(){return store.get(K.cls,[]).filter(clsOk).sort((x,y)=>x.fecha<y.fecha?1:x.fecha>y.fecha?-1:x.id<y.id?-1:1)}
+async function syncClases(){
+  try{const r=await fetch(clsBase()+"clases.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)return;const d=await r.json();if(!Array.isArray(d.clases))return;
+    const antes=JSON.stringify(store.get(K.cls,[]));store.set(K.cls,d.clases);if(antes!==JSON.stringify(d.clases)){if(VIEW==="home")home();else if(VIEW==="clases")clasesView()}}catch(e){}
+}
+function clasesSummary(){const l=clases(),v=store.get(K.vis,{}),n=l.filter(c=>!v[c.id]).length;return !l.length?"Conéctate a internet para cargarlas":n?plural(n,"clase")+" por ver":"Todas vistas · "+plural(l.length,"clase")}
+function claseRow(c){const v=store.get(K.vis,{})[c.id];return `<button class="tile cl" onclick="claseView('${c.id}')"><img alt="" loading="lazy" src="${esc(clsBase()+"clases/"+c.id)}.jpg" onerror="this.style.visibility='hidden'"><span><span class="tt">${esc(c.tema)}</span><span class="ds">${esc(c.sub)} · ${mmss(c.dur*1000)}${v?" · ✓ Vista":""}</span></span></button>`}
+function clasesView(){
+  VIEW="clases";stopTick();stopSpeak();const l=clases(),v=store.get(K.vis,{}),flojas=new Set(weakTopics(2).map(w=>w.s));
+  const F=[["nuevas","Por ver"],["reforzar","Para reforzar"],["todas","Todas"],...Object.keys(AREAS).filter(a=>l.some(c=>c.area==a)).map(a=>[a,AREAS[a].n.split(",")[0].split(" (")[0]])];
+  const s=l.filter(c=>CLF==="nuevas"?!v[c.id]:CLF==="reforzar"?flojas.has(c.sub):CLF==="todas"?true:c.area==CLF);
+  const nada=!l.length?"Todavía no se cargan las clases. Conéctate a internet y vuelve a entrar.":CLF==="nuevas"?"Ya viste todas. Las nuevas aparecerán aquí.":CLF==="reforzar"?"Aún no hay clases de tus subáreas débiles, o falta que respondas más preguntas.":"No hay clases en este grupo.";
+  app().innerHTML=`<header class="top"><button class="ic" onclick="home()" aria-label="Volver">‹</button><div class="mid"><div class="kicker">Explicaciones cortas</div><b>Clases en video</b></div></header>
+  <main class="wrap"><div class="chips">${F.map(([k,n])=>`<button class="btn ${CLF===k?"pri":""}" aria-pressed="${CLF===k}" onclick="CLF='${k}';clasesView()">${esc(n)}</button>`).join("")}</div>
+  ${s.length?s.map(claseRow).join(""):`<div class="card">${nada}</div>`}</main>`;window.scrollTo(0,0);
+}
+function claseView(id){
+  const l=clases(),c=l.find(x=>x.id===id);if(!c)return clasesView();VIEW="clase";stopTick();stopSpeak();
+  const v=store.get(K.vis,{}),sig=l.find(x=>x.id!==id&&!v[x.id]),n=bank().filter(q=>q.a==c.area&&q.s===c.sub).length,u=esc(clsBase()+"clases/"+c.id);
+  app().innerHTML=`<header class="top"><button class="ic" onclick="clasesView()" aria-label="Volver a las clases">‹</button><div class="mid"><div class="kicker">${esc(c.sub)}</div><b>${esc(c.tema)}</b></div></header>
+  <main class="wrap"><video class="vid" controls playsinline preload="metadata" src="${u}.mp4" onended="claseVista('${c.id}')" ontimeupdate="if(this.duration&&this.currentTime/this.duration>.9)claseVista('${c.id}')" onerror="document.getElementById('verr').hidden=false"></video>
+  <p id="verr" class="card" hidden style="margin-top:12px">No se pudo cargar el video. Necesitas conexión a internet para verlo.</p>
+  <div class="card" style="margin-top:14px"><h3>En esta clase</h3><p style="margin:0;line-height:1.6">${(c.bloques||[]).map(esc).join(" · ")}</p></div></main>
+  <footer class="bar">${sig?`<button class="btn" onclick="claseView('${sig.id}')">Siguiente clase</button>`:""}${n?`<button class="btn pri" onclick="practicaClase('${c.id}')">Practicar este tema</button>`:""}</footer>`;window.scrollTo(0,0);
+}
+function claseVista(id){const v=store.get(K.vis,{});if(!v[id]){v[id]=Date.now();store.set(K.vis,v)}}
+function practicaClase(id){const c=clases().find(x=>x.id===id);if(c)startTopic(c.area,c.sub)}
 /* ---------- CASOS VIVOS ----------
    Preguntas con «historia»: conoces a la persona, respondes, dices cuán seguro estás y ves qué le pasó por tu consejo.
    Cuentan para estadísticas y repaso espaciado como cualquier otra. K.casos: {id:{ok,s}} · K.anc: {id:texto propio} */
@@ -786,7 +824,7 @@ function diagView(){
   let tn=0,tms=0;for(const id in QS){if(QS[id][2]){tn+=QS[id][0];tms+=QS[id][2]}}
   app().innerHTML=head+`<main class="wrap">
   <button class="btn pri" style="width:100%;margin:0 0 14px" onclick="copiarDiag()">Copiar mi diagnóstico para Claude</button>
-  <div class="card"><h3>Subáreas para reforzar</h3>${WEAK.length?WEAK.slice(0,6).map((w,i)=>`<div class="task"><span>${esc(w.s)}<small>${esc(AREAS[w.a].n)} · ${Math.round(w.acc*100)} % en ${plural(w.n,"respuesta")}</small></span><button onclick="startWeak(${i})">Practicar</button></div>`).join(""):`<p class="muted" style="margin:0;font-size:14px">Ninguna subárea por debajo del 75 % con al menos dos respuestas. ¡Bien!</p>`}</div>
+  <div class="card"><h3>Subáreas para reforzar</h3>${WEAK.length?WEAK.slice(0,6).map((w,i)=>`<div class="task"><span>${esc(w.s)}<small>${esc(AREAS[w.a].n)} · ${Math.round(w.acc*100)} % en ${plural(w.n,"respuesta")}</small></span>${clases().some(c=>c.sub===w.s)?`<button onclick="claseView('${clases().find(c=>c.sub===w.s).id}')">Ver clase</button>`:""}<button onclick="startWeak(${i})">Practicar</button></div>`).join(""):`<p class="muted" style="margin:0;font-size:14px">Ninguna subárea por debajo del 75 % con al menos dos respuestas. ¡Bien!</p>`}</div>
   ${weakTem.length?`<div class="card"><h3>Temas puntuales que fallas</h3>${weakTem.map(x=>`<div class="pk"><span>${esc(x.t)}<br><small class="muted">${esc(x.s)}</small></span><b style="color:var(--bad)">${x.ok}/${x.n}</b></div>`).join("")}</div>`:""}
   ${causasCard()}
   ${tn?`<div class="card"><h3>Ritmo general</h3><p class="muted" style="font-size:14px;margin:0">Promedio de <b>${mmss(tms/tn)}</b> por pregunta en ${plural(tn,"respuesta")} cronometrada${tn===1?"":"s"} · objetivo ${mmss(PACE)}.</p></div>`:""}
@@ -877,6 +915,7 @@ window.addEventListener("popstate",()=>{
   if(VIEW==="exam")exitExam();
   else if(VIEW==="grid")go(0,true);
   else if(VIEW==="caso"||VIEW==="album")casosView();
+  else if(VIEW==="clase")clasesView();
   else if(VIEW==="review")resultsView(store.get(K.last));
   else if(VIEW==="propose"&&!confirm("¿Salir sin guardar la pregunta?"))return;
   else if(VIEW!=="home")home();
@@ -893,6 +932,7 @@ if(isWeb()&&"serviceWorker" in navigator){navigator.serviceWorker.register("sw.j
 
 home();
 setTimeout(()=>sync(false),800);
+syncClases();addEventListener("online",syncClases);
 </script>
 </body>
 </html>

@@ -1,4 +1,4 @@
-# Simulador Complexivo UTE · v4.2
+# Simulador Complexivo UTE · v4.3
 
 App web instalable (PWA) que funciona sin internet y descarga paquetes de preguntas nuevos cada vez que hay conexión.
 
