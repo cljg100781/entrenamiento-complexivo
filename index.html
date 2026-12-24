@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#1f3a63">
 <title>Simulador Complexivo</title>
+<meta name="claude:search" content="Simulador para practicar el examen complexivo de Derecho en Ecuador. Tiene simulacros de 50 preguntas de opción múltiple, rondas cortas, clases en video, repaso espaciado y diagnóstico por tema. Funciona como una aplicación de estudio y guarda el avance de quien la usa.">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -131,6 +132,8 @@ input[type=date],input[type=text]{width:100%;font:inherit;color:inherit;backgrou
 .cl img{width:112px;height:66px;object-fit:cover;border-radius:10px;flex:none;background:#dfe5ee}.cl span{display:block}
 .vid{display:block;width:100%;max-height:72vh;background:#0f1a2c;border-radius:14px}
 .chips{display:flex;gap:8px;overflow-x:auto;padding:0 0 12px;margin:0}.chips button{flex:none;min-height:40px}
+.dlg{position:fixed;inset:0;z-index:99;background:rgba(10,18,32,.55);display:flex;align-items:center;justify-content:center;padding:20px}
+.dlg .card{max-width:420px;width:100%;margin:0}.dlg p{margin:0 0 16px;line-height:1.5}
 </style>
 </head>
 <body>
@@ -171,14 +174,15 @@ const EMB=[{"id": "pack-001", "titulo": "Paquete 1 · 42 preguntas (octubre 2026
 
 const AREAS={1:{n:"Constitucional, DD. HH. y Administrativo",k:10},2:{n:"Penal y Procesal Penal",k:13},3:{n:"Procesal y Métodos Alternativos",k:7},4:{n:"Civil (cuatro componentes)",k:12},5:{n:"Int. Privado, Mercantil, Tributario y Laboral",k:8}};
 const SIM_N=50, SIM_MIN=120, L="ABCD";
-const APP_VERSION="4.4";
+const APP_VERSION="4.5";
 const K={exam:"cx_exam",hist:"cx_hist",errs:"cx_errs",custom:"cx_custom",last:"cx_last",remote:"cx_remote",packs:"cx_packs",sync:"cx_sync",src:"cx_src",lvl:"cx_lvl",qs:"cx_qs",srs:"cx_srs",streak:"cx_streak",daily:"cx_daily",plan:"cx_plan",bk:"cx_bk",arts:"cx_arts",mast:"cx_mast",anc:"cx_ancla",casos:"cx_casos",cau:"cx_causas",cls:"cx_clases",vis:"cx_vistas"};
 /* Dirección del banco en línea. Si la app se abre desde un sitio web (GitHub Pages), usa ./banco/manifest.json del mismo sitio.
    Si se abre como archivo local, usa la dirección guardada en Banco › Actualización en línea (o DEFAULT_SRC). */
 const DEFAULT_SRC="";
+const ENC=/(^|\.)claude(usercontent)?\.(ai|com)$/.test(location.hostname)||!!(window.claude&&window.claude.use);
 const MEM={};
 const store={get(k,d){try{const v=localStorage.getItem(k);if(v!=null)return JSON.parse(v)}catch(e){}return (k in MEM&&MEM[k]!=null)?MEM[k]:d},
-set(k,v){MEM[k]=v;try{if(v==null)localStorage.removeItem(k);else localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+set(k,v){MEM[k]=v;try{if(v==null)localStorage.removeItem(k);else localStorage.setItem(k,JSON.stringify(v))}catch(e){}if(typeof nubeMarca==="function")nubeMarca(k)}};
 const app=()=>document.getElementById("app");
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -315,7 +319,7 @@ function speakExp(id){const q=byId()[id],p=(EX&&EX.perm[id])||[0,1,2,3];speak("L
 
 /* ---------- SINCRONIZACIÓN EN LÍNEA ---------- */
 let SYNCING=false;
-const isWeb=()=>/^https?:$/.test(location.protocol);
+const isWeb=()=>/^https?:$/.test(location.protocol)&&!ENC;
 function srcUrl(){const s=store.get(K.src,"")||DEFAULT_SRC;if(s)return s;return isWeb()?new URL("banco/manifest.json",location.href).href:""}
 async function getJSON(u){
   const ctl=typeof AbortController!=="undefined"?new AbortController():null;const tm=setTimeout(()=>ctl&&ctl.abort(),20000);
@@ -323,6 +327,7 @@ async function getJSON(u){
   finally{clearTimeout(tm)}
 }
 async function sync(manual){
+  if(ENC)return; /* dentro de Claude el banco viene completo en la página */
   if(SYNCING)return;const url=srcUrl();
   if(!url){if(manual)alert("Primero configura la dirección del banco en línea en Banco › Actualización en línea.");return}
   if(navigator.onLine===false){if(manual)alert("No hay conexión a internet. Seguirás usando las preguntas guardadas.");return}
@@ -378,10 +383,10 @@ function nota(ok,n){return n?(ok/n*10):0}
 function home(){
   VIEW="home";stopTick();stopSpeak();
   const sv=store.get(K.exam,null),b=bank(),h=store.get(K.hist,[]),due=srsDue().length,track=srsList().length,nx=srsNext();
-  const lastSim=h.find(x=>x.mode==="sim"),bk=store.get(K.bk,0),needBk=h.length>=2&&(!bk||Date.now()-bk>7*86400000);
+  const lastSim=h.find(x=>x.mode==="sim"),bk=store.get(K.bk,0),needBk=!ENC&&h.length>=2&&(!bk||Date.now()-bk>7*86400000);
   app().innerHTML=`<header class="top"><div class="mid"><div class="kicker">Carrera de Derecho · UTE</div><h1>Simulador Complexivo</h1></div></header>
   <main class="wrap">
-  ${syncLine()}
+  ${ENC?`<div class="card" id="nube" style="padding:12px 14px;font-size:14px">${nubeTexto()}</div>`:syncLine()}
   ${needBk?`<div class="card warnc"><b>Respalda tu progreso</b><p>${bk?"Tu último respaldo fue "+ago(bk)+".":"Aún no tienes ningún respaldo."} Si borras los datos del navegador o cambias de teléfono, perderías tu historial, niveles y repasos.</p><button class="btn pri" style="width:100%" onclick="backupView()">Hacer respaldo</button></div>`:""}
   ${sv&&!sv.done?`<div class="card warnc"><b>Tienes una evaluación en curso</b><p>${esc(sv.title)} · ${Object.keys(sv.ans).length}/${sv.ids.length} respondidas${sv.dur?" · el tiempo sigue corriendo":""}</p><div class="row"><button class="btn pri" onclick="resume()">Continuar</button><button class="btn" onclick="discard()">Descartar</button></div></div>`:""}
   ${planCard()}
@@ -397,7 +402,7 @@ function home(){
    <button class="tile" onclick="diagView()"><span class="tt">Diagnóstico</span><span class="ds">Tus temas fuertes y débiles, y tu ritmo</span></button>
    <button class="tile" onclick="historyView()"><span class="tt">Historial</span><span class="ds">${lastSim?"Último simulacro: "+nota(lastSim.ok,lastSim.n).toFixed(2)+"/10":"Notas y avance por área"}</span></button>
    <button class="tile" onclick="bankView()"><span class="tt">Banco</span><span class="ds">${b.length} preguntas · importar o proponer</span></button>
-   <button class="tile" onclick="backupView()"><span class="tt">Respaldo</span><span class="ds">${bk?"Último: "+ago(bk):"Guarda tu progreso"}</span></button>
+   <button class="tile" onclick="backupView()"><span class="tt">Respaldo</span><span class="ds">${ENC?"Automático · trae tu progreso anterior":bk?"Último: "+ago(bk):"Guarda tu progreso"}</span></button>
    <button class="tile" onclick="proposeView()"><span class="tt">Proponer pregunta</span><span class="ds">Crea preguntas y compártelas</span></button>
   </div>
   <div style="margin-top:14px">${levelCard()}</div>
@@ -446,15 +451,60 @@ function startSem(w,fb){
   newExam("prac",t,ids,fb?0:Math.round(ids.length*144000),fb);
 }
 
+/* ---------- DENTRO DE CLAUDE (ENC) ----------
+   La misma página publicada como artefacto privado guarda el progreso en su base: progreso/<clave> = {v,t} y diagnostico/actual.
+   La tarea diaria lee diagnostico/actual. Nunca se escribe antes de haber leído lo guardado. */
+const NUBE_K=()=>["hist","errs","custom","last","lvl","qs","srs","streak","daily","plan","mast","anc","casos","cau","vis"].map(x=>K[x]);
+const NUBE={db:null,listo:false,falla:false,cola:new Set(),reloj:0,ocupada:false,ultima:0,muda:false,ver:{}};
+const nubeT=()=>{try{return JSON.parse(localStorage.getItem("cx_t")||"{}")}catch(e){return NUBE.tm||{}}};
+function nubeSetT(o){NUBE.tm=o;try{localStorage.setItem("cx_t",JSON.stringify(o))}catch(e){}}
+function nubeMarca(k){if(!ENC||NUBE.muda||!NUBE_K().includes(k))return;const t=nubeT();t[k]=Date.now();nubeSetT(t);NUBE.cola.add(k);nubeProg(2500)}
+function nubeProg(ms){clearTimeout(NUBE.reloj);NUBE.reloj=setTimeout(nubeSube,ms)}
+function nubeTexto(){return NUBE.falla?"● No pude conectar con tu memoria de Claude. Lo que hagas queda en este teléfono y se enviará cuando vuelva.":!NUBE.listo?"● Cargando tu progreso…":NUBE.cola.size?"● Guardando tu progreso…":"● Progreso y diagnóstico guardados"+(NUBE.ultima?" · "+ago(NUBE.ultima):"")}
+function nubePinta(){const e=document.getElementById("nube");if(e)e.textContent=nubeTexto()}
+async function nubeSube(){
+  if(!NUBE.listo||NUBE.ocupada||!NUBE.cola.size)return;NUBE.ocupada=true;nubePinta();const t=nubeT();
+  try{for(const k of [...NUBE.cola]){const v=JSON.stringify(store.get(k,null));NUBE.cola.delete(k);
+      if(v.length>240000){continue}
+      try{await NUBE.db.doc("progreso/"+k).set({v,t:t[k]||Date.now()})}catch(e){NUBE.cola.add(k);throw e}}
+    await nubeDiag();NUBE.falla=false;NUBE.ultima=Date.now()}
+  catch(e){NUBE.falla=true;nubeProg(30000)}
+  NUBE.ocupada=false;if(NUBE.cola.size&&!NUBE.falla)nubeProg(1500);nubePinta();
+}
+async function nubeDiag(){const n=Object.values(store.get(K.qs,{})).reduce((s,x)=>s+x[0],0);if(!n)return;const x=diagTexto();if(x===NUBE.diag)return;await NUBE.db.doc("diagnostico/actual").set({texto:x,respuestas:n,fecha:new Date().toISOString()});NUBE.diag=x}
+async function nubeInicia(){
+  if(!ENC)return;
+  try{const db=await window.claude.use("db");if(!db)throw 0;
+    const s=await db.collection("progreso").get();if(s.metadata&&s.metadata.fromCache)throw 1;
+    const t=nubeT(),vistos=new Set();NUBE.db=db;NUBE.muda=true;let cambio=false;
+    s.docs.forEach(d=>{const x=d.data();if(!NUBE_K().includes(d.id)||typeof x.v!=="string")return;vistos.add(d.id);
+      if((x.t||0)>(t[d.id]||0)){try{store.set(d.id,JSON.parse(x.v));t[d.id]=x.t;cambio=true}catch(e){}}else if((x.t||0)<(t[d.id]||0))NUBE.cola.add(d.id)});
+    NUBE.muda=false;nubeSetT(t);NUBE_K().forEach(k=>{if(!vistos.has(k)&&t[k])NUBE.cola.add(k)});
+    NUBE.listo=true;NUBE.falla=false;NUBE.ultima=Date.now();
+    if(cambio&&["home","diag","hist","clases","backup"].includes(VIEW))home();else nubePinta();
+    if(NUBE.cola.size)nubeProg(500);
+  }catch(e){NUBE.muda=false;NUBE.falla=true;nubePinta();setTimeout(nubeInicia,20000)}
+}
+/* El marco de Claude no permite confirm() ni alert(): se muestran dentro de la página y, al aceptar, se repite el toque original */
+if(ENC){let ult=null,ok=null;
+  addEventListener("click",e=>{if(e.target.closest&&!e.target.closest(".dlg"))ult=e.target.closest("button,a,[onclick]")},true);
+  const dlg=(m,si,sola)=>{document.querySelectorAll(".dlg").forEach(x=>x.remove());const d=document.createElement("div");d.className="dlg";d.setAttribute("role","alertdialog");d.setAttribute("aria-modal","true");
+    d.innerHTML=`<div class="card"><p>${esc(m).replace(/\n/g,"<br>")}</p><div class="row">${sola?"":'<button class="btn" data-n>Cancelar</button>'}<button class="btn pri" data-s>${sola?"Entendido":"Aceptar"}</button></div></div>`;
+    document.body.appendChild(d);d.querySelector("[data-s]").onclick=()=>{d.remove();if(si)si()};const n=d.querySelector("[data-n]");if(n)n.onclick=()=>d.remove();d.querySelector("[data-s]").focus()};
+  window.alert=m=>dlg(String(m),null,true);window.prompt=()=>null;
+  window.confirmar=(m,si)=>dlg(m,si);
+  window.confirm=m=>{if(ok===m){ok=null;return true}const b=ult;dlg(m,()=>{if(b&&b.isConnected){ok=m;b.click();ok=null}else home()});return false};
+}else window.confirmar=(m,si)=>{if(confirm(m))si()};
+
 /* ---------- CLASES EN VIDEO ----------
    Índice en videos/clases.json (se pide a la red y se guarda la última copia). Los videos se ven en línea. */
 const CLS_WEB="https://cljg100781.github.io/entrenamiento-complexivo/videos/";
 let CLF="nuevas";
-const clsBase=()=>isWeb()?new URL("videos/",location.href).href:CLS_WEB;
+const clsBase=()=>ENC?new URL("videos/",document.baseURI).href:isWeb()?new URL("videos/",location.href).href:CLS_WEB;
 const clsOk=c=>c&&/^[\w-]+$/.test(c.id)&&AREAS[c.area]&&typeof c.tema==="string";
 function clases(){return store.get(K.cls,[]).filter(clsOk).sort((x,y)=>x.fecha<y.fecha?1:x.fecha>y.fecha?-1:x.id<y.id?-1:1)}
 async function syncClases(){
-  try{const r=await fetch(clsBase()+"clases.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)return;const d=await r.json();if(!Array.isArray(d.clases))return;
+  try{const r=await fetch(clsBase()+"clases.json"+(ENC?"":"?t="+Date.now()),{cache:"no-store"});if(!r.ok)return;const d=await r.json();if(!Array.isArray(d.clases))return;
     const antes=JSON.stringify(store.get(K.cls,[]));store.set(K.cls,d.clases);if(antes!==JSON.stringify(d.clases)){if(VIEW==="home")home();else if(VIEW==="clases")clasesView()}}catch(e){}
 }
 function clasesSummary(){const l=clases(),v=store.get(K.vis,{}),n=l.filter(c=>!v[c.id]).length;return !l.length?"Conéctate a internet para cargarlas":n?plural(n,"clase")+" por ver":"Todas vistas · "+plural(l.length,"clase")}
@@ -758,7 +808,7 @@ function bankView(){
   VIEW="bank";stopTick();const c=store.get(K.custom,[]),r=store.get(K.remote,[]),b=bank(),packs=store.get(K.packs,{}),st=store.get(K.sync,{}),saved=store.get(K.src,"");
   app().innerHTML=`<header class="top"><button class="ic" onclick="home()">‹</button><div class="mid"><div class="kicker">${b.length} preguntas</div><b>Banco de preguntas</b></div></header>
   <main class="wrap">
-  ${syncLine()}
+  ${ENC?`<div class="card" id="nube" style="padding:12px 14px;font-size:14px">${nubeTexto()}</div>`:syncLine()}
   <div class="card"><h3>Contenido</h3><div class="dist">${Object.entries(AREAS).map(([a,v])=>{const t=BASE.filter(q=>q.a==a).length,d=r.filter(q=>q.a==a).length,u=c.filter(q=>q.a==a).length;return `<div class="r"><span>${esc(v.n)}</span><b>${b.filter(q=>q.a==a).length}</b></div><div class="muted" style="font-size:12px">${t} incluidas${d?" + "+d+" descargadas":""}${u?" + "+u+" importadas":""} · el simulacro usa ${v.k}</div>`}).join("")}</div></div>
   <div class="card"><h3>Actualización en línea</h3>
   <p class="muted" style="font-size:14px;margin:0 0 10px;line-height:1.5">Cada vez que abras la app con internet (y cuando vuelva la conexión) se descargan los paquetes de preguntas nuevos y quedan guardados para usarlos sin conexión.</p>
@@ -825,7 +875,7 @@ function diagView(){
   const weakTem=Object.entries(tem).map(([k,x])=>{const[a,s,t]=k.split("|");return Object.assign({a:+a,s,t,acc:x.ok/x.n},x)}).filter(x=>x.acc<0.6).sort((x,y)=>x.acc-y.acc||y.n-x.n).slice(0,8);
   let tn=0,tms=0;for(const id in QS){if(QS[id][2]){tn+=QS[id][0];tms+=QS[id][2]}}
   app().innerHTML=head+`<main class="wrap">
-  <button class="btn pri" style="width:100%;margin:0 0 14px" onclick="copiarDiag()">Copiar mi diagnóstico para Claude</button>
+  <button class="btn pri" style="width:100%;margin:0 0 14px" onclick="copiarDiag()">Copiar mi diagnóstico para Claude</button>${ENC?`<p class="muted" style="font-size:13.5px;margin:-6px 0 14px;line-height:1.5">No necesitas copiarlo: tus clases diarias ya lo leen desde aquí.</p>`:""}
   <div class="card"><h3>Subáreas para reforzar</h3>${WEAK.length?WEAK.slice(0,6).map((w,i)=>`<div class="task"><span>${esc(w.s)}<small>${esc(AREAS[w.a].n)} · ${Math.round(w.acc*100)} % en ${plural(w.n,"respuesta")}</small></span>${clases().some(c=>c.sub===w.s)?`<button onclick="claseView('${clases().find(c=>c.sub===w.s).id}')">Ver clase</button>`:""}<button onclick="startWeak(${i})">Practicar</button></div>`).join(""):`<p class="muted" style="margin:0;font-size:14px">Ninguna subárea por debajo del 75 % con al menos dos respuestas. ¡Bien!</p>`}</div>
   ${weakTem.length?`<div class="card"><h3>Temas puntuales que fallas</h3>${weakTem.map(x=>`<div class="pk"><span>${esc(x.t)}<br><small class="muted">${esc(x.s)}</small></span><b style="color:var(--bad)">${x.ok}/${x.n}</b></div>`).join("")}</div>`:""}
   ${causasCard()}
@@ -840,7 +890,8 @@ function backupView(){
   VIEW="backup";stopTick();const bk=store.get(K.bk,0),h=store.get(K.hist,[]);
   app().innerHTML=`<header class="top"><button class="ic" onclick="home()">‹</button><div class="mid"><div class="kicker">Ajustes</div><b>Respaldo del progreso</b></div></header>
   <main class="wrap">
-  <div class="card"><h3>Guardar respaldo</h3><p class="muted" style="font-size:14px;margin:0 0 10px;line-height:1.5">Incluye tu historial, niveles, repaso espaciado, racha, plan, estadísticas por tema y las preguntas descargadas o importadas. Guárdalo en Google Drive o envíatelo por WhatsApp o correo.</p>
+  ${ENC?`<div class="card"><h3>Tu progreso se guarda solo</h3><p class="muted" style="font-size:14px;margin:0;line-height:1.5">Queda en tu cuenta de Claude, en privado. Si usabas el simulador en otra dirección, haz allí un respaldo y elígelo abajo una sola vez.</p></div>`:""}
+  <div class="card" ${ENC?"hidden":""}><h3>Guardar respaldo</h3><p class="muted" style="font-size:14px;margin:0 0 10px;line-height:1.5">Incluye tu historial, niveles, repaso espaciado, racha, plan, estadísticas por tema y las preguntas descargadas o importadas. Guárdalo en Google Drive o envíatelo por WhatsApp o correo.</p>
   <p style="font-size:13.5px;margin:0 0 10px">${bk?"Último respaldo: "+ago(bk):"Aún no tienes respaldos."} · ${plural(h.length,"evaluación","evaluaciones")} en el historial</p>
   <div class="row"><button class="btn pri" onclick="doBackup(true)">Compartir respaldo</button><button class="btn" onclick="doBackup(false)">Descargar archivo</button></div></div>
   <div class="card"><h3>Restaurar respaldo</h3><p class="muted" style="font-size:14px;margin:0 0 10px;line-height:1.5">Elige un archivo de respaldo (.json). Reemplazará el progreso que tienes ahora en este teléfono.</p>
@@ -857,8 +908,8 @@ async function doBackup(share){
 }
 function restoreFile(inp){const f=inp.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{let d;try{d=JSON.parse(String(r.result))}catch(e){alert("El archivo no es un respaldo válido.");return}
   if(!d||d.app!=="simulador-complexivo-ute"||typeof d.datos!=="object"){alert("Este archivo no es un respaldo del Simulador Complexivo.");return}
-  const n=(d.datos[K.hist]||[]).length;if(!confirm(`Respaldo del ${new Date(d.fecha).toLocaleString("es-EC",{dateStyle:"medium",timeStyle:"short"})} con ${plural(n,"evaluación","evaluaciones")}. ¿Reemplazar tu progreso actual?`))return;
-  for(const k of Object.values(K))store.set(k,k in d.datos?d.datos[k]:null);store.set(K.bk,Date.now());EX=null;toast("Progreso restaurado.");home()};r.readAsText(f)}
+  const n=(d.datos[K.hist]||[]).length;confirmar(`Respaldo del ${new Date(d.fecha).toLocaleString("es-EC",{dateStyle:"medium",timeStyle:"short"})} con ${plural(n,"evaluación","evaluaciones")}. ¿Reemplazar tu progreso actual?`,()=>{
+  for(const k of Object.values(K)){if(ENC&&(k===K.remote||k===K.packs||k===K.cls||k===K.src))continue;store.set(k,k in d.datos?d.datos[k]:null)}store.set(K.bk,Date.now());EX=null;toast("Progreso restaurado.");home()})};r.readAsText(f)}
 
 /* ---------- PROPONER PREGUNTA ---------- */
 function proposeView(){
@@ -935,6 +986,7 @@ if(isWeb()&&"serviceWorker" in navigator){navigator.serviceWorker.register("sw.j
 home();
 setTimeout(()=>sync(false),800);
 syncClases();addEventListener("online",syncClases);
+nubeInicia();addEventListener("online",()=>nubeProg(500));document.addEventListener("visibilitychange",()=>{if(document.hidden)nubeSube()});
 </script>
 </body>
 </html>
