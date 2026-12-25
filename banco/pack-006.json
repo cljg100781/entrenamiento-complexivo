@@ -4824,7 +4824,7 @@
    "opciones": [
     {
      "texto": "Cinco años desde que la obligación fue exigible.",
-     "justificacion": "Correcta. La acción de cobro prescribe en cinco años desde la fecha en que la obligación fue exigible, y en siete si no se presentó la declaración debida (art. 55 del Código Orgánico Tributario)."
+     "justificacion": "Correcta. La acción de cobro prescribe en cinco años desde la fecha en que la obligación fue exigible. También son cinco si no se presentó la declaración debida, contados desde que debió presentarse; el plazo de siete años se eliminó el 29 de noviembre de 2021 (art. 55 del Código Orgánico Tributario)."
     },
     {
      "texto": "Cinco años desde que se notificó el título de crédito.",
@@ -4836,7 +4836,7 @@
     },
     {
      "texto": "Tres años desde la notificación del título de crédito.",
-     "justificacion": "Incorrecta. Tres años es el plazo general de caducidad de la facultad determinadora (art. 94), no de la prescripción del cobro."
+     "justificacion": "Incorrecta. El cobro prescribe en cinco años. Tres años era el plazo de caducidad de la facultad determinadora hasta la reforma de 2021; hoy es de cuatro años desde la declaración (art. 94)."
     }
    ],
    "correcta": 0,
