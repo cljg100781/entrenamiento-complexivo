@@ -84,6 +84,91 @@
    ],
    "dur": 115,
    "fecha": "2026-12-24"
+  },
+  {
+   "id": "2026-12-25-1-accion-por-incumplimiento",
+   "tema": "Acción por incumplimiento",
+   "area": 1,
+   "sub": "Procesal Constitucional",
+   "bloques": [
+    "Qué es",
+    "La obligación debe ser…",
+    "Primero, reclama",
+    "El proceso",
+    "Cuándo no se admite",
+    "Por o de: no las confundas",
+    "Repaso"
+   ],
+   "dur": 138,
+   "fecha": "2026-12-25"
+  },
+  {
+   "id": "2026-12-25-2-instruccion-fiscal",
+   "tema": "La instrucción fiscal",
+   "area": 2,
+   "sub": "Derecho Procesal Penal",
+   "bloques": [
+    "Dónde está en el proceso",
+    "Cómo empieza",
+    "Cuánto dura",
+    "Cuándo se amplía",
+    "Cómo termina",
+    "Errores frecuentes",
+    "Repaso"
+   ],
+   "dur": 141,
+   "fecha": "2026-12-25"
+  },
+  {
+   "id": "2026-12-25-3-posesion-y-prescripcion",
+   "tema": "Posesión y prescripción",
+   "area": 4,
+   "sub": "Bienes",
+   "bloques": [
+    "Poseer no es solo ocupar",
+    "La mera tenencia",
+    "Clases de posesión",
+    "Ganar el dominio con el tiempo",
+    "Cuando el reloj se detiene",
+    "Errores frecuentes",
+    "Repaso"
+   ],
+   "dur": 123,
+   "fecha": "2026-12-25"
+  },
+  {
+   "id": "2026-12-25-4-ecuador-corte-interamericana",
+   "tema": "Ecuador en la Corte Interamericana",
+   "area": 1,
+   "sub": "Derechos Humanos",
+   "bloques": [
+    "Cómo llega un caso",
+    "Suárez Rosero, 1997",
+    "Qué dijo la Corte",
+    "Sarayaku, 2012",
+    "Una palabra por caso",
+    "Y después de la sentencia",
+    "Repaso"
+   ],
+   "dur": 128,
+   "fecha": "2026-12-25"
+  },
+  {
+   "id": "2026-12-25-5-prescripcion-y-caducidad-tributarias",
+   "tema": "Prescripción y caducidad tributarias",
+   "area": 5,
+   "sub": "Tributario",
+   "bloques": [
+    "Dos relojes distintos",
+    "Caducidad: 4, 6 y 1",
+    "Prescripción: 5 años",
+    "Cuidado: la ley cambió",
+    "Quién la declara",
+    "Qué interrumpe el plazo",
+    "Repaso"
+   ],
+   "dur": 114,
+   "fecha": "2026-12-25"
   }
  ]
 }
