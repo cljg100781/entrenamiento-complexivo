@@ -169,6 +169,91 @@
    ],
    "dur": 114,
    "fecha": "2026-12-25"
+  },
+  {
+   "id": "2026-12-26-1-impuesto-a-la-renta",
+   "tema": "El impuesto a la renta",
+   "area": 5,
+   "sub": "Tributario",
+   "bloques": [
+    "Qué grava",
+    "Quién cobra y quién paga",
+    "Residentes y no residentes",
+    "Cómo se calcula",
+    "La tarifa",
+    "Errores frecuentes",
+    "Repaso"
+   ],
+   "dur": 155,
+   "fecha": "2026-12-26"
+  },
+  {
+   "id": "2026-12-26-2-ordenes-de-sucesion",
+   "tema": "Órdenes de sucesión",
+   "area": 4,
+   "sub": "Sucesiones",
+   "bloques": [
+    "Cuándo decide la ley",
+    "Primero: los hijos",
+    "Segundo: ascendientes y cónyuge",
+    "Después: hermanos y Estado",
+    "Derecho de representación",
+    "Errores frecuentes",
+    "Repaso"
+   ],
+   "dur": 125,
+   "fecha": "2026-12-26"
+  },
+  {
+   "id": "2026-12-26-3-obligaciones-solidarias",
+   "tema": "Obligaciones solidarias",
+   "area": 4,
+   "sub": "Obligaciones y Contratos",
+   "bloques": [
+    "La regla: cada uno su cuota",
+    "La solidaridad no se presume",
+    "Frente al acreedor",
+    "Entre los deudores",
+    "Defensas y perdones",
+    "No las confundas",
+    "Repaso"
+   ],
+   "dur": 124,
+   "fecha": "2026-12-26"
+  },
+  {
+   "id": "2026-12-26-4-recurso-de-casacion",
+   "tema": "La casación, civil y penal",
+   "area": 3,
+   "sub": "Derecho Procesal (COGEP)",
+   "bloques": [
+    "Qué es, y qué no es",
+    "En lo civil: cuándo cabe",
+    "Las cinco causales civiles",
+    "En lo penal",
+    "Civil y penal, lado a lado",
+    "Errores frecuentes",
+    "Repaso"
+   ],
+   "dur": 142,
+   "fecha": "2026-12-26"
+  },
+  {
+   "id": "2026-12-26-5-control-de-la-justicia-indigena",
+   "tema": "Control de la justicia indígena",
+   "area": 1,
+   "sub": "Procesal Constitucional",
+   "bloques": [
+    "La justicia indígena",
+    "Qué acción cabe",
+    "Quién, cuándo y cómo",
+    "Cómo la examina la Corte",
+    "No la confundas",
+    "Errores frecuentes",
+    "Repaso"
+   ],
+   "dur": 135,
+   "fecha": "2026-12-26"
   }
  ]
 }
