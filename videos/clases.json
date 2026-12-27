@@ -254,6 +254,91 @@
    ],
    "dur": 135,
    "fecha": "2026-12-26"
+  },
+  {
+   "id": "2026-12-27-1-garantias-comparadas",
+   "tema": "Garantías comparadas",
+   "area": 1,
+   "sub": "Procesal Constitucional",
+   "bloques": [
+    "Una pregunta para elegir",
+    "La libertad: hábeas corpus",
+    "Mis datos o lo público",
+    "Norma o sentencia",
+    "Protección y cautelares",
+    "Errores frecuentes",
+    "Repaso"
+   ],
+   "dur": 159,
+   "fecha": "2026-12-27"
+  },
+  {
+   "id": "2026-12-27-2-principio-de-oportunidad",
+   "tema": "El principio de oportunidad",
+   "area": 2,
+   "sub": "Derecho Procesal Penal",
+   "bloques": [
+    "Qué es",
+    "Los dos casos",
+    "Cuándo está prohibido",
+    "El trámite",
+    "No lo confundas",
+    "Errores frecuentes",
+    "Repaso"
+   ],
+   "dur": 146,
+   "fecha": "2026-12-27"
+  },
+  {
+   "id": "2026-12-27-3-vicios-del-consentimiento",
+   "tema": "Vicios del consentimiento",
+   "area": 4,
+   "sub": "Obligaciones y Contratos",
+   "bloques": [
+    "Un sí que nació torcido",
+    "El error",
+    "La fuerza",
+    "El dolo",
+    "Cuando engaña un tercero",
+    "Efecto y plazo",
+    "Repaso"
+   ],
+   "dur": 142,
+   "fecha": "2026-12-27"
+  },
+  {
+   "id": "2026-12-27-4-pago-indebido-y-en-exceso",
+   "tema": "Pago indebido y pago en exceso",
+   "area": 5,
+   "sub": "Tributario",
+   "bloques": [
+    "Dos pagos que se devuelven",
+    "Cuándo es indebido",
+    "Quién y en qué plazo",
+    "El camino",
+    "Cuidado: la ley cambió",
+    "Errores frecuentes",
+    "Repaso"
+   ],
+   "dur": 132,
+   "fecha": "2026-12-27"
+  },
+  {
+   "id": "2026-12-27-5-reivindicatoria-y-posesorias",
+   "tema": "Reivindicatoria y posesorias",
+   "area": 4,
+   "sub": "Bienes",
+   "bloques": [
+    "¿Dueño o poseedor?",
+    "La reivindicatoria",
+    "También los muebles",
+    "Las posesorias",
+    "Los plazos",
+    "Errores frecuentes",
+    "Repaso"
+   ],
+   "dur": 142,
+   "fecha": "2026-12-27"
   }
  ]
 }
