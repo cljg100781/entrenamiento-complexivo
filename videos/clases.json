@@ -339,6 +339,91 @@
    ],
    "dur": 142,
    "fecha": "2026-12-27"
+  },
+  {
+   "id": "2026-12-28-1-apelacion-casacion-revision-penal",
+   "tema": "Apelación, casación y revisión",
+   "area": 2,
+   "sub": "Derecho Procesal Penal",
+   "bloques": [
+    "Tres recursos, tres preguntas",
+    "La apelación",
+    "La casación",
+    "La revisión",
+    "Reglas para todos",
+    "Absuelto, y luego condenado",
+    "Errores y repaso"
+   ],
+   "dur": 154,
+   "fecha": "2026-12-28"
+  },
+  {
+   "id": "2026-12-28-2-prision-preventiva",
+   "tema": "La prisión preventiva",
+   "area": 2,
+   "sub": "Derecho Procesal Penal",
+   "bloques": [
+    "El último escalón",
+    "Cuatro requisitos, juntos",
+    "Lo que no basta",
+    "Los plazos",
+    "Cuatro formas de salir",
+    "Arresto en casa",
+    "Errores y repaso"
+   ],
+   "dur": 155,
+   "fecha": "2026-12-28"
+  },
+  {
+   "id": "2026-12-28-3-matrimonio-y-nulidad",
+   "tema": "Matrimonio: requisitos y nulidad",
+   "area": 4,
+   "sub": "Personas y Familia",
+   "bloques": [
+    "Qué es",
+    "Cinco solemnidades",
+    "Impedimentos: es nulo",
+    "Los que sí pueden",
+    "Un sí que no fue libre",
+    "El plazo para demandar",
+    "Nulidad no es divorcio"
+   ],
+   "dur": 149,
+   "fecha": "2026-12-28"
+  },
+  {
+   "id": "2026-12-28-4-prescripcion-extintiva",
+   "tema": "La prescripción extintiva",
+   "area": 4,
+   "sub": "Obligaciones y Contratos",
+   "bloques": [
+    "El acreedor que no cobró",
+    "Los plazos generales",
+    "Plazos cortos",
+    "Interrumpir: volver a cero",
+    "Suspender: poner en pausa",
+    "Hay que alegarla",
+    "Errores y repaso"
+   ],
+   "dur": 140,
+   "fecha": "2026-12-28"
+  },
+  {
+   "id": "2026-12-28-5-fraude-a-la-ley",
+   "tema": "Qué ley se aplica y el fraude a la ley",
+   "area": 5,
+   "sub": "Internacional Privado",
+   "bloques": [
+    "¿La ley de qué país?",
+    "Tres conexiones de memoria",
+    "El fraude a la ley",
+    "El ejemplo de examen",
+    "La consecuencia",
+    "No lo confundas",
+    "Errores y repaso"
+   ],
+   "dur": 156,
+   "fecha": "2026-12-28"
   }
  ]
 }
