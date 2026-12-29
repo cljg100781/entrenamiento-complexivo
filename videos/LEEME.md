@@ -1,7 +1,7 @@
 # Clases en video
 
 ## Formato vigente desde el 28 de diciembre de 2026: pastillas jurídicas
-Modelo: `pastillas1.py`. Motor: `pastilla.py` (`python3 pastilla.py pastillasN muestra`, luego `video 1`, etc.; publicar igual, con `publicar.py pastillasN AAAA-MM-DD`). Las instrucciones de `clase.py` y `clasesN.py`, más abajo, son del formato anterior y solo sirven como biblioteca de dibujos y para la preparación.
+Modelos: `pastillas2.py` y `pastillas3.py`. Motor: `pastilla.py` (`python3 pastilla.py pastillasN muestra`, luego `video 1`, etc.; publicar igual, con `publicar.py pastillasN AAAA-MM-DD`). Las instrucciones de `clase.py` y `clasesN.py`, más abajo, son del formato anterior y solo sirven como biblioteca de dibujos y para la preparación.
 
 Una pastilla **explica un razonamiento**, no enumera artículos. Duración: 2:20 a 3:20. Siete pasos:
 1. La duda: una situación breve en la que la intuición falla.
@@ -13,6 +13,8 @@ Una pastilla **explica un razonamiento**, no enumera artículos. Duración: 2:20
 7. Tu pastilla: la razón en una frase, el camino para responder y la invitación a explicarlo en voz alta.
 
 Reglas: cada frase responde a «¿por qué?» o «¿y entonces?»; pocos datos, solo los que se usan para razonar; el dibujo se mueve y muestra la relación (una batería que se gasta, un contador que vuelve a cero), no es una lista con adornos; máximo tres tarjetas de texto nuevas por frase. Sin personajes con historia ni opciones múltiples. `mini` es el segundo de la miniatura.
+
+Voz y tono: un catedrático que enseña a un niño a ser un gran abogado. Habla de tú («pequeño jurista»), pregunta, espera un segundo y luego explica con objetos de la vida diaria; palabra técnica solo después de la idea. La voz grave y pausada y el rostro del profesor los pone `pastilla.py`. En `pastillas2.py` están las piezas reutilizables: `carta` (ajusta la letra), `camino` (preguntas en orden), `trampa`, `fin`, `mv` (movimiento), `nene`. El argumento de `video` es el número de la pastilla: `python3 pastilla.py pastillas2 video 1`.
 
 
 Cinco videos verticales por día que **explican un tema** (concepto, requisitos, proceso, excepciones y errores frecuentes). No son casos ni preguntas. Modelo de formato y calidad: `clases1.py`.

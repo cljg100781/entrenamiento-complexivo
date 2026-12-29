@@ -35,23 +35,6 @@
    "fecha": "2026-12-24"
   },
   {
-   "id": "2026-12-24-1-usufructo",
-   "tema": "El usufructo",
-   "area": 4,
-   "sub": "Bienes",
-   "bloques": [
-    "Qué es",
-    "Dos derechos sobre una cosa",
-    "Cómo se constituye",
-    "Lo que está prohibido",
-    "Quién paga qué",
-    "Cómo termina",
-    "Repaso"
-   ],
-   "dur": 134,
-   "fecha": "2026-12-24"
-  },
-  {
    "id": "2026-12-24-2-procedimiento-abreviado",
    "tema": "Procedimiento abreviado",
    "area": 2,
@@ -86,23 +69,6 @@
    "fecha": "2026-12-24"
   },
   {
-   "id": "2026-12-25-1-accion-por-incumplimiento",
-   "tema": "Acción por incumplimiento",
-   "area": 1,
-   "sub": "Procesal Constitucional",
-   "bloques": [
-    "Qué es",
-    "La obligación debe ser…",
-    "Primero, reclama",
-    "El proceso",
-    "Cuándo no se admite",
-    "Por o de: no las confundas",
-    "Repaso"
-   ],
-   "dur": 138,
-   "fecha": "2026-12-25"
-  },
-  {
    "id": "2026-12-25-2-instruccion-fiscal",
    "tema": "La instrucción fiscal",
    "area": 2,
@@ -117,23 +83,6 @@
     "Repaso"
    ],
    "dur": 141,
-   "fecha": "2026-12-25"
-  },
-  {
-   "id": "2026-12-25-3-posesion-y-prescripcion",
-   "tema": "Posesión y prescripción",
-   "area": 4,
-   "sub": "Bienes",
-   "bloques": [
-    "Poseer no es solo ocupar",
-    "La mera tenencia",
-    "Clases de posesión",
-    "Ganar el dominio con el tiempo",
-    "Cuando el reloj se detiene",
-    "Errores frecuentes",
-    "Repaso"
-   ],
-   "dur": 123,
    "fecha": "2026-12-25"
   },
   {
@@ -152,40 +101,6 @@
    ],
    "dur": 128,
    "fecha": "2026-12-25"
-  },
-  {
-   "id": "2026-12-25-5-prescripcion-y-caducidad-tributarias",
-   "tema": "Prescripción y caducidad tributarias",
-   "area": 5,
-   "sub": "Tributario",
-   "bloques": [
-    "Dos relojes distintos",
-    "Caducidad: 4, 6 y 1",
-    "Prescripción: 5 años",
-    "Cuidado: la ley cambió",
-    "Quién la declara",
-    "Qué interrumpe el plazo",
-    "Repaso"
-   ],
-   "dur": 114,
-   "fecha": "2026-12-25"
-  },
-  {
-   "id": "2026-12-26-1-impuesto-a-la-renta",
-   "tema": "El impuesto a la renta",
-   "area": 5,
-   "sub": "Tributario",
-   "bloques": [
-    "Qué grava",
-    "Quién cobra y quién paga",
-    "Residentes y no residentes",
-    "Cómo se calcula",
-    "La tarifa",
-    "Errores frecuentes",
-    "Repaso"
-   ],
-   "dur": 155,
-   "fecha": "2026-12-26"
   },
   {
    "id": "2026-12-26-2-ordenes-de-sucesion",
@@ -239,40 +154,6 @@
    "fecha": "2026-12-26"
   },
   {
-   "id": "2026-12-26-5-control-de-la-justicia-indigena",
-   "tema": "Control de la justicia indígena",
-   "area": 1,
-   "sub": "Procesal Constitucional",
-   "bloques": [
-    "La justicia indígena",
-    "Qué acción cabe",
-    "Quién, cuándo y cómo",
-    "Cómo la examina la Corte",
-    "No la confundas",
-    "Errores frecuentes",
-    "Repaso"
-   ],
-   "dur": 135,
-   "fecha": "2026-12-26"
-  },
-  {
-   "id": "2026-12-27-1-garantias-comparadas",
-   "tema": "Garantías comparadas",
-   "area": 1,
-   "sub": "Procesal Constitucional",
-   "bloques": [
-    "Una pregunta para elegir",
-    "La libertad: hábeas corpus",
-    "Mis datos o lo público",
-    "Norma o sentencia",
-    "Protección y cautelares",
-    "Errores frecuentes",
-    "Repaso"
-   ],
-   "dur": 159,
-   "fecha": "2026-12-27"
-  },
-  {
    "id": "2026-12-27-2-principio-de-oportunidad",
    "tema": "El principio de oportunidad",
    "area": 2,
@@ -301,40 +182,6 @@
     "El dolo",
     "Cuando engaña un tercero",
     "Efecto y plazo",
-    "Repaso"
-   ],
-   "dur": 142,
-   "fecha": "2026-12-27"
-  },
-  {
-   "id": "2026-12-27-4-pago-indebido-y-en-exceso",
-   "tema": "Pago indebido y pago en exceso",
-   "area": 5,
-   "sub": "Tributario",
-   "bloques": [
-    "Dos pagos que se devuelven",
-    "Cuándo es indebido",
-    "Quién y en qué plazo",
-    "El camino",
-    "Cuidado: la ley cambió",
-    "Errores frecuentes",
-    "Repaso"
-   ],
-   "dur": 132,
-   "fecha": "2026-12-27"
-  },
-  {
-   "id": "2026-12-27-5-reivindicatoria-y-posesorias",
-   "tema": "Reivindicatoria y posesorias",
-   "area": 4,
-   "sub": "Bienes",
-   "bloques": [
-    "¿Dueño o poseedor?",
-    "La reivindicatoria",
-    "También los muebles",
-    "Las posesorias",
-    "Los plazos",
-    "Errores frecuentes",
     "Repaso"
    ],
    "dur": 142,
@@ -426,7 +273,160 @@
    "fecha": "2026-12-28"
   },
   {
-   "id": "2026-12-28-1-pastilla-prescripcion-extintiva",
+   "id": "2026-12-28-1-pastilla-usufructo",
+   "tema": "El usufructo: el árbol y sus naranjas",
+   "area": 4,
+   "sub": "Bienes",
+   "bloques": [
+    "Compró la casa. ¿Puede echarla?",
+    "Ser dueño es tener árbol y naranjas",
+    "¿Por qué no puede talarlo, ni heredarlo?",
+    "Tres preguntas de abogado",
+    "Uno vende. Otro muere. ¿Es igual?",
+    "Dos respuestas que suenan bien",
+    "Llévate esta idea al examen"
+   ],
+   "dur": 172,
+   "fecha": "2026-12-28"
+  },
+  {
+   "id": "2026-12-28-2-pastilla-accion-por-incumplimiento",
+   "tema": "Cuando la norma manda y nadie obedece",
+   "area": 1,
+   "sub": "Procesal Constitucional",
+   "bloques": [
+    "Está ordenado. Y no pasa nada.",
+    "La nota pegada en la nevera",
+    "¿Por qué la orden debe ser clara?",
+    "El orden de un buen abogado",
+    "Una palabra cambia el resultado",
+    "Dos confusiones muy comunes",
+    "Llévate esta idea al examen"
+   ],
+   "dur": 171,
+   "fecha": "2026-12-28"
+  },
+  {
+   "id": "2026-12-28-3-pastilla-posesion-y-prescripcion",
+   "tema": "¿Cuándo el tiempo te hace dueño?",
+   "area": 4,
+   "sub": "Bienes",
+   "bloques": [
+    "Veinte años viviendo ahí. ¿Ya es suya?",
+    "El libro prestado",
+    "¿Por qué el tiempo puede dar un dominio?",
+    "La pregunta que va primero",
+    "Mismos veinte años, distinto final",
+    "Dos frases que engañan",
+    "Llévate esta idea al examen"
+   ],
+   "dur": 163,
+   "fecha": "2026-12-28"
+  },
+  {
+   "id": "2026-12-28-4-pastilla-relojes-tributarios",
+   "tema": "El Fisco también tiene reloj",
+   "area": 5,
+   "sub": "Tributario",
+   "bloques": [
+    "¿Pueden revisarte para siempre?",
+    "El maestro que corrige el examen",
+    "¿Por qué no siempre dura lo mismo?",
+    "Pregunta siempre en este orden",
+    "Quinto año: ¿llegaron tarde?",
+    "Dos errores que cuestan puntos",
+    "Llévate esta idea al examen"
+   ],
+   "dur": 169,
+   "fecha": "2026-12-28"
+  },
+  {
+   "id": "2026-12-28-5-pastilla-impuesto-a-la-renta",
+   "tema": "¿Sobre qué pagas el impuesto a la renta?",
+   "area": 5,
+   "sub": "Tributario",
+   "bloques": [
+    "Vendiste 10. ¿El impuesto mira los 10?",
+    "No es lo que entra: es lo que ganas",
+    "¿Por qué unos pagan más que otros?",
+    "Piensa como quien lleva las cuentas",
+    "¿Y si la limonada se vendió en otro país?",
+    "Dos sustos sin fundamento",
+    "Llévate esta idea al examen"
+   ],
+   "dur": 159,
+   "fecha": "2026-12-28"
+  },
+  {
+   "id": "2026-12-28-1-pastilla-justicia-indigena",
+   "tema": "¿Quién revisa a la justicia indígena?",
+   "area": 1,
+   "sub": "Procesal Constitucional",
+   "bloques": [
+    "La sancionaron sin dejarla hablar",
+    "Dos juegos, dos árbitros, una misma casa",
+    "¿Por qué no apela ante un juez común?",
+    "Mira primero quién decidió",
+    "¿Y si hubiera decidido un juez?",
+    "Dos extremos, y los dos fallan",
+    "Llévate esta idea al examen"
+   ],
+   "dur": 165,
+   "fecha": "2026-12-28"
+  },
+  {
+   "id": "2026-12-28-2-pastilla-garantias",
+   "tema": "¿Qué llave abre cada puerta?",
+   "area": 1,
+   "sub": "Procesal Constitucional",
+   "bloques": [
+    "Dice «datos». ¿Es hábeas data?",
+    "Un llavero con seis llaves",
+    "¿Por qué no basta una sola llave?",
+    "Del daño a la llave",
+    "Misma palabra, distinta puerta",
+    "Dos puertas mal elegidas",
+    "Llévate esta idea al examen"
+   ],
+   "dur": 161,
+   "fecha": "2026-12-28"
+  },
+  {
+   "id": "2026-12-28-3-pastilla-pago-indebido-y-en-exceso",
+   "tema": "Pagaste de más. ¿Lo pierdes?",
+   "area": 5,
+   "sub": "Tributario",
+   "bloques": [
+    "El dinero ya lo tiene el Fisco",
+    "Dos errores en la tienda de dulces",
+    "¿Por qué el Estado debe devolver?",
+    "Tres preguntas antes de reclamar",
+    "Pagó 100. ¿Cuánto debía?",
+    "Dos ideas que te harían perder",
+    "Llévate esta idea al examen"
+   ],
+   "dur": 150,
+   "fecha": "2026-12-28"
+  },
+  {
+   "id": "2026-12-28-4-pastilla-reivindicatoria-y-posesorias",
+   "tema": "Te quitaron el terreno. ¿Qué pides?",
+   "area": 4,
+   "sub": "Bienes",
+   "bloques": [
+    "Tienes escritura. ¿Es lo mejor que tienes?",
+    "La silla del aula",
+    "¿Por qué defender a quien no es dueño?",
+    "Elige con tres preguntas",
+    "Ocho meses, o dos años",
+    "Dos caminos equivocados",
+    "Llévate esta idea al examen"
+   ],
+   "dur": 156,
+   "fecha": "2026-12-28"
+  },
+  {
+   "id": "2026-12-28-5-pastilla-prescripcion-extintiva",
    "tema": "¿Por qué prescribe una deuda?",
    "area": 4,
    "sub": "Obligaciones y Contratos",
@@ -439,7 +439,7 @@
     "Dos respuestas que suenan bien, y fallan",
     "Llévate la razón, no solo el número"
    ],
-   "dur": 158,
+   "dur": 177,
    "fecha": "2026-12-28"
   }
  ]

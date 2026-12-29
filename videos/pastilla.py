@@ -5,10 +5,28 @@ f(u) con u de 0 a 1: se redibuja en cada cuadro; su momento va como (inicio, fin
 import sys,importlib,time,pickle,os,subprocess,re,math
 import numpy as np,cv2,cairosvg,soundfile as sf
 from PIL import Image,ImageDraw
-from motor import font,tts,wrap,ease,back,musica,W,H,FPS,FONDO,TINTA,AZUL,GRIS
+from motor import font,wrap,ease,back,musica,W,H,FPS,FONDO,TINTA,AZUL,GRIS
 SR=22050;PX,PY,PN=40,392,1000;NAR=(255,205,92)
 m=Image.new('L',(PN,PN),0);ImageDraw.Draw(m).rounded_rectangle((0,0,PN-1,PN-1),36,fill=255);MASK=np.array(m)<128
 lim=lambda s:s.replace('*','')
+_k=None
+def tts(txt):
+    """voz del maestro: Kokoro em_alex, más grave y pausada (se estira un 9 %)"""
+    global _k
+    import motor;from scipy.signal import resample_poly
+    if _k is None:
+        from kokoro_onnx import Kokoro
+        _k=Kokoro(motor.KD+'/kokoro-v1.0.onnx',motor.KD+'/voices-v1.0.bin')
+    a,sr=_k.create(txt,voice='em_alex',speed=1.0,lang='es-419');assert sr==24000
+    a=resample_poly(a,147*109,160*100).astype(np.float32);return a/max(.01,np.abs(a).max())*.85,SR
+def maestro(boca,ojo):
+    """rostro del profesor, en 200x200"""
+    o=''.join(f'<circle cx="{x}" cy="88" r="{4.5 if ojo else 0}" fill="#22304a"/>'+('' if ojo else f'<path d="M{x-6} 89H{x+6}" stroke="#22304a" stroke-width="3" stroke-linecap="round"/>')+f'<circle cx="{x}" cy="88" r="17" fill="none" stroke="#22304a" stroke-width="4"/>' for x in(78,122))
+    b=(f'<ellipse cx="100" cy="129" rx="{11+boca}" ry="{2+boca*3}" fill="#7d2f22"/>' if boca else '<path d="M88 127Q100 136 112 127" fill="none" stroke="#7d2f22" stroke-width="4" stroke-linecap="round"/>')
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><circle cx="100" cy="100" r="98" fill="#cfe3f2"/><clipPath id="c"><circle cx="100" cy="100" r="98"/></clipPath><g clip-path="url(#c)"><path d="M24 212C26 160 62 152 100 152S174 160 176 212Z" fill="#7a4a2c"/><path d="M78 153L100 178L122 153Z" fill="#fff"/><path d="M100 168l-20 -10v20ZM100 168l20 -10v20Z" fill="#b0281f"/><rect x="86" y="132" width="28" height="26" fill="#b97f59"/><ellipse cx="100" cy="94" rx="47" ry="53" fill="#c98d66"/><path d="M52 92C40 42 74 26 100 28S160 42 148 92C146 66 128 56 100 56S54 66 52 92Z" fill="#e6e8ee"/><path d="M70 112C78 104 92 108 100 113C108 108 122 104 130 112C120 122 108 119 100 117C92 119 80 122 70 112Z" fill="#e6e8ee"/><path d="M95 88H105" stroke="#22304a" stroke-width="4"/><path d="M66 66Q78 60 90 66M110 66Q122 60 134 66" stroke="#cfd3dc" stroke-width="6" fill="none" stroke-linecap="round"/>{o}{b}</g></svg>'''
+def cara(boca,ojo,cache):
+    if ('m',boca,ojo) not in cache:cache['m',boca,ojo]=cv2.cvtColor(cv2.imdecode(np.frombuffer(cairosvg.svg2png(bytestring=maestro(boca,ojo).encode(),output_width=210,output_height=210),np.uint8),-1),cv2.COLOR_BGRA2RGBA).astype(np.float32)
+    return cache['m',boca,ojo]
 def trozos(s):
     """subtítulos de hasta 15 palabras, cortados en comas o puntos cuando se puede"""
     out=[]
@@ -30,7 +48,7 @@ def prepara(L):
     for b in L['bloques']:
         i=t;P=[];sil(.3)
         for v in b['voz']:
-            a,_=tts(lim(v));x=t;A.append(a);t+=len(a)/SR;P.append((x,t));sil(.45)
+            a,_=tts(lim(v));x=t;A.append(a);t+=len(a)/SR;P.append((x,t));sil(1.0 if v.rstrip('*').endswith('?') else .55)  # tras una pregunta, tiempo para pensar
         sil(.45);B.append((i,t,P))
     sil(1);B[-1]=(B[-1][0],t,B[-1][2]);return B,np.concatenate(A)
 def marco(L,k,cache):
@@ -48,22 +66,24 @@ def marco(L,k,cache):
     cache[k]=np.array(im);return cache[k]
 def sub(fr,s,cache):
     if ('s',s) not in cache:
-        im=Image.new('RGB',(W,440),(24,38,66));d=ImageDraw.Draw(im);f=font(60,750);ls=[];c=[];w=0;on=False;e=d.textlength(' ',font=f)
+        im=Image.new('RGB',(W,440),(24,38,66));d=ImageDraw.Draw(im);f=font(54,750);ls=[];c=[];w=0;on=False;e=d.textlength(' ',font=f)
         for p in re.sub(r'\*',' * ',s).split():
             if p=='*':on=not on;continue
             if p in '.,;:?!' and c:c[-1]=(c[-1][0]+p,c[-1][1]);continue
+            if c and c[-1][0][-1] in '¿¡«':p=c[-1][0]+p;w-=d.textlength(c[-1][0],font=f)+e;c.pop()
             q=d.textlength(p,font=f)
-            if w+q>980 and c:ls.append(c);c=[];w=0
+            if w+q>790 and c:ls.append(c);c=[];w=0
             c.append((p,on));w+=q+e
-        ls.append(c);assert len(ls)<6,s
-        y=220-len(ls)*41
+        ls.append(c);assert len(ls)<7,s
+        y=215-len(ls)*36
         for l in ls:
-            x=(W-sum(d.textlength(p,font=f) for p,_ in l)-e*(len(l)-1))/2
+            x=250+(800-sum(d.textlength(p,font=f) for p,_ in l)-e*(len(l)-1))/2
             for p,o in l:d.text((x,y),p,font=f,fill=NAR if o else 'white');x+=d.textlength(p,font=f)+e
-            y+=82
+            y+=72
         cache['s',s]=np.array(im)
     fr[1480:]=cache['s',s]
-def cuadro(L,B,T,cache):
+    return fr
+def cuadro(L,B,T,cache,au=None):
     k=max(i for i,b in enumerate(B) if T>=b[0]);i,f,P=B[k];b=L['bloques'][k];n=max([j for j,p in enumerate(P) if T>=p[0]],default=0)
     fr=marco(L,k,cache).copy();g=''
     def tm(a):
@@ -91,7 +111,10 @@ def cuadro(L,B,T,cache):
     p=cache['p'].copy();r=fr[PY:PY+PN,PX:PX+PN];p[MASK]=r[MASK];fr[PY:PY+PN,PX:PX+PN]=p
     c=trozos(b['voz'][n]);z=[len(lim(q))+4 for q in c];u=min(.999,max(0,(T-P[n][0])/(P[n][1]-P[n][0])))*sum(z);j=0
     while u>=z[j] and j<len(c)-1:u-=z[j];j+=1
-    sub(fr,c[j],cache);return fr
+    sub(fr,c[j],cache);boca=0
+    if au is not None:
+        i0=int(T*SR);e=float(np.sqrt(np.mean(au[i0:i0+900]**2))) if i0+900<len(au) else 0;boca=0 if e<.02 else 1 if e<.07 else 2 if e<.13 else 3
+    f=cara(boca,T%4.1>.14,cache);al=f[...,3:]/255;z=fr[1595:1805,22:232];fr[1595:1805,22:232]=(f[...,:3]*al+z*(1-al)).astype(np.uint8);return fr
 def muestra(L,B,out):
     """tres momentos por bloque: así se revisa también lo que aparece a mitad de la explicación"""
     c={};a=[cv2.resize(cuadro(L,B,b[0]+(b[1]-b[0])*x,c),(270,480),interpolation=cv2.INTER_AREA) for b in B for x in(.35,.7,.99)]
@@ -101,7 +124,7 @@ def rinde(L,B,a,out):
     mu=musica(len(a),SR,[('x',(0,b[1]-b[0]),0) for b in B]);wav=out[:-4]+'.wav';sf.write(wav,np.clip(a*.9+mu*.5,-1,1),SR);tmp=out[:-4]+'.tmp.mp4'
     p=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i',wav,'-af','loudnorm=I=-16:TP=-1.5','-ar','48000','-c:v','libx264','-preset','veryfast','-crf','21','-threads','1','-pix_fmt','yuv420p','-c:a','aac','-b:a','128k','-movflags','+faststart',tmp],stdin=subprocess.PIPE)
     c={}
-    for n in range(round(B[-1][1]*FPS)):p.stdin.write(cuadro(L,B,n/FPS,c).tobytes())
+    for n in range(round(B[-1][1]*FPS)):p.stdin.write(cuadro(L,B,n/FPS,c,a).tobytes())
     p.stdin.close();assert p.wait()==0;os.replace(tmp,out);os.remove(wav)
 if __name__=='__main__':
     M=importlib.import_module(sys.argv[1]);os.makedirs('salida',exist_ok=True)
