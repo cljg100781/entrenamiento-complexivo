@@ -441,6 +441,91 @@
    ],
    "dur": 177,
    "fecha": "2026-12-28"
+  },
+  {
+   "id": "2026-12-29-1-pastilla-extraordinaria-de-proteccion",
+   "tema": "La Corte no es un piso más",
+   "area": 1,
+   "sub": "Procesal Constitucional",
+   "bloques": [
+    "Perdiste en todo. ¿Queda otro piso?",
+    "El concurso de pasteles",
+    "¿Por qué no prueba otra vez?",
+    "Antes de tocar esa puerta, piensa",
+    "Dos quejas del mismo perdedor",
+    "Dos ideas que nacen del enojo",
+    "Llévate esta idea al examen"
+   ],
+   "dur": 177,
+   "fecha": "2026-12-29"
+  },
+  {
+   "id": "2026-12-29-2-pastilla-etapas-del-proceso-penal",
+   "tema": "¿Por qué el papel del fiscal no basta?",
+   "area": 2,
+   "sub": "Derecho Procesal Penal",
+   "bloques": [
+    "Está escrito y firmado. ¿Alcanza?",
+    "Un barco antes de salir al mar",
+    "A un papel no le puedes preguntar",
+    "Ubícate antes de contestar",
+    "Mismo testigo, otra manera de hablar",
+    "Dos errores sobre las etapas",
+    "Llévate esta idea al examen"
+   ],
+   "dur": 177,
+   "fecha": "2026-12-29"
+  },
+  {
+   "id": "2026-12-29-3-pastilla-servidumbre-de-transito",
+   "tema": "Un terreno encerrado, ¿sin salida?",
+   "area": 4,
+   "sub": "Bienes",
+   "bloques": [
+    "Es tuyo, pero no puedes salir",
+    "Una isla necesita un puente",
+    "¿Por qué obligan al vecino? ¿Y por qué cobra?",
+    "Primero la necesidad, después el paso",
+    "Treinta años de pasos, ocho de agua",
+    "Dos frases de vecinos",
+    "Llévate esta idea al examen"
+   ],
+   "dur": 177,
+   "fecha": "2026-12-29"
+  },
+  {
+   "id": "2026-12-29-4-pastilla-reforma-del-testamento",
+   "tema": "El hijo que no está en el testamento",
+   "area": 4,
+   "sub": "Sucesiones",
+   "bloques": [
+    "Lo olvidaron. ¿Anulas todo?",
+    "Un tren con asientos reservados",
+    "¿Cancelas el viaje de todos?",
+    "¿De verdad había un asiento reservado?",
+    "Olvidado, o desheredado con causa",
+    "Dos respuestas con buen corazón",
+    "Llévate esta idea al examen"
+   ],
+   "dur": 173,
+   "fecha": "2026-12-29"
+  },
+  {
+   "id": "2026-12-29-5-pastilla-silencio-tributario",
+   "tema": "Si el Fisco calla, ¿ganaste o perdiste?",
+   "area": 5,
+   "sub": "Tributario",
+   "bloques": [
+    "Reclamaste, y nadie responde",
+    "El semáforo que se apagó",
+    "¿Por qué dos silencios distintos?",
+    "Tres preguntas ante el silencio",
+    "El mismo silencio, dos finales",
+    "Una palabra y un número",
+    "Llévate esta idea al examen"
+   ],
+   "dur": 183,
+   "fecha": "2026-12-29"
   }
  ]
 }
