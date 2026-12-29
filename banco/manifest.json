@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-23",
+ "actualizado": "2026-12-28",
  "paquetes": [
   {
    "id": "pack-001",
@@ -64,6 +64,13 @@
    "version": 2,
    "titulo": "Paquete 9 · 8 casos vivos de Bienes",
    "preguntas": 8
+  },
+  {
+   "id": "pack-010",
+   "archivo": "pack-010.json",
+   "version": 1,
+   "titulo": "Paquete 10 · Seminario de Integración Curricular, semanas 7 a 11 (98 preguntas)",
+   "preguntas": 98
   }
  ]
 }

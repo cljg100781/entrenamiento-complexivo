@@ -1,0 +1,3345 @@
+{
+ "id": "pack-010",
+ "titulo": "Paquete 10 · Seminario de Integración Curricular, semanas 7 a 11 (98 preguntas)",
+ "semanas": {
+  "4": "Semana 4 · Derecho Administrativo",
+  "7": "Semana 7 · Derecho Internacional Privado y Derechos Humanos",
+  "8": "Semana 8 · Derecho Laboral",
+  "9": "Semana 9 · Derecho Penal",
+  "10": "Semana 10 · Derecho Civil: Bienes y Derechos Reales",
+  "11": "Semana 11 · Métodos Alternativos de Solución de Conflictos"
+ },
+ "bibliografia": {
+  "BUST": "Convención de Derecho Internacional Privado [Código de Bustamante]. (1928). La Habana. https://www.oas.org/juridico/spanish/tratados/a-31.html",
+  "CADH": "Organización de los Estados Americanos. (1969). Convención Americana sobre Derechos Humanos. https://www.oas.org/dil/esp/tratados_b-32_convencion_americana_sobre_derechos_humanos.htm",
+  "CC": "Congreso Nacional del Ecuador. (2005). Código Civil (Codificación 2005-010). Registro Oficial Suplemento 46, 24 de junio de 2005. Texto vigente con sus reformas, entre ellas la Ley Reformatoria de 2015 (R.O. 526-2S, 19 de junio de 2015); última actualización: Segundo Suplemento del R.O. 61, 17 de junio de 2025. https://www.gob.ec/regulaciones/codigo-civil-codificacion-no-2005-010",
+  "CIDIP": "Organización de los Estados Americanos. (1979). Convención Interamericana sobre Normas Generales de Derecho Internacional Privado. https://www.oas.org/juridico/english/treaties/b-45.html",
+  "CNJ07": "Corte Nacional de Justicia del Ecuador. (2025). Resolución 07-2025. Registro Oficial Segundo Suplemento 61, 17 de junio de 2025. https://www.cortenacional.gob.ec/",
+  "COA": "Asamblea Nacional del Ecuador. (2017). Código Orgánico Administrativo. Registro Oficial Segundo Suplemento 31, 7 de julio de 2017. Última reforma: 13 de octubre de 2025. https://lotaip.bomberosquito.gob.ec/transparencia/2026/archivos/coa26.pdf",
+  "CRE": "Asamblea Constituyente del Ecuador. (2008). Constitución de la República del Ecuador. Registro Oficial 449, 20 de octubre de 2008 (con las enmiendas posteriores, incluidas las aprobadas en el referéndum de 2024). https://www.asambleanacional.gob.ec/",
+  "CT": "Congreso Nacional del Ecuador. (2005). Código del Trabajo (Codificación 2005-017). Registro Oficial Suplemento 167, 16 de diciembre de 2005. Edición consolidada consultada: 19 de enero de 2026. https://legalcloud.ec/wp-content/uploads/2026/01/Codigo-del-trabajo-19012026-digital.pdf",
+  "LAM": "Congreso Nacional del Ecuador. (2006). Ley de Arbitraje y Mediación (Codificación 2006-014). Registro Oficial 417, 14 de diciembre de 2006, con sus reformas. https://oas.org/es/sla/ddi/docs/Ecuador%20-%20Ley%20de%20Arbitraje%20y%20Mediaci%C3%B3n.pdf",
+  "LOCH": "Asamblea Nacional del Ecuador. (2023). Ley Orgánica del Derecho al Cuidado Humano. https://www.cuenca.gob.ec/system/files/LEY%20ORG%C3%81NICA%20DEL%20DERECHO%20AL%20CUIDADO%20HUMANO.pdf",
+  "MAT": "Universidad UTE. (2026). Material de clase del Seminario de Integración Curricular INTC-02004-J, período 2026-2 [Presentaciones y cuestionarios no publicados].",
+  "MATP": "Universidad UTE. (2026). Cuestionario sobre la escuela clásica y la escuela positivista, Seminario de Integración Curricular INTC-02004-J, período 2026-2 [Material de clase no publicado].",
+  "NUR": "Tribunal Militar Internacional. (1945). Estatuto anexo al Acuerdo de Londres de 8 de agosto de 1945. https://www.yadvashem.org/docs/establishing-international-military-tribunal-genral-principles.html"
+ },
+ "preguntas": [
+  {
+   "id": "SIC7-01",
+   "area": 5,
+   "dificultad": 2,
+   "subarea": "Internacional Privado",
+   "tema": "Elemento extranjero",
+   "semana": 7,
+   "resultado": "Aplica elemento extranjero en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Dos ecuatorianos domiciliados en Ambato firman allí un contrato para entregar en Bogotá una maquinaria. ¿Es un caso de Derecho Internacional Privado?",
+   "opciones": [
+    {
+     "texto": "Sí, porque el cumplimiento en otro país es un elemento extranjero.",
+     "justificacion": "Correcta. El elemento extranjero puede ser personal, real o relativo al acto; aquí lo aporta el lugar de cumplimiento."
+    },
+    {
+     "texto": "No, porque ambas partes tienen la misma nacionalidad y domicilio.",
+     "justificacion": "Incorrecta. El elemento extranjero no depende solo de las personas; también puede estar en los bienes o en el acto."
+    },
+    {
+     "texto": "No, porque el contrato se firmó dentro del territorio ecuatoriano.",
+     "justificacion": "Incorrecta. El lugar de celebración es solo una de las conexiones posibles."
+    },
+    {
+     "texto": "Sí, porque todo contrato sobre maquinaria se rige por un tratado.",
+     "justificacion": "Incorrecta. No es la clase de objeto lo que activa la disciplina, sino el vínculo con otro ordenamiento."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC7-02",
+   "area": 5,
+   "dificultad": 2,
+   "subarea": "Internacional Privado",
+   "tema": "Orden de las tres preguntas",
+   "semana": 7,
+   "resultado": "Explica orden de las tres preguntas en una situación concreta.",
+   "demanda": "Comprender",
+   "enunciado": "Una abogada recibe un divorcio con cónyuges que viven en países distintos y empieza por preguntar qué ley se aplica. ¿Qué error de método comete?",
+   "opciones": [
+    {
+     "texto": "Debe determinar antes qué juez es competente para conocer.",
+     "justificacion": "Correcta. La competencia es una cuestión previa, porque cada juez aplica sus propias normas de conflicto."
+    },
+    {
+     "texto": "Debe determinar antes si la sentencia será reconocida en el exterior.",
+     "justificacion": "Incorrecta. El reconocimiento es la última pregunta: supone que ya existe una decisión."
+    },
+    {
+     "texto": "Ninguno, porque la ley aplicable define qué juez es competente.",
+     "justificacion": "Incorrecta. Juez competente y ley aplicable no tienen por qué coincidir."
+    },
+    {
+     "texto": "Debe aplicar primero la ley ecuatoriana y descartar la extranjera.",
+     "justificacion": "Incorrecta. El juez ecuatoriano puede tener que aplicar una ley extranjera."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC7-03",
+   "area": 5,
+   "dificultad": 3,
+   "subarea": "Internacional Privado",
+   "tema": "Juez competente y ley aplicable",
+   "semana": 7,
+   "resultado": "Analiza juez competente y ley aplicable en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "Un juez ecuatoriano se declara competente en una sucesión con elemento extranjero. Una parte sostiene que, por eso, debe aplicar solo la ley ecuatoriana. ¿Es correcto?",
+   "opciones": [
+    {
+     "texto": "No, porque la competencia del juez no determina la ley que rige el fondo.",
+     "justificacion": "Correcta. Son preguntas distintas. El art. 997 del Código Civil, por ejemplo, remite a la ley del domicilio en que se abre la sucesión."
+    },
+    {
+     "texto": "Sí, porque ningún juez puede aplicar normas dictadas por otro Estado.",
+     "justificacion": "Incorrecta. El juez aplica ley extranjera cuando su norma de conflicto la designa; el Código Sánchez de Bustamante lo prevé en el art. 408."
+    },
+    {
+     "texto": "Sí, salvo que las dos partes acepten por escrito otra ley distinta.",
+     "justificacion": "Incorrecta. En una sucesión la ley aplicable la fija la norma de conflicto, no el acuerdo de las partes."
+    },
+    {
+     "texto": "No, porque un juez competente debe aplicar siempre la ley extranjera.",
+     "justificacion": "Incorrecta. Tampoco hay una regla inversa: depende de la norma de conflicto."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CC",
+    "BUST",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC7-04",
+   "area": 5,
+   "dificultad": 3,
+   "subarea": "Internacional Privado",
+   "tema": "Sucesión internacional",
+   "semana": 7,
+   "resultado": "Aplica sucesión internacional en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Julio, ecuatoriano, vivió veinte años en Madrid, su último domicilio, y murió allí sin testamento. Dejó una casa en Cuenca. Según el Código Civil, ¿qué ley rige en principio su sucesión?",
+   "opciones": [
+    {
+     "texto": "La española, por ser la del domicilio en que se abre la sucesión.",
+     "justificacion": "Correcta. La sucesión se abre en el último domicilio del causante y se regla por la ley de ese domicilio, salvo las excepciones legales (art. 997 del Código Civil)."
+    },
+    {
+     "texto": "La ecuatoriana, por ser la de la nacionalidad que tenía el causante.",
+     "justificacion": "Incorrecta. La conexión del art. 997 es el último domicilio, no la nacionalidad."
+    },
+    {
+     "texto": "La que elijan los herederos, por tratarse de un derecho disponible.",
+     "justificacion": "Incorrecta. El art. 997 no deja la elección a los herederos."
+    },
+    {
+     "texto": "La ecuatoriana, porque basta que un bien esté situado en el Ecuador.",
+     "justificacion": "Incorrecta. El art. 15 sujeta a la ley ecuatoriana los bienes situados aquí y debe analizarse como posible excepción, pero la regla general de la sucesión es el art. 997."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CC",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC7-05",
+   "area": 5,
+   "dificultad": 3,
+   "subarea": "Internacional Privado",
+   "tema": "Métodos de solución del conflicto de leyes",
+   "semana": 7,
+   "resultado": "Explica métodos de solución del conflicto de leyes en una situación concreta.",
+   "demanda": "Comprender",
+   "enunciado": "La Convención de Viena de 1980 fija directamente las obligaciones del vendedor y del comprador de mercaderías de países distintos. ¿A qué método corresponde?",
+   "opciones": [
+    {
+     "texto": "Al material, porque regula el fondo con una norma uniforme.",
+     "justificacion": "Correcta. La norma directa uniforme resuelve por sí misma el caso internacional, sin remitir a una ley nacional."
+    },
+    {
+     "texto": "Al conflictualista, porque señala la ley nacional que resolverá.",
+     "justificacion": "Incorrecta. La norma de conflicto es indirecta: no resuelve el fondo."
+    },
+    {
+     "texto": "Al unilateralista, porque cada Estado define el alcance de su ley.",
+     "justificacion": "Incorrecta. El unilateralismo delimita el ámbito de la propia ley, como el art. 14 del Código Civil."
+    },
+    {
+     "texto": "Al de los vínculos más estrechos, porque pondera las conexiones.",
+     "justificacion": "Incorrecta. Ese método busca una ley nacional mediante la conexión más significativa."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC7-06",
+   "area": 5,
+   "dificultad": 3,
+   "subarea": "Internacional Privado",
+   "tema": "Estructura de la norma de conflicto",
+   "semana": 7,
+   "resultado": "Analiza estructura de la norma de conflicto en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "«La forma de los instrumentos públicos se determina por la ley del lugar en que hayan sido otorgados». ¿Cuál es el punto de conexión de esta norma?",
+   "opciones": [
+    {
+     "texto": "El lugar del otorgamiento.",
+     "justificacion": "Correcta. Es el vínculo que une el caso con un ordenamiento (art. 16 del Código Civil)."
+    },
+    {
+     "texto": "La forma de los instrumentos.",
+     "justificacion": "Incorrecta. Esa es la categoría o materia regulada."
+    },
+    {
+     "texto": "La aplicación de esa ley.",
+     "justificacion": "Incorrecta. Esa es la consecuencia jurídica de la norma."
+    },
+    {
+     "texto": "La nacionalidad del otorgante.",
+     "justificacion": "Incorrecta. La norma no la menciona como conexión."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CC",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC7-07",
+   "area": 5,
+   "dificultad": 3,
+   "subarea": "Internacional Privado",
+   "tema": "Foro de necesidad",
+   "semana": 7,
+   "resultado": "Aplica foro de necesidad en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Los jueces de los dos Estados vinculados a un litigio se declaran incompetentes y la actora no tiene ante quién reclamar. ¿Qué figura permite que uno de ellos conozca?",
+   "opciones": [
+    {
+     "texto": "El foro de necesidad, para evitar la denegación de justicia.",
+     "justificacion": "Correcta. Es el remedio que la doctrina propone para el conflicto negativo de competencia."
+    },
+    {
+     "texto": "El foro no conveniente, por ser ese juez el más adecuado.",
+     "justificacion": "Incorrecta. En esa figura el juez es competente y decide no conocer; es el supuesto contrario."
+    },
+    {
+     "texto": "La litispendencia, porque hay dos procesos sobre lo mismo.",
+     "justificacion": "Incorrecta. No hay ningún proceso pendiente: nadie quiso conocer."
+    },
+    {
+     "texto": "La inmunidad de jurisdicción, porque intervienen dos Estados.",
+     "justificacion": "Incorrecta. La inmunidad protege a un Estado extranjero demandado; no crea competencia."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC7-08",
+   "area": 5,
+   "dificultad": 4,
+   "subarea": "Internacional Privado",
+   "tema": "Litispendencia y foro no conveniente",
+   "semana": 7,
+   "resultado": "Analiza litispendencia y foro no conveniente en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "Un juez ecuatoriano competente conoce una demanda. El demandado prueba que el mismo litigio, entre las mismas partes, ya se tramita en otro Estado cuya sentencia tendría aquí efecto de cosa juzgada. ¿Qué figura alega?",
+   "opciones": [
+    {
+     "texto": "Litispendencia internacional.",
+     "justificacion": "Correcta. El mismo litigio pende en otro Estado y su sentencia producirá efectos de cosa juzgada (art. 394 del Código Sánchez de Bustamante, entre Estados contratantes)."
+    },
+    {
+     "texto": "Conexidad internacional.",
+     "justificacion": "Incorrecta. Supone litigios distintos pero vinculados, no el mismo."
+    },
+    {
+     "texto": "Foro no conveniente.",
+     "justificacion": "Incorrecta. Se funda en que otro foro es más adecuado, no en que el litigio ya esté pendiente."
+    },
+    {
+     "texto": "Foro de necesidad.",
+     "justificacion": "Incorrecta. Se aplica cuando ningún juez acepta conocer."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "BUST",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC7-09",
+   "area": 5,
+   "dificultad": 2,
+   "subarea": "Internacional Privado",
+   "tema": "Sumisión tácita",
+   "semana": 7,
+   "resultado": "Aplica sumisión tácita en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Un contrato no contiene cláusula de elección de foro. Demandada ante un juez de otro Estado, una empresa comparece y contesta el fondo sin objetar la competencia. ¿Qué se configura?",
+   "opciones": [
+    {
+     "texto": "Sumisión tácita al juez que conoce.",
+     "justificacion": "Correcta. Comparecer sin objetar la competencia equivale a aceptarla; el Código Sánchez de Bustamante admite la sumisión expresa o tácita (art. 318)."
+    },
+    {
+     "texto": "Sumisión expresa al juez que conoce.",
+     "justificacion": "Incorrecta. La expresa exige una cláusula o declaración de elección de foro."
+    },
+    {
+     "texto": "Reenvío a la ley del juez que conoce.",
+     "justificacion": "Incorrecta. El reenvío se refiere a la ley aplicable, no a la competencia."
+    },
+    {
+     "texto": "Foro exclusivo del juez que conoce.",
+     "justificacion": "Incorrecta. El foro exclusivo lo fija la ley por la materia; no nace de comparecer."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "BUST",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC7-10",
+   "area": 5,
+   "dificultad": 3,
+   "subarea": "Internacional Privado",
+   "tema": "Vínculos más estrechos",
+   "semana": 7,
+   "resultado": "Analiza vínculos más estrechos en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "Un tribunal prescinde de una conexión fija y pondera domicilio, ejecución, idioma y moneda para hallar la ley con la relación más significativa. ¿Qué gana y qué arriesga?",
+   "opciones": [
+    {
+     "texto": "Gana justicia en el caso concreto y arriesga previsibilidad.",
+     "justificacion": "Correcta. La conexión flexible se adapta al caso, pero dificulta saber de antemano qué ley regirá."
+    },
+    {
+     "texto": "Gana previsibilidad y arriesga la justicia del caso concreto.",
+     "justificacion": "Incorrecta. Eso describe a las conexiones rígidas."
+    },
+    {
+     "texto": "Gana rapidez y arriesga la competencia del propio tribunal.",
+     "justificacion": "Incorrecta. El método sirve para hallar la ley aplicable, no la competencia."
+    },
+    {
+     "texto": "Gana uniformidad mundial y arriesga la soberanía del Estado.",
+     "justificacion": "Incorrecta. La uniformidad la busca el método material, mediante normas comunes."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC7-11",
+   "area": 5,
+   "dificultad": 4,
+   "subarea": "Internacional Privado",
+   "tema": "Prueba del fraude a la ley",
+   "semana": 7,
+   "resultado": "Analiza prueba del fraude a la ley en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "Se alega que una persona cambió de domicilio solo para sujetarse a otra ley sucesoria. ¿Cuál es el principal obstáculo para probar el fraude a la ley?",
+   "opciones": [
+    {
+     "texto": "Demostrar la intención de eludir, porque mudarse es un acto lícito.",
+     "justificacion": "Correcta. El elemento material suele ser visible; el intencional debe inferirse de indicios como la cercanía de fechas o el retorno inmediato."
+    },
+    {
+     "texto": "Demostrar el cambio de domicilio, porque nunca deja constancia.",
+     "justificacion": "Incorrecta. El cambio suele poder acreditarse; lo difícil es el propósito."
+    },
+    {
+     "texto": "Demostrar que existe un tratado que tipifique ese fraude.",
+     "justificacion": "Incorrecta. La figura se reconoce en la doctrina; en el ámbito interamericano la recoge el art. 6 de la Convención de 1979."
+    },
+    {
+     "texto": "Demostrar que el juez extranjero actuó también de mala fe.",
+     "justificacion": "Incorrecta. La conducta del juez no es un elemento del fraude a la ley."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CIDIP",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC7-12",
+   "area": 5,
+   "dificultad": 4,
+   "subarea": "Internacional Privado",
+   "tema": "Fraude a la ley y orden público",
+   "semana": 7,
+   "resultado": "Analiza fraude a la ley y orden público en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "La ley extranjera designada por la norma de conflicto, sin que nadie haya alterado conexión alguna, permite un resultado manifiestamente contrario a principios fundamentales del Ecuador. ¿Qué correctivo corresponde?",
+   "opciones": [
+    {
+     "texto": "Orden público internacional, por el contenido de esa ley.",
+     "justificacion": "Correcta. Permite descartar la ley extranjera manifiestamente contraria a los principios del orden público del foro (art. 5 de la Convención Interamericana de 1979, entre Estados parte)."
+    },
+    {
+     "texto": "Fraude a la ley, porque el resultado perjudica a una parte.",
+     "justificacion": "Incorrecta. El fraude exige un cambio de la conexión hecho con intención de eludir."
+    },
+    {
+     "texto": "Reenvío, porque la ley extranjera debe devolver el caso.",
+     "justificacion": "Incorrecta. El reenvío depende de lo que diga la norma de conflicto extranjera, no del resultado."
+    },
+    {
+     "texto": "Calificación, porque debe redefinirse la materia del caso.",
+     "justificacion": "Incorrecta. La calificación ubica el caso en una categoría jurídica; no controla el resultado."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CIDIP",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC7-13",
+   "area": 1,
+   "dificultad": 2,
+   "subarea": "Derechos Humanos",
+   "tema": "Subsidiariedad del sistema internacional",
+   "semana": 7,
+   "resultado": "Explica subsidiariedad del sistema internacional en una situación concreta.",
+   "demanda": "Comprender",
+   "enunciado": "Una víctima quiere ir directamente a la Comisión Interamericana sin usar los recursos judiciales internos, que son accesibles y eficaces. ¿Qué principio lo impide?",
+   "opciones": [
+    {
+     "texto": "El de subsidiariedad, porque el Estado debe poder reparar antes.",
+     "justificacion": "Correcta. La protección internacional es complementaria; por eso se exige agotar los recursos internos (art. 46 de la Convención Americana)."
+    },
+    {
+     "texto": "El de universalidad, porque los derechos rigen en todo lugar.",
+     "justificacion": "Incorrecta. La universalidad se refiere a la titularidad de los derechos, no al acceso."
+    },
+    {
+     "texto": "El de progresividad, porque la protección se amplía por etapas.",
+     "justificacion": "Incorrecta. La progresividad impide retrocesos; no regula el acceso a la Comisión."
+    },
+    {
+     "texto": "El de soberanía, porque ningún órgano externo puede conocer.",
+     "justificacion": "Incorrecta. El Estado aceptó esa competencia al ratificar la Convención."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CADH",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC7-14",
+   "area": 1,
+   "dificultad": 3,
+   "subarea": "Derechos Humanos",
+   "tema": "Acceso a la Corte Interamericana",
+   "semana": 7,
+   "resultado": "Aplica acceso a la Corte Interamericana en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Una organización presenta su demanda directamente ante la Corte Interamericana contra el Ecuador. ¿Qué corresponde?",
+   "opciones": [
+    {
+     "texto": "No es admisible: solo la Comisión y los Estados parte someten casos.",
+     "justificacion": "Correcta. Así lo dispone el art. 61 de la Convención Americana; las personas y organizaciones acuden a la Comisión."
+    },
+    {
+     "texto": "Es admisible, porque el Ecuador aceptó la competencia de la Corte.",
+     "justificacion": "Incorrecta. La aceptación habilita a la Corte a juzgar, pero no cambia quién puede someter el caso."
+    },
+    {
+     "texto": "Es admisible, si acredita que agotó todos los recursos internos.",
+     "justificacion": "Incorrecta. El agotamiento es requisito de la petición ante la Comisión, no una vía directa a la Corte."
+    },
+    {
+     "texto": "No es admisible: las organizaciones no pueden acudir al sistema.",
+     "justificacion": "Incorrecta. Sí pueden presentar peticiones ante la Comisión (art. 44)."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CADH",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC7-15",
+   "area": 1,
+   "dificultad": 3,
+   "subarea": "Derechos Humanos",
+   "tema": "Diferencias entre la Comisión y la Corte",
+   "semana": 7,
+   "resultado": "Analiza diferencias entre la Comisión y la Corte en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "Un ministro afirma que la Comisión Interamericana «dictó sentencia» contra el Ecuador. ¿Por qué se equivoca?",
+   "opciones": [
+    {
+     "texto": "Porque la Comisión emite informes y recomendaciones, no sentencias.",
+     "justificacion": "Correcta. La función jurisdiccional corresponde a la Corte; la Comisión promueve, protege y monitorea."
+    },
+    {
+     "texto": "Porque la Comisión solo absuelve consultas de los Estados.",
+     "justificacion": "Incorrecta. También tramita peticiones, dicta medidas cautelares y realiza visitas."
+    },
+    {
+     "texto": "Porque solo Naciones Unidas puede dictar sentencias contra Estados.",
+     "justificacion": "Incorrecta. La Corte Interamericana dicta sentencias obligatorias en los casos en que es competente."
+    },
+    {
+     "texto": "Porque el Ecuador no ha aceptado la competencia de la Comisión.",
+     "justificacion": "Incorrecta. El Ecuador es parte de la Convención Americana y miembro de la Organización de los Estados Americanos."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CADH",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC7-16",
+   "area": 1,
+   "dificultad": 4,
+   "subarea": "Derechos Humanos",
+   "tema": "Competencia en razón del tiempo",
+   "semana": 7,
+   "resultado": "Analiza competencia en razón del tiempo en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "Se demanda a un Estado ante la Corte Interamericana por una ejecución ocurrida, investigada y archivada por completo antes de que ese Estado aceptara la competencia de la Corte. ¿Qué dimensión de la competencia falla?",
+   "opciones": [
+    {
+     "texto": "La temporal, porque los hechos son anteriores a la aceptación.",
+     "justificacion": "Correcta. La competencia en razón del tiempo exige revisar la vigencia del tratado y la fecha en que se aceptó la competencia."
+    },
+    {
+     "texto": "La personal, porque la víctima no puede ser parte del proceso.",
+     "justificacion": "Incorrecta. La persona sí puede ser presunta víctima; el problema es la fecha de los hechos."
+    },
+    {
+     "texto": "La material, porque la vida no está protegida en la Convención.",
+     "justificacion": "Incorrecta. El derecho a la vida está reconocido en el art. 4."
+    },
+    {
+     "texto": "La territorial, porque los hechos ocurrieron dentro de ese Estado.",
+     "justificacion": "Incorrecta. Que ocurran bajo su jurisdicción es justamente lo que se exige."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CADH",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC7-17",
+   "area": 1,
+   "dificultad": 3,
+   "subarea": "Derechos Humanos",
+   "tema": "Órganos de tratados",
+   "semana": 7,
+   "resultado": "Explica órganos de tratados en una situación concreta.",
+   "demanda": "Comprender",
+   "enunciado": "¿Qué distingue a un comité creado por un tratado de Naciones Unidas del Consejo de Derechos Humanos?",
+   "opciones": [
+    {
+     "texto": "Lo integran expertos independientes que supervisan un tratado.",
+     "justificacion": "Correcta. El Consejo es un órgano intergubernamental, integrado por Estados elegidos por la Asamblea General."
+    },
+    {
+     "texto": "Lo integran Estados elegidos que revisan a todos los países.",
+     "justificacion": "Incorrecta. Esa es la descripción del Consejo, que conduce el Examen Periódico Universal."
+    },
+    {
+     "texto": "Lo integran jueces que dictan sentencias sobre un tratado.",
+     "justificacion": "Incorrecta. Los comités no son tribunales: emiten observaciones y dictámenes."
+    },
+    {
+     "texto": "Lo integran funcionarios que dan apoyo técnico al sistema.",
+     "justificacion": "Incorrecta. Ese papel corresponde a la Oficina del Alto Comisionado."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC7-18",
+   "area": 1,
+   "dificultad": 3,
+   "subarea": "Derechos Humanos",
+   "tema": "Declaración Universal de Derechos Humanos",
+   "semana": 7,
+   "resultado": "Explica declaración Universal de Derechos Humanos en una situación concreta.",
+   "demanda": "Comprender",
+   "enunciado": "En un debate se afirma que la Declaración Universal de 1948 obliga porque «los Estados la ratificaron». ¿Qué precisión corresponde?",
+   "opciones": [
+    {
+     "texto": "Fue proclamada por la Asamblea General; no es un tratado ratificable.",
+     "justificacion": "Correcta. Los Pactos de 1966 convirtieron esos derechos en obligaciones convencionales."
+    },
+    {
+     "texto": "Fue ratificada solo por los Estados fundadores de Naciones Unidas.",
+     "justificacion": "Incorrecta. No estuvo sujeta a ratificación."
+    },
+    {
+     "texto": "Fue ratificada, pero perdió vigencia al aprobarse los Pactos.",
+     "justificacion": "Incorrecta. Ni fue ratificada ni perdió su valor como estándar común."
+    },
+    {
+     "texto": "Fue dictada por una corte y por eso obliga sin ratificación.",
+     "justificacion": "Incorrecta. No es una decisión judicial, sino una resolución de la Asamblea General."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC7-19",
+   "area": 1,
+   "dificultad": 3,
+   "subarea": "Derechos Humanos",
+   "tema": "Medidas cautelares y provisionales",
+   "semana": 7,
+   "resultado": "Aplica medidas cautelares y provisionales en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Un líder comunitario recibe amenazas de muerte inminentes y no existe aún caso ante la Corte Interamericana. Su defensa quiere una medida urgente del sistema. ¿Ante quién la pide?",
+   "opciones": [
+    {
+     "texto": "Ante la Comisión, como medidas cautelares.",
+     "justificacion": "Correcta. La Comisión puede otorgarlas en situaciones graves y urgentes; la Corte dicta medidas provisionales y, en asuntos aún no sometidos, actúa a solicitud de la Comisión (art. 63 num. 2 de la Convención)."
+    },
+    {
+     "texto": "Ante la Corte, como medidas cautelares.",
+     "justificacion": "Incorrecta. La Corte dicta medidas provisionales y, si el asunto no le ha sido sometido, solo a solicitud de la Comisión."
+    },
+    {
+     "texto": "Ante el Consejo de Derechos Humanos, como sentencia urgente.",
+     "justificacion": "Incorrecta. El Consejo no dicta sentencias."
+    },
+    {
+     "texto": "Ante la Asamblea General de la Organización, como resolución.",
+     "justificacion": "Incorrecta. No es el órgano que tramita estas medidas."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CADH",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC7-20",
+   "area": 1,
+   "dificultad": 3,
+   "subarea": "Derechos Humanos",
+   "tema": "Obligaciones de respetar y garantizar",
+   "semana": 7,
+   "resultado": "Analiza obligaciones de respetar y garantizar en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "Un grupo armado privado desaparece a una persona. Las autoridades conocían el riesgo y no hicieron nada para evitarlo ni investigaron. ¿Puede responder internacionalmente el Estado?",
+   "opciones": [
+    {
+     "texto": "Sí, por incumplir su deber de garantía frente a actos de terceros.",
+     "justificacion": "Correcta. Desde el caso Velásquez Rodríguez vs. Honduras (1988), el Estado debe prevenir, investigar y sancionar; puede responder por falta de diligencia ante actos de particulares (art. 1 num. 1 de la Convención)."
+    },
+    {
+     "texto": "No, porque el Estado solo responde por los actos de sus agentes.",
+     "justificacion": "Incorrecta. El deber de garantía abarca la prevención e investigación de actos de terceros."
+    },
+    {
+     "texto": "Sí, porque todo delito cometido en su territorio le es atribuible.",
+     "justificacion": "Incorrecta. No hay responsabilidad automática: se requiere conocimiento del riesgo o falta de la debida diligencia."
+    },
+    {
+     "texto": "No, hasta que se condene penalmente a los autores materiales.",
+     "justificacion": "Incorrecta. La responsabilidad del Estado es distinta de la responsabilidad penal individual."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CADH",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC7-21",
+   "area": 1,
+   "dificultad": 4,
+   "subarea": "Derechos Humanos",
+   "tema": "Responsabilidad estatal y responsabilidad penal",
+   "semana": 7,
+   "resultado": "Analiza responsabilidad estatal y responsabilidad penal en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "Un condenado por homicidio alega ante la Corte Interamericana que su confesión se obtuvo con tortura. El Estado responde que el hombre es culpable del crimen. ¿Es una defensa suficiente?",
+   "opciones": [
+    {
+     "texto": "No, porque la Corte juzga la conducta del Estado, no la culpabilidad.",
+     "justificacion": "Correcta. La responsabilidad internacional del Estado no se confunde con la responsabilidad penal de las personas; la prohibición de la tortura protege también al culpable."
+    },
+    {
+     "texto": "Sí, porque quien delinque pierde la protección de la Convención.",
+     "justificacion": "Incorrecta. Los derechos humanos corresponden a toda persona y son inalienables."
+    },
+    {
+     "texto": "Sí, porque la Corte debe confirmar primero la condena interna.",
+     "justificacion": "Incorrecta. La Corte no actúa como tribunal penal de alzada."
+    },
+    {
+     "texto": "No, porque la Corte debe declarar antes la inocencia del hombre.",
+     "justificacion": "Incorrecta. No le corresponde pronunciarse sobre inocencia o culpabilidad."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CADH",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC7-22",
+   "area": 1,
+   "dificultad": 3,
+   "subarea": "Derechos Humanos",
+   "tema": "Excepciones al agotamiento de recursos",
+   "semana": 7,
+   "resultado": "Aplica excepciones al agotamiento de recursos en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Una petición se presenta a la Comisión cuando el juicio interno lleva nueve años sin sentencia por demora imputable a los jueces. El Estado alega falta de agotamiento. ¿Qué responde la víctima?",
+   "opciones": [
+    {
+     "texto": "Que hay retardo injustificado, una excepción a esa exigencia.",
+     "justificacion": "Correcta. El art. 46 num. 2 lit. c de la Convención exceptúa el retardo injustificado en la decisión de los recursos."
+    },
+    {
+     "texto": "Que nunca se exige agotar recursos en materia de derechos humanos.",
+     "justificacion": "Incorrecta. La regla general sí lo exige (art. 46 num. 1 lit. a)."
+    },
+    {
+     "texto": "Que debe esperar la sentencia y pedir luego la reapertura.",
+     "justificacion": "Incorrecta. La excepción existe precisamente para no obligar a esperar indefinidamente."
+    },
+    {
+     "texto": "Que el plazo de seis meses reemplaza al agotamiento interno.",
+     "justificacion": "Incorrecta. Son requisitos distintos, y la excepción opera sobre ambos (art. 46 num. 2)."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CADH",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC7-23",
+   "area": 1,
+   "dificultad": 2,
+   "subarea": "Derechos Humanos",
+   "tema": "Características de los derechos humanos",
+   "semana": 7,
+   "resultado": "Aplica características de los derechos humanos en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Un contrato laboral incluye una cláusula por la que el trabajador «acepta perder» su derecho a no ser discriminado. ¿Qué característica de los derechos humanos se opone?",
+   "opciones": [
+    {
+     "texto": "Su irrenunciabilidad.",
+     "justificacion": "Correcta. El titular no puede despojarse de ellos ni siquiera con su consentimiento; el art. 11 num. 6 de la Constitución los declara inalienables e irrenunciables."
+    },
+    {
+     "texto": "Su origen contractual.",
+     "justificacion": "Incorrecta. Los derechos humanos no nacen de un contrato, sino de la dignidad de la persona."
+    },
+    {
+     "texto": "Su jerarquía variable.",
+     "justificacion": "Incorrecta. La Constitución los declara de igual jerarquía (art. 11 num. 6)."
+    },
+    {
+     "texto": "Su carácter prescriptible.",
+     "justificacion": "Incorrecta. Son imprescriptibles: no se pierden por el paso del tiempo."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CRE",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC7-24",
+   "area": 1,
+   "dificultad": 3,
+   "subarea": "Derechos Humanos",
+   "tema": "Examen Periódico Universal",
+   "semana": 7,
+   "resultado": "Explica examen Periódico Universal en una situación concreta.",
+   "demanda": "Comprender",
+   "enunciado": "¿Qué valor tienen las recomendaciones que un Estado acepta en el Examen Periódico Universal?",
+   "opciones": [
+    {
+     "texto": "Orientan compromisos de implementación, sin ser una sentencia.",
+     "justificacion": "Correcta. Es un mecanismo de supervisión entre Estados; no declara responsabilidad internacional."
+    },
+    {
+     "texto": "Obligan como una sentencia contenciosa definitiva e inapelable.",
+     "justificacion": "Incorrecta. Ese efecto corresponde a los fallos de la Corte Interamericana (arts. 67 y 68 de la Convención Americana)."
+    },
+    {
+     "texto": "Carecen de todo efecto, porque el Estado puede rechazarlas.",
+     "justificacion": "Incorrecta. Las aceptadas generan compromisos sujetos a seguimiento."
+    },
+    {
+     "texto": "Reforman la Constitución del Estado desde que son aceptadas.",
+     "justificacion": "Incorrecta. No producen reformas automáticas del derecho interno."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CADH",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC8-01",
+   "area": 5,
+   "dificultad": 3,
+   "subarea": "Laboral",
+   "tema": "Elementos del contrato de trabajo",
+   "semana": 8,
+   "resultado": "Analiza elementos del contrato de trabajo en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "Una diseñadora firma un «contrato civil de servicios», pero cumple horario, recibe órdenes diarias, trabaja personalmente y cobra cada mes. ¿Qué relación existe?",
+   "opciones": [
+    {
+     "texto": "Laboral, porque los hechos muestran dependencia y remuneración.",
+     "justificacion": "Correcta. Concurren servicios lícitos y personales, dependencia y remuneración (art. 8 del Código del Trabajo); prevalece la realidad sobre el nombre."
+    },
+    {
+     "texto": "Civil, porque las partes eligieron libremente ese contrato.",
+     "justificacion": "Incorrecta. El nombre del documento no desplaza a los hechos ni a derechos irrenunciables."
+    },
+    {
+     "texto": "Civil, porque los servicios profesionales nunca son laborales.",
+     "justificacion": "Incorrecta. Lo son si se prestan con dependencia; la autonomía es la que marca la diferencia."
+    },
+    {
+     "texto": "Laboral, solo desde que un inspector registre el contrato.",
+     "justificacion": "Incorrecta. La relación existe por los hechos, no por el registro."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CT",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC8-02",
+   "area": 5,
+   "dificultad": 3,
+   "subarea": "Laboral",
+   "tema": "Período de prueba y forma escrita",
+   "semana": 8,
+   "resultado": "Aplica período de prueba y forma escrita en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Un empleador contrata verbalmente a un chofer y a los cuarenta días lo separa «por no superar la prueba». ¿Qué consecuencia tiene?",
+   "opciones": [
+    {
+     "texto": "Hay despido intempestivo: la prueba debía constar por escrito.",
+     "justificacion": "Correcta. El art. 19 exige forma escrita para los contratos con período de prueba; quien omitió escribirlo no puede invocar esa ventaja."
+    },
+    {
+     "texto": "No hay despido: la ley presume una prueba de noventa días.",
+     "justificacion": "Incorrecta. El período de prueba no se presume; debe pactarse por escrito (arts. 15 y 19)."
+    },
+    {
+     "texto": "El contrato es nulo y solo se pagan los días trabajados.",
+     "justificacion": "Incorrecta. El contrato de trabajo verbal es válido; la falta de escrito no perjudica al trabajador."
+    },
+    {
+     "texto": "Hay desahucio y se paga solo el veinticinco por ciento.",
+     "justificacion": "Incorrecta. El desahucio es un aviso del trabajador (art. 184), no una facultad del empleador."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CT",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC8-03",
+   "area": 5,
+   "dificultad": 3,
+   "subarea": "Laboral",
+   "tema": "Contrato eventual",
+   "semana": 8,
+   "resultado": "Aplica contrato eventual en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Una empresa contrata a una persona por cuatro meses para reemplazar a una trabajadora con licencia. ¿Qué modalidad corresponde y con qué recargo?",
+   "opciones": [
+    {
+     "texto": "Eventual, con recargo del 35 % sobre el valor de la hora.",
+     "justificacion": "Correcta. Sirve para reemplazos o mayor demanda, hasta 180 días en un lapso de 365 (art. 17 del Código del Trabajo)."
+    },
+    {
+     "texto": "Ocasional, con recargo del 35 % sobre el valor de la hora.",
+     "justificacion": "Incorrecta. El ocasional atiende necesidades emergentes no habituales y no pasa de 30 días al año."
+    },
+    {
+     "texto": "De temporada, sin recargo y con derecho a ser llamada siempre.",
+     "justificacion": "Incorrecta. La temporada exige labores cíclicas o periódicas."
+    },
+    {
+     "texto": "Indefinido, porque ya no existe ninguna modalidad temporal.",
+     "justificacion": "Incorrecta. El art. 14 mantiene como excepciones los eventuales, ocasionales y de temporada, entre otros."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CT",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC8-04",
+   "area": 5,
+   "dificultad": 3,
+   "subarea": "Laboral",
+   "tema": "Contrato de temporada",
+   "semana": 8,
+   "resultado": "Aplica contrato de temporada en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Una florícola ocupa cada febrero, por cinco años, a los mismos trabajadores. Este año no los llama y contrata a otros. ¿Qué pueden alegar?",
+   "opciones": [
+    {
+     "texto": "Despido intempestivo, por no haber sido llamados a la temporada.",
+     "justificacion": "Correcta. En el contrato de temporada hay derecho a ser llamado cada temporada; no hacerlo configura despido intempestivo (art. 17)."
+    },
+    {
+     "texto": "Nada, porque cada temporada termina sin generar estabilidad.",
+     "justificacion": "Incorrecta. La estabilidad consiste precisamente en el derecho a ser llamado de nuevo."
+    },
+    {
+     "texto": "Visto bueno, porque la empresa cometió una falta disciplinaria.",
+     "justificacion": "Incorrecta. El visto bueno se pide durante una relación vigente; aquí la omisión equivale a despedir."
+    },
+    {
+     "texto": "Horas extraordinarias, por el trabajo que dejaron de realizar.",
+     "justificacion": "Incorrecta. No hay horas trabajadas que recargar."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CT",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC8-05",
+   "area": 5,
+   "dificultad": 4,
+   "subarea": "Laboral",
+   "tema": "Contratos de grupo y de equipo",
+   "semana": 8,
+   "resultado": "Analiza contratos de grupo y de equipo en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "Un hotel contrata a una orquesta como unidad, sin distinguir derechos entre sus músicos, y despide a la violinista. ¿Qué efecto produce?",
+   "opciones": [
+    {
+     "texto": "Equivale a despedir a todos, por ser un contrato de equipo.",
+     "justificacion": "Correcta. En el contrato de equipo el despido de un miembro significa el de todo el equipo, salvo las faltas graves previstas en la ley (art. 32)."
+    },
+    {
+     "texto": "Afecta solo a la violinista, por ser un contrato de grupo.",
+     "justificacion": "Incorrecta. En el de grupo el empleador conserva sus derechos y deberes frente a cada uno (art. 31); aquí se contrató a la unidad."
+    },
+    {
+     "texto": "No produce efectos, porque decide el director de la orquesta.",
+     "justificacion": "Incorrecta. El despido sí surte efectos; el jefe del equipo no los impide."
+    },
+    {
+     "texto": "Afecta solo a la violinista, si la orquesta consigue sustituta.",
+     "justificacion": "Incorrecta. La sustitución es otra vía (art. 34); no cambia el efecto del despido directo."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CT",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC8-06",
+   "area": 5,
+   "dificultad": 3,
+   "subarea": "Laboral",
+   "tema": "Jornada nocturna",
+   "semana": 8,
+   "resultado": "Aplica jornada nocturna en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Una enfermera cumple su jornada ordinaria de 22:00 a 06:00. ¿Qué recargo le corresponde por ese horario?",
+   "opciones": [
+    {
+     "texto": "El 25 %, por ser jornada nocturna ordinaria.",
+     "justificacion": "Correcta. La jornada nocturna va de las 19:00 a las 06:00 y se paga con 25 % de aumento (art. 49 del Código del Trabajo)."
+    },
+    {
+     "texto": "El 50 %, por ser jornada suplementaria.",
+     "justificacion": "Incorrecta. No son horas adicionales a la jornada ordinaria."
+    },
+    {
+     "texto": "El 100 %, por trabajar después de medianoche.",
+     "justificacion": "Incorrecta. Ese recargo rige para horas suplementarias entre las 24:00 y las 06:00."
+    },
+    {
+     "texto": "Ninguno, porque es su horario habitual.",
+     "justificacion": "Incorrecta. La habitualidad no elimina el recargo nocturno."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CT",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC8-07",
+   "area": 5,
+   "dificultad": 4,
+   "subarea": "Laboral",
+   "tema": "Horas suplementarias",
+   "semana": 8,
+   "resultado": "Aplica horas suplementarias en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Un trabajador termina su jornada a las 21:00 y, con convenio y autorización, sigue hasta las 02:00 del día siguiente para concluir una obra. ¿Es válida esa extensión y cómo se paga lo permitido?",
+   "opciones": [
+    {
+     "texto": "Excede el límite diario: hasta cuatro horas, tres al 50 % y una al 100 %.",
+     "justificacion": "Correcta. El art. 55 fija un máximo de cuatro horas diarias; el recargo es del 50 % hasta las 24:00 y del 100 % entre las 24:00 y las 06:00. Las horas excedidas igual deben pagarse."
+    },
+    {
+     "texto": "Es válida: las cinco horas se pagan con un recargo del 50 %.",
+     "justificacion": "Incorrecta. Supera las cuatro horas diarias y olvida el 100 % después de medianoche."
+    },
+    {
+     "texto": "Es válida: las cinco horas se pagan con un recargo del 25 %.",
+     "justificacion": "Incorrecta. Ese es el recargo de la jornada nocturna ordinaria."
+    },
+    {
+     "texto": "Es inválida, y por eso el trabajador no cobra ninguna hora.",
+     "justificacion": "Incorrecta. El exceso es imputable al empleador; el trabajo realizado se remunera."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CT",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC8-08",
+   "area": 5,
+   "dificultad": 3,
+   "subarea": "Laboral",
+   "tema": "Vacaciones por antigüedad",
+   "semana": 8,
+   "resultado": "Aplica vacaciones por antigüedad en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Una trabajadora cumple ocho años continuos con el mismo empleador. ¿Cuántos días de vacaciones le corresponden por el último año?",
+   "opciones": [
+    {
+     "texto": "Dieciocho días.",
+     "justificacion": "Correcta. Son quince días más uno por cada año que exceda de cinco: 15 + 3 (art. 69 del Código del Trabajo)."
+    },
+    {
+     "texto": "Quince días.",
+     "justificacion": "Incorrecta. Ese es el mínimo hasta el quinto año."
+    },
+    {
+     "texto": "Veintitrés días.",
+     "justificacion": "Incorrecta. Suma ocho días, pero solo cuentan los años que exceden de cinco."
+    },
+    {
+     "texto": "Treinta días.",
+     "justificacion": "Incorrecta. El tope son quince días adicionales, que ella todavía no alcanza."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CT",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC8-09",
+   "area": 5,
+   "dificultad": 3,
+   "subarea": "Laboral",
+   "tema": "Licencia por paternidad",
+   "semana": 8,
+   "resultado": "Aplica licencia por paternidad en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "En 2026 un trabajador privado tiene un hijo por parto normal, sin complicaciones. ¿Cuántos días de licencia remunerada le corresponden?",
+   "opciones": [
+    {
+     "texto": "Quince días.",
+     "justificacion": "Correcta. El art. 152 del Código del Trabajo, tras la Ley Orgánica del Derecho al Cuidado Humano de 2023, fija quince días para el parto normal."
+    },
+    {
+     "texto": "Diez días.",
+     "justificacion": "Incorrecta. Era el plazo anterior a la reforma de 2023 y todavía aparece en materiales de estudio."
+    },
+    {
+     "texto": "Cinco días.",
+     "justificacion": "Incorrecta. Cinco días es lo que se añade por cesárea o nacimiento múltiple."
+    },
+    {
+     "texto": "Doce semanas.",
+     "justificacion": "Incorrecta. Ese es el período de la licencia de maternidad."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CT",
+    "LOCH"
+   ]
+  },
+  {
+   "id": "SIC8-10",
+   "area": 5,
+   "dificultad": 3,
+   "subarea": "Laboral",
+   "tema": "Jornada de lactancia",
+   "semana": 8,
+   "resultado": "Aplica jornada de lactancia en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Una trabajadora termina su licencia de maternidad y su empleador le ofrece seis horas diarias solo por doce meses. ¿Es correcto según el texto vigente?",
+   "opciones": [
+    {
+     "texto": "No, la jornada de seis horas dura quince meses después de la licencia.",
+     "justificacion": "Correcta. Así lo dispone el art. 155 del Código del Trabajo en su texto vigente."
+    },
+    {
+     "texto": "Sí, doce meses contados desde la fecha del parto.",
+     "justificacion": "Incorrecta. Corresponde a la regla anterior a la reforma de 2023."
+    },
+    {
+     "texto": "No, la jornada debe reducirse a cuatro horas por doce meses.",
+     "justificacion": "Incorrecta. La jornada de la madre lactante es de seis horas."
+    },
+    {
+     "texto": "Sí, porque la duración la fija libremente el empleador.",
+     "justificacion": "Incorrecta. Es un mínimo legal; no depende del empleador."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CT",
+    "LOCH"
+   ]
+  },
+  {
+   "id": "SIC8-11",
+   "area": 5,
+   "dificultad": 4,
+   "subarea": "Laboral",
+   "tema": "Indemnización por despido intempestivo",
+   "semana": 8,
+   "resultado": "Aplica indemnización por despido intempestivo en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Un trabajador con cuatro años y dos meses de servicio y una última remuneración de 800 dólares es despedido intempestivamente. ¿Cuánto suman la indemnización del art. 188 y la bonificación por cuatro años completos del art. 185?",
+   "opciones": [
+    {
+     "texto": "4.800 dólares.",
+     "justificacion": "Correcta. Pasados tres años se paga un mes por año y la fracción cuenta como año completo: 5 × 800 = 4.000. La bonificación es 25 % × 800 × 4 = 800."
+    },
+    {
+     "texto": "3.200 dólares.",
+     "justificacion": "Incorrecta. Omite que la fracción de año se cuenta como año completo y no suma la bonificación."
+    },
+    {
+     "texto": "2.400 dólares.",
+     "justificacion": "Incorrecta. Tres meses es la indemnización de quien tiene hasta tres años de servicio."
+    },
+    {
+     "texto": "4.000 dólares.",
+     "justificacion": "Incorrecta. Es solo la indemnización; falta la bonificación por desahucio."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CT",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC8-12",
+   "area": 5,
+   "dificultad": 3,
+   "subarea": "Laboral",
+   "tema": "Tope de la indemnización por despido",
+   "semana": 8,
+   "resultado": "Aplica tope de la indemnización por despido en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Un trabajador con treinta años de servicio es despedido intempestivamente. ¿Cuántos meses de remuneración recibe como indemnización general?",
+   "opciones": [
+    {
+     "texto": "Veinticinco meses, que es el máximo legal.",
+     "justificacion": "Correcta. El art. 188 reconoce un mes por año sin pasar de veinticinco, aparte de la bonificación y la jubilación patronal que correspondan."
+    },
+    {
+     "texto": "Treinta meses, uno por cada año completo.",
+     "justificacion": "Incorrecta. Supera el tope legal."
+    },
+    {
+     "texto": "Tres meses, como en cualquier despido.",
+     "justificacion": "Incorrecta. Tres meses rige hasta los tres años de servicio."
+    },
+    {
+     "texto": "Doce meses, por la estabilidad alcanzada.",
+     "justificacion": "Incorrecta. Doce meses es una indemnización especial de otros supuestos."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CT",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC8-13",
+   "area": 5,
+   "dificultad": 4,
+   "subarea": "Laboral",
+   "tema": "Despido ineficaz",
+   "semana": 8,
+   "resultado": "Aplica despido ineficaz en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Una trabajadora embarazada es despedida el 1 de marzo y consulta a su abogada el 15 de mayo. Quiere que el despido se declare ineficaz. ¿Cuál es el problema?",
+   "opciones": [
+    {
+     "texto": "La acción debía presentarse en un máximo de treinta días.",
+     "justificacion": "Correcta. El art. 195.2 del Código del Trabajo fija ese plazo; vencido, debe evaluar las demás acciones por despido."
+    },
+    {
+     "texto": "La acción solo la puede proponer el inspector del trabajo.",
+     "justificacion": "Incorrecta. La presenta la persona afectada ante la jueza o juez del trabajo."
+    },
+    {
+     "texto": "La acción exige haber renunciado antes al reintegro.",
+     "justificacion": "Incorrecta. El reintegro es precisamente uno de sus efectos."
+    },
+    {
+     "texto": "La acción exige que el parto ya haya ocurrido.",
+     "justificacion": "Incorrecta. Protege desde la gestación (art. 195.1)."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CT",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC8-14",
+   "area": 5,
+   "dificultad": 3,
+   "subarea": "Laboral",
+   "tema": "Efectos del despido ineficaz",
+   "semana": 8,
+   "resultado": "Aplica efectos del despido ineficaz en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Declarada la ineficacia del despido de una trabajadora embarazada, ella decide no volver. ¿Qué recibe además de la indemnización general por despido?",
+   "opciones": [
+    {
+     "texto": "El valor de un año de la remuneración que percibía.",
+     "justificacion": "Correcta. Lo dispone el art. 195.3 cuando la persona decide no continuar la relación."
+    },
+    {
+     "texto": "El valor de seis meses de la remuneración que percibía.",
+     "justificacion": "Incorrecta. Ese monto corresponde a otra indemnización especial, por enfermedad no profesional."
+    },
+    {
+     "texto": "Nada más, porque rechazó el reintegro que se le ofrecía.",
+     "justificacion": "Incorrecta. Rechazar el reintegro no extingue la indemnización adicional."
+    },
+    {
+     "texto": "El triple de la última remuneración mensual que percibía.",
+     "justificacion": "Incorrecta. No es la consecuencia prevista para este caso."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CT",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC8-15",
+   "area": 5,
+   "dificultad": 2,
+   "subarea": "Laboral",
+   "tema": "Visto bueno",
+   "semana": 8,
+   "resultado": "Analiza visto bueno en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "El inspector concede el visto bueno a un empleador y el trabajador demanda después el pago de indemnizaciones. ¿Qué valor tiene la resolución del inspector en ese juicio?",
+   "opciones": [
+    {
+     "texto": "Vale como informe que el juez aprecia con criterio judicial.",
+     "justificacion": "Correcta. El art. 183 del Código del Trabajo impide tratarla como cosa juzgada."
+    },
+    {
+     "texto": "Tiene efecto de cosa juzgada y obliga al juez laboral.",
+     "justificacion": "Incorrecta. Es una resolución administrativa que el juez puede valorar en contra."
+    },
+    {
+     "texto": "Carece de valor, porque solo el juez da el visto bueno.",
+     "justificacion": "Incorrecta. La ley asigna la calificación de la causa al inspector."
+    },
+    {
+     "texto": "Es un título ejecutivo a favor del empleador solicitante.",
+     "justificacion": "Incorrecta. No declara una obligación de pago ejecutable."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CT",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC8-16",
+   "area": 5,
+   "dificultad": 3,
+   "subarea": "Laboral",
+   "tema": "Comité de empresa",
+   "semana": 8,
+   "resultado": "Aplica comité de empresa en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "En una empresa privada de ochenta trabajadores, treinta y ocho asisten a la asamblea para formar un comité de empresa. ¿Pueden constituirlo?",
+   "opciones": [
+    {
+     "texto": "No, falta más de la mitad, aunque sí alcanzan para un sindicato.",
+     "justificacion": "Correcta. El comité de empresa requiere más del 50 % de los trabajadores y nunca menos de treinta (art. 452); el sindicato, treinta fundadores (art. 443)."
+    },
+    {
+     "texto": "Sí, porque superan el mínimo de treinta trabajadores.",
+     "justificacion": "Incorrecta. Treinta es el piso, pero el comité exige además la mayoría."
+    },
+    {
+     "texto": "No, y tampoco alcanzan el número exigido para un sindicato.",
+     "justificacion": "Incorrecta. Treinta y ocho supera los treinta fundadores que pide el art. 443."
+    },
+    {
+     "texto": "Sí, si el empleador autoriza por escrito la constitución.",
+     "justificacion": "Incorrecta. La constitución no requiere autorización previa (art. 440)."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CT",
+    "CRE",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC8-17",
+   "area": 5,
+   "dificultad": 4,
+   "subarea": "Laboral",
+   "tema": "Protección al constituir una asociación",
+   "semana": 8,
+   "resultado": "Analiza protección al constituir una asociación en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "Los trabajadores notifican al inspector el lunes que se reunieron para formar un sindicato. El jueves, antes de que el empleador sea notificado, este despide a uno que no fue a la asamblea. ¿Hay infracción?",
+   "opciones": [
+    {
+     "texto": "Sí, la protección rige desde la notificación al inspector.",
+     "justificacion": "Correcta. El art. 452 prohíbe despedir desde esa notificación hasta que se integre la primera directiva; la violación se indemniza con un año de sueldo (art. 455)."
+    },
+    {
+     "texto": "No, porque el empleador todavía no conocía la notificación.",
+     "justificacion": "Incorrecta. La ley fija el inicio en la notificación al inspector, no en la del empleador."
+    },
+    {
+     "texto": "No, porque el trabajador despedido no asistió a la asamblea.",
+     "justificacion": "Incorrecta. La prohibición ampara a los trabajadores de la empresa, asistan o no."
+    },
+    {
+     "texto": "Sí, pero solo si el despedido integra luego la directiva.",
+     "justificacion": "Incorrecta. La garantía de los dirigentes es otra (art. 187)."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CT",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC8-18",
+   "area": 5,
+   "dificultad": 3,
+   "subarea": "Laboral",
+   "tema": "Efectos del contrato colectivo",
+   "semana": 8,
+   "resultado": "Analiza efectos del contrato colectivo en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "Un trabajador que nunca se afilió al comité de empresa reclama el bono pactado en el contrato colectivo. ¿Tiene derecho?",
+   "opciones": [
+    {
+     "texto": "Sí, porque ampara a todos los trabajadores, afiliados o no.",
+     "justificacion": "Correcta. Lo dispone el art. 220; además, sus condiciones se incorporan a los contratos individuales (art. 244)."
+    },
+    {
+     "texto": "No, porque el contrato solo beneficia a los firmantes.",
+     "justificacion": "Incorrecta. Su eficacia alcanza a trabajadores que no intervinieron."
+    },
+    {
+     "texto": "Sí, pero solo desde que se afilie y pague las cuotas.",
+     "justificacion": "Incorrecta. La afiliación es voluntaria y no condiciona el beneficio."
+    },
+    {
+     "texto": "No, salvo que su contrato individual repita la cláusula.",
+     "justificacion": "Incorrecta. La incorporación opera por mandato de la ley (art. 244)."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CT",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC8-19",
+   "area": 5,
+   "dificultad": 4,
+   "subarea": "Laboral",
+   "tema": "Huelga legal e ilícita",
+   "semana": 8,
+   "resultado": "Analiza huelga legal e ilícita en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "En una huelga declarada por falta de respuesta al pliego de peticiones no hay violencia ni daños. El empleador despide a los huelguistas por «abandono». ¿Es válido?",
+   "opciones": [
+    {
+     "texto": "No, porque la huelga suspende los contratos y no los termina.",
+     "justificacion": "Correcta. El art. 511 dispone la suspensión; solo la huelga ilícita, con violencia o daños considerables, permite despedir (art. 513)."
+    },
+    {
+     "texto": "Sí, porque dejar de trabajar equivale siempre a abandono.",
+     "justificacion": "Incorrecta. La huelga es un derecho reconocido (art. 467 y art. 326 num. 14 de la Constitución)."
+    },
+    {
+     "texto": "Sí, porque el pliego sin respuesta no autoriza la huelga.",
+     "justificacion": "Incorrecta. La falta de contestación es uno de los casos del art. 497."
+    },
+    {
+     "texto": "No, porque durante la huelga el contrato sigue sin cambio alguno.",
+     "justificacion": "Incorrecta. El contrato sí se altera: queda suspendido mientras dure."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CT",
+    "CRE",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC8-20",
+   "area": 5,
+   "dificultad": 3,
+   "subarea": "Laboral",
+   "tema": "Paro patronal",
+   "semana": 8,
+   "resultado": "Explica paro patronal en una situación concreta.",
+   "demanda": "Comprender",
+   "enunciado": "¿Qué diferencia al paro autorizado de la huelga legal en cuanto a quién suspende el trabajo y al pago de remuneraciones?",
+   "opciones": [
+    {
+     "texto": "El paro lo acuerda el empleador y no se pagan remuneraciones.",
+     "justificacion": "Correcta. El art. 525 lo define como suspensión acordada por el empleador; autorizado, los contratos quedan suspensos sin remuneración (art. 533)."
+    },
+    {
+     "texto": "El paro lo acuerdan los trabajadores y se pagan remuneraciones.",
+     "justificacion": "Incorrecta. Esa es la huelga legal, que por regla se paga (art. 504)."
+    },
+    {
+     "texto": "El paro lo ordena el juez y se paga la mitad de lo debido.",
+     "justificacion": "Incorrecta. La ley no contempla esa figura."
+    },
+    {
+     "texto": "El paro lo acuerda el empleador y termina los contratos.",
+     "justificacion": "Incorrecta. Los suspende; al reanudarse, vuelven los trabajadores."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CT",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC9-01",
+   "area": 2,
+   "dificultad": 2,
+   "subarea": "Derecho Penal (parte general)",
+   "tema": "Escuelas penales: clásica y positiva",
+   "semana": 9,
+   "resultado": "Explica escuelas penales: clásica y positiva en una situación concreta.",
+   "demanda": "Comprender",
+   "enunciado": "Un autor sostiene que el delito es fruto de una decisión libre y que la pena debe ser proporcional al hecho. ¿A qué escuela corresponde?",
+   "opciones": [
+    {
+     "texto": "A la clásica, que se apoya en el libre albedrío.",
+     "justificacion": "Correcta. Beccaria y Carrara centran la responsabilidad en el acto libre y en la proporcionalidad de la pena."
+    },
+    {
+     "texto": "A la positiva, que se apoya en la peligrosidad.",
+     "justificacion": "Incorrecta. La positiva explica el delito por causas que condicionan a la persona."
+    },
+    {
+     "texto": "A la positiva, que se apoya en la defensa social.",
+     "justificacion": "Incorrecta. La defensa social reemplaza en esa escuela al libre albedrío."
+    },
+    {
+     "texto": "A la clásica, que se apoya en el método experimental.",
+     "justificacion": "Incorrecta. El método de observación y verificación es propio de la escuela positiva."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "MATP"
+   ]
+  },
+  {
+   "id": "SIC9-02",
+   "area": 2,
+   "dificultad": 3,
+   "subarea": "Derecho Penal (parte general)",
+   "tema": "Escuela positiva y peligrosidad",
+   "semana": 9,
+   "resultado": "Analiza escuela positiva y peligrosidad en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "Una norma propone internar a personas «peligrosas» que no han cometido delito alguno. ¿Qué escuela la inspira y qué principio vigente la impide?",
+   "opciones": [
+    {
+     "texto": "La positiva; la impide el principio de legalidad penal.",
+     "justificacion": "Correcta. La positiva mira la peligrosidad del autor; el art. 76 num. 3 de la Constitución solo permite sancionar actos tipificados al momento de cometerse."
+    },
+    {
+     "texto": "La clásica; la impide el principio de oportunidad.",
+     "justificacion": "Incorrecta. La clásica parte del hecho cometido, y la oportunidad regula si la Fiscalía persigue ciertos delitos."
+    },
+    {
+     "texto": "La positiva; la impide el principio de oralidad.",
+     "justificacion": "Incorrecta. La oralidad es una forma de los procesos, no un límite al poder de castigar."
+    },
+    {
+     "texto": "La clásica; la impide el principio de publicidad.",
+     "justificacion": "Incorrecta. La publicidad se refiere al desarrollo del proceso."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CRE",
+    "MATP"
+   ]
+  },
+  {
+   "id": "SIC9-03",
+   "area": 2,
+   "dificultad": 2,
+   "subarea": "Derecho Penal (parte general)",
+   "tema": "Beccaria y la pena",
+   "semana": 9,
+   "resultado": "Explica beccaria y la pena en una situación concreta.",
+   "demanda": "Comprender",
+   "enunciado": "Según Beccaria, ¿qué hace eficaz a una pena?",
+   "opciones": [
+    {
+     "texto": "Que sea pronta, cierta y proporcional al delito.",
+     "justificacion": "Correcta. Para Beccaria previene más la certeza del castigo que su crueldad."
+    },
+    {
+     "texto": "Que sea cruel, para que cause mayor temor.",
+     "justificacion": "Incorrecta. Beccaria criticó la crueldad y la tortura."
+    },
+    {
+     "texto": "Que sea secreta, para evitar el escándalo.",
+     "justificacion": "Incorrecta. Defendió procesos y leyes públicos."
+    },
+    {
+     "texto": "Que sea indeterminada, según cada delincuente.",
+     "justificacion": "Incorrecta. La medida según el delincuente es propia de la escuela positiva."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "MATP"
+   ]
+  },
+  {
+   "id": "SIC9-04",
+   "area": 2,
+   "dificultad": 3,
+   "subarea": "Derecho Penal (parte general)",
+   "tema": "Garofalo y el delito natural",
+   "semana": 9,
+   "resultado": "Explica garofalo y el delito natural en una situación concreta.",
+   "demanda": "Comprender",
+   "enunciado": "¿Qué quiso explicar Garofalo con la noción de «delito natural»?",
+   "opciones": [
+    {
+     "texto": "El acto que ofende sentimientos morales básicos de la sociedad.",
+     "justificacion": "Correcta. Los identificó con la piedad y la probidad, más allá de lo que diga cada ley."
+    },
+    {
+     "texto": "El acto que cada legislador decide tipificar como infracción.",
+     "justificacion": "Incorrecta. Esa es una definición formal, que Garofalo quería superar."
+    },
+    {
+     "texto": "El acto cometido sin intención por causas de la naturaleza.",
+     "justificacion": "Incorrecta. No se refiere a hechos fortuitos."
+    },
+    {
+     "texto": "El acto cometido contra los recursos naturales de un país.",
+     "justificacion": "Incorrecta. Eso alude a los delitos ambientales, una categoría distinta."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "MATP"
+   ]
+  },
+  {
+   "id": "SIC9-05",
+   "area": 2,
+   "dificultad": 3,
+   "subarea": "Derecho Penal (parte general)",
+   "tema": "Núremberg y las órdenes superiores",
+   "semana": 9,
+   "resultado": "Analiza núremberg y las órdenes superiores en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "En Núremberg, varios acusados alegaron que cumplían órdenes. ¿Cómo trató el Estatuto del Tribunal esa defensa?",
+   "opciones": [
+    {
+     "texto": "No eximía de responsabilidad, aunque podía atenuar la pena.",
+     "justificacion": "Correcta. Así lo establecía el art. 8 del Estatuto anexo al Acuerdo de Londres de 1945."
+    },
+    {
+     "texto": "Eximía de responsabilidad a todos los subordinados militares.",
+     "justificacion": "Incorrecta. El Estatuto negó ese efecto."
+    },
+    {
+     "texto": "Agravaba la pena, por demostrar la existencia de un plan.",
+     "justificacion": "Incorrecta. Lo previsto era una posible atenuación, no una agravante."
+    },
+    {
+     "texto": "No se admitió discutirla, porque solo se juzgó a los Estados.",
+     "justificacion": "Incorrecta. El Tribunal juzgó a personas individuales."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "NUR"
+   ]
+  },
+  {
+   "id": "SIC9-06",
+   "area": 2,
+   "dificultad": 4,
+   "subarea": "Derecho Penal (parte general)",
+   "tema": "Núremberg y el principio de legalidad",
+   "semana": 9,
+   "resultado": "Analiza núremberg y el principio de legalidad en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "¿Cuál es la crítica de legalidad más conocida contra los juicios de Núremberg?",
+   "opciones": [
+    {
+     "texto": "Que algunos crímenes se definieron después de los hechos.",
+     "justificacion": "Correcta. Se cuestionó la aplicación retroactiva, sobre todo de los crímenes contra la paz; el Tribunal respondió que esas conductas ya eran contrarias al Derecho Internacional."
+    },
+    {
+     "texto": "Que se juzgó a las personas sin formularles acusación.",
+     "justificacion": "Incorrecta. Hubo acusación, defensa y juicio público."
+    },
+    {
+     "texto": "Que se condenó a todos los acusados sin excepción.",
+     "justificacion": "Incorrecta. Hubo tres absoluciones."
+    },
+    {
+     "texto": "Que se aplicó el Código Penal alemán con efecto retroactivo.",
+     "justificacion": "Incorrecta. El Tribunal aplicó su Estatuto y el Derecho Internacional."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "NUR"
+   ]
+  },
+  {
+   "id": "SIC9-07",
+   "area": 2,
+   "dificultad": 3,
+   "subarea": "Derecho Penal (parte general)",
+   "tema": "Cargo oficial y responsabilidad penal internacional",
+   "semana": 9,
+   "resultado": "Aplica cargo oficial y responsabilidad penal internacional en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Un jefe de Estado acusado de crímenes contra la humanidad alega que actuó como soberano. ¿Qué regla afirmó Núremberg?",
+   "opciones": [
+    {
+     "texto": "El cargo oficial no libera de responsabilidad ni atenúa la pena.",
+     "justificacion": "Correcta. Lo disponía el art. 7 del Estatuto del Tribunal Militar Internacional."
+    },
+    {
+     "texto": "El cargo oficial traslada la responsabilidad solo al Estado.",
+     "justificacion": "Incorrecta. El Tribunal afirmó que los crímenes internacionales los cometen personas."
+    },
+    {
+     "texto": "El cargo oficial exige el permiso previo de su parlamento.",
+     "justificacion": "Incorrecta. No se previó esa condición."
+    },
+    {
+     "texto": "El cargo oficial permite únicamente una sanción política.",
+     "justificacion": "Incorrecta. Se admitió la responsabilidad penal individual."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "NUR"
+   ]
+  },
+  {
+   "id": "SIC10-01",
+   "area": 4,
+   "dificultad": 2,
+   "subarea": "Bienes",
+   "tema": "Inmuebles por destinación",
+   "semana": 10,
+   "resultado": "Analiza inmuebles por destinación en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "Un arrendatario lleva su propia ordeñadora a la hacienda que alquila. Al terminar el contrato, el dueño dice que se volvió inmueble por destinación. ¿Tiene razón?",
+   "opciones": [
+    {
+     "texto": "No, porque no la destinó el dueño del predio ni en forma permanente.",
+     "justificacion": "Correcta. La destinación del art. 588 del Código Civil supone un destino permanente al uso o beneficio del inmueble; para la doctrina debe hacerla el propietario."
+    },
+    {
+     "texto": "Sí, porque toda máquina usada en una finca se vuelve inmueble.",
+     "justificacion": "Incorrecta. No basta el uso: se requiere destinación permanente."
+    },
+    {
+     "texto": "No, porque una máquina jamás puede reputarse como inmueble.",
+     "justificacion": "Incorrecta. Los utensilios y máquinas pueden serlo por destinación (art. 588)."
+    },
+    {
+     "texto": "Sí, porque lo accesorio se adhiere físicamente al predio.",
+     "justificacion": "Incorrecta. La adherencia permanente es otra categoría (art. 586)."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CC",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC10-02",
+   "area": 4,
+   "dificultad": 3,
+   "subarea": "Bienes",
+   "tema": "Muebles por anticipación",
+   "semana": 10,
+   "resultado": "Aplica muebles por anticipación en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "El dueño de una huerta vende a un comerciante los mangos que aún cuelgan de los árboles. ¿Cómo se consideran esos frutos para constituir el derecho del comprador?",
+   "opciones": [
+    {
+     "texto": "Muebles, aun antes de su separación.",
+     "justificacion": "Correcta. El art. 589 del Código Civil reputa muebles los frutos de los árboles para constituir un derecho a favor de otra persona distinta del dueño."
+    },
+    {
+     "texto": "Inmuebles, hasta el momento de la cosecha.",
+     "justificacion": "Incorrecta. Lo serían respecto del dueño mientras adhieren, no para el derecho del comprador."
+    },
+    {
+     "texto": "Incorporales, por no existir todavía.",
+     "justificacion": "Incorrecta. Los frutos ya existen y son cosas corporales."
+    },
+    {
+     "texto": "Inmuebles por destinación, por ser frutos.",
+     "justificacion": "Incorrecta. La destinación recae en cosas puestas al servicio del predio."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CC",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC10-03",
+   "area": 4,
+   "dificultad": 3,
+   "subarea": "Bienes",
+   "tema": "Derechos reales y personales",
+   "semana": 10,
+   "resultado": "Analiza derechos reales y personales en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "Un propietario arrienda su bodega a Ana y constituye usufructo inscrito sobre otra bodega a favor de Beto. ¿Qué diferencia hay entre ambos derechos?",
+   "opciones": [
+    {
+     "texto": "El de Beto recae sobre la cosa; el de Ana, frente al arrendador.",
+     "justificacion": "Correcta. El usufructo es derecho real (art. 595); el arriendo genera un derecho personal contra el obligado (art. 596)."
+    },
+    {
+     "texto": "El de Ana recae sobre la cosa; el de Beto, frente al dueño.",
+     "justificacion": "Incorrecta. Invierte la naturaleza de ambos derechos."
+    },
+    {
+     "texto": "Ninguna, porque los dos permiten usar una bodega ajena.",
+     "justificacion": "Incorrecta. El uso puede coincidir, pero cambian la oponibilidad y la acción."
+    },
+    {
+     "texto": "Los dos son derechos reales, porque recaen en inmuebles.",
+     "justificacion": "Incorrecta. El objeto inmueble no convierte al arriendo en derecho real."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CC",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC10-04",
+   "area": 4,
+   "dificultad": 3,
+   "subarea": "Bienes",
+   "tema": "Hallazgo de cosas perdidas",
+   "semana": 10,
+   "resultado": "Aplica hallazgo de cosas perdidas en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Una pasajera encuentra un reloj fino en un taxi, pregunta una vez en voz alta y se lo queda. ¿Lo adquirió por ocupación?",
+   "opciones": [
+    {
+     "texto": "No, porque es una especie al parecer perdida y tiene dueño.",
+     "justificacion": "Correcta. Debe ponerla a disposición del dueño o entregarla a la autoridad (art. 645 del Código Civil)."
+    },
+    {
+     "texto": "Sí, porque lo aprehendió con ánimo de hacerse dueña.",
+     "justificacion": "Incorrecta. La ocupación exige que la cosa no pertenezca a nadie."
+    },
+    {
+     "texto": "Sí, porque nadie respondió cuando ella preguntó.",
+     "justificacion": "Incorrecta. La ley exige avisos y un plazo; no basta preguntar una vez."
+    },
+    {
+     "texto": "No, porque los muebles solo se adquieren por tradición.",
+     "justificacion": "Incorrecta. Los muebles sin dueño sí se adquieren por ocupación."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CC",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC10-05",
+   "area": 4,
+   "dificultad": 4,
+   "subarea": "Bienes",
+   "tema": "Avulsión",
+   "semana": 10,
+   "resultado": "Aplica avulsión en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Una creciente arranca una franja de terreno de Luis y la arrastra hasta el predio de Marta. Pasan dieciocho meses sin que Luis la reclame. ¿De quién es?",
+   "opciones": [
+    {
+     "texto": "De Marta, porque no se reclamó dentro del año siguiente.",
+     "justificacion": "Correcta. El art. 668 del Código Civil conserva el dominio solo para llevársela y por un año."
+    },
+    {
+     "texto": "De Luis, porque el dominio no se pierde por fuerza mayor.",
+     "justificacion": "Incorrecta. Lo conserva para el solo efecto de llevársela, con ese límite de tiempo."
+    },
+    {
+     "texto": "Del Estado, porque la arrastró un río de uso público.",
+     "justificacion": "Incorrecta. La ley la atribuye al dueño del sitio al que fue transportada."
+    },
+    {
+     "texto": "De Marta, desde el mismo día, por ser un aluvión.",
+     "justificacion": "Incorrecta. El aluvión es un aumento lento e imperceptible (art. 665)."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CC",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC10-06",
+   "area": 4,
+   "dificultad": 3,
+   "subarea": "Bienes",
+   "tema": "Edificación en suelo ajeno",
+   "semana": 10,
+   "resultado": "Analiza edificación en suelo ajeno en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "Sin que la dueña lo sepa, Iván levanta un galpón en un lote ajeno. Al descubrirlo, ella quiere saber qué puede hacer. ¿Qué opción le da la ley?",
+   "opciones": [
+    {
+     "texto": "Hacer suyo el galpón con las indemnizaciones, o cobrar el terreno.",
+     "justificacion": "Correcta. Si no tuvo conocimiento, la elección es de la dueña (art. 685 del Código Civil)."
+    },
+    {
+     "texto": "Solo pagar el valor del galpón para poder recobrar el lote.",
+     "justificacion": "Incorrecta. Eso rige cuando se edificó a ciencia y paciencia del dueño."
+    },
+    {
+     "texto": "Solo exigir la demolición, porque nunca hay accesión de mala fe.",
+     "justificacion": "Incorrecta. La ley regula la accesión y las prestaciones según la buena o mala fe."
+    },
+    {
+     "texto": "Ninguna, porque el edificio vale más que el suelo.",
+     "justificacion": "Incorrecta. Lo principal es el suelo, sin importar el valor de la obra."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CC",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC10-07",
+   "area": 4,
+   "dificultad": 3,
+   "subarea": "Bienes",
+   "tema": "Tradición de cosa ajena",
+   "semana": 10,
+   "resultado": "Aplica tradición de cosa ajena en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Un comprador recibe un tractor de quien no era su dueño, creyendo que lo era. ¿Qué efecto produce esa entrega?",
+   "opciones": [
+    {
+     "texto": "No transfiere el dominio, pero permite poseer y prescribir.",
+     "justificacion": "Correcta. El tradente no puede dar más derechos que los suyos (art. 698) y el adquirente puede ganar el dominio por prescripción (art. 699)."
+    },
+    {
+     "texto": "Transfiere el dominio, porque el comprador obró de buena fe.",
+     "justificacion": "Incorrecta. La buena fe no suple la falta de dominio del tradente."
+    },
+    {
+     "texto": "Es inexistente, y el comprador queda como mero tenedor.",
+     "justificacion": "Incorrecta. Recibió con ánimo de dueño: es poseedor."
+    },
+    {
+     "texto": "Transfiere el dominio cuando termine de pagar el precio.",
+     "justificacion": "Incorrecta. El pago no cambia que el vendedor no era dueño."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CC",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC10-08",
+   "area": 4,
+   "dificultad": 3,
+   "subarea": "Bienes",
+   "tema": "Bienes de uso público",
+   "semana": 10,
+   "resultado": "Aplica bienes de uso público en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Un comerciante cerca parte de una playa y la ocupa veinte años como dueño. ¿Puede ganarla por prescripción?",
+   "opciones": [
+    {
+     "texto": "No, porque es un bien nacional de uso público.",
+     "justificacion": "Correcta. El mar adyacente y sus playas pertenecen al uso de todos (art. 604); la prescripción exige cosas que estén en el comercio humano (art. 2398)."
+    },
+    {
+     "texto": "Sí, porque superó los quince años de posesión.",
+     "justificacion": "Incorrecta. El tiempo no basta cuando la cosa es imprescriptible."
+    },
+    {
+     "texto": "No, porque contra el Estado se exigen treinta años.",
+     "justificacion": "Incorrecta. No existe ese plazo especial."
+    },
+    {
+     "texto": "Sí, si demuestra buena fe y un título inscrito.",
+     "justificacion": "Incorrecta. Ningún título privado hace prescriptible un bien de uso público."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CC",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC10-09",
+   "area": 4,
+   "dificultad": 3,
+   "subarea": "Bienes",
+   "tema": "Extinción del usufructo",
+   "semana": 10,
+   "resultado": "Aplica extinción del usufructo en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Se constituye un usufructo por diez años a favor de Olga, quien muere al cuarto año. ¿Qué pueden reclamar sus herederos?",
+   "opciones": [
+    {
+     "texto": "Nada, porque el usufructo se extingue con su muerte.",
+     "justificacion": "Correcta. Se extingue aunque la muerte ocurra antes del plazo (art. 820) y es intransmisible (art. 787)."
+    },
+    {
+     "texto": "Los seis años restantes, porque el plazo consta en escritura.",
+     "justificacion": "Incorrecta. El plazo es un máximo; no convierte al usufructo en transmisible."
+    },
+    {
+     "texto": "La nuda propiedad, por consolidación con el usufructo.",
+     "justificacion": "Incorrecta. La consolidación favorece al nudo propietario."
+    },
+    {
+     "texto": "Los seis años restantes, si pagan una caución adicional.",
+     "justificacion": "Incorrecta. La caución no vuelve heredable el derecho."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CC",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC10-10",
+   "area": 4,
+   "dificultad": 3,
+   "subarea": "Bienes",
+   "tema": "Uso y habitación",
+   "semana": 10,
+   "resultado": "Analiza uso y habitación en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "Un testamento deja a Rosa el derecho de habitación sobre un departamento. Ella quiere arrendarlo y vivir de la renta. ¿Puede?",
+   "opciones": [
+    {
+     "texto": "No, porque sirve a sus necesidades personales y de su familia.",
+     "justificacion": "Correcta. El art. 829 limita así el uso y la habitación; no equivalen al usufructo."
+    },
+    {
+     "texto": "Sí, porque quien habita puede percibir los frutos civiles.",
+     "justificacion": "Incorrecta. Esa facultad es del usufructuario."
+    },
+    {
+     "texto": "Sí, si presta caución y levanta un inventario solemne.",
+     "justificacion": "Incorrecta. El habitador no debe caución (art. 827), y prestarla no amplía su derecho."
+    },
+    {
+     "texto": "No, porque la habitación es solo un derecho personal.",
+     "justificacion": "Incorrecta. Es un derecho real (art. 825)."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CC",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC10-11",
+   "area": 4,
+   "dificultad": 3,
+   "subarea": "Bienes",
+   "tema": "Adquisición de servidumbres",
+   "semana": 10,
+   "resultado": "Analiza adquisición de servidumbres en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "Durante ocho años, un canal visible lleva agua sin interrupción desde un predio ajeno al de Hugo, quien no tiene título. ¿Pudo ganar la servidumbre por prescripción?",
+   "opciones": [
+    {
+     "texto": "Sí, porque es continua y aparente, y bastan cinco años.",
+     "justificacion": "Correcta. El art. 926 del Código Civil permite adquirirlas por título o por prescripción de cinco años."
+    },
+    {
+     "texto": "No, porque ninguna servidumbre se gana por prescripción.",
+     "justificacion": "Incorrecta. Esa regla vale para las discontinuas y las inaparentes."
+    },
+    {
+     "texto": "No, porque se exigen quince años como en el dominio.",
+     "justificacion": "Incorrecta. Para las continuas y aparentes la ley fija cinco."
+    },
+    {
+     "texto": "Sí, porque toda servidumbre se gana a los cinco años.",
+     "justificacion": "Incorrecta. La de tránsito, por ejemplo, es discontinua y exige título."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CC",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC10-12",
+   "area": 4,
+   "dificultad": 4,
+   "subarea": "Bienes",
+   "tema": "Posesión regular",
+   "semana": 10,
+   "resultado": "Analiza posesión regular en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "Con escritura pública, Elena compra un terreno a quien cree dueño, lo ocupa como propio, pero no inscribe. ¿Qué clase de poseedora es?",
+   "opciones": [
+    {
+     "texto": "Irregular, porque su título exige tradición y no la hubo.",
+     "justificacion": "Correcta. Si el título es translativo se requiere también la tradición (art. 717), que en inmuebles es la inscripción (art. 702)."
+    },
+    {
+     "texto": "Regular, porque tiene justo título y también buena fe.",
+     "justificacion": "Incorrecta. Falta la tradición, que la ley añade para los títulos translativos."
+    },
+    {
+     "texto": "Viciosa, porque ocupa sin haber inscrito su escritura.",
+     "justificacion": "Incorrecta. Son viciosas solo la violenta y la clandestina (art. 724)."
+    },
+    {
+     "texto": "Mera tenedora, porque reconoce como dueño al vendedor.",
+     "justificacion": "Incorrecta. Se comporta como dueña y no reconoce dominio ajeno."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CC",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC10-13",
+   "area": 4,
+   "dificultad": 3,
+   "subarea": "Bienes",
+   "tema": "Buena fe sobrevenida",
+   "semana": 10,
+   "resultado": "Analiza buena fe sobrevenida en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "Un poseedor con justo título, tradición y buena fe inicial descubre dos años después que su vendedor no era dueño. ¿Sigue siendo poseedor regular?",
+   "opciones": [
+    {
+     "texto": "Sí, porque basta la buena fe al adquirir la posesión.",
+     "justificacion": "Correcta. El art. 717 aclara que es regular aunque la buena fe no subsista después."
+    },
+    {
+     "texto": "No, porque la buena fe debe durar todo el tiempo.",
+     "justificacion": "Incorrecta. La ley solo la exige al adquirir."
+    },
+    {
+     "texto": "No, porque pasa a ser poseedor clandestino.",
+     "justificacion": "Incorrecta. La clandestinidad consiste en ocultar la posesión, no en saber un dato."
+    },
+    {
+     "texto": "Sí, pero solo si avisa por escrito al dueño.",
+     "justificacion": "Incorrecta. La ley no exige ese aviso."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CC",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC10-14",
+   "area": 4,
+   "dificultad": 4,
+   "subarea": "Bienes",
+   "tema": "Elección entre reivindicación y posesoria",
+   "semana": 10,
+   "resultado": "Analiza elección entre reivindicación y posesoria en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "La dueña inscrita de un lote perdió la posesión hace dos años, sin violencia ni clandestinidad. ¿Qué acción le conviene?",
+   "opciones": [
+    {
+     "texto": "La reivindicatoria, porque la posesoria ya prescribió.",
+     "justificacion": "Correcta. La acción para recuperar la posesión expira al año (art. 964); la reivindicatoria corresponde al dueño no poseedor (art. 933)."
+    },
+    {
+     "texto": "La posesoria, porque es más rápida que la reivindicatoria.",
+     "justificacion": "Incorrecta. Lo es, pero su plazo de un año ya venció."
+    },
+    {
+     "texto": "La de despojo violento, porque perdió el lote sin su permiso.",
+     "justificacion": "Incorrecta. Exige violencia y prescribe en seis meses (art. 972)."
+    },
+    {
+     "texto": "Ninguna, porque el ocupante ya ganó el dominio del lote.",
+     "justificacion": "Incorrecta. Dos años no bastan para prescribir un inmueble."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CC",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC10-15",
+   "area": 4,
+   "dificultad": 3,
+   "subarea": "Bienes",
+   "tema": "Acción posesoria de amparo",
+   "semana": 10,
+   "resultado": "Aplica acción posesoria de amparo en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Desde hace cuatro años Tomás posee tranquilamente un terreno. Un vecino empieza a meter ganado, pero Tomás no ha perdido la posesión. ¿Qué acción procede?",
+   "opciones": [
+    {
+     "texto": "La de amparo, para que cese la perturbación.",
+     "justificacion": "Correcta. Conserva la posesión frente a molestias; exige un año completo de posesión tranquila (arts. 960, 962 y 965)."
+    },
+    {
+     "texto": "La de restitución, para recuperar lo perdido.",
+     "justificacion": "Incorrecta. No ha perdido la posesión."
+    },
+    {
+     "texto": "La reivindicatoria, para probar que es el dueño.",
+     "justificacion": "Incorrecta. La propone el dueño que no posee."
+    },
+    {
+     "texto": "Ninguna, mientras no tenga un título inscrito.",
+     "justificacion": "Incorrecta. Para la acción es suficiente la posesión material (art. 962)."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CC",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC10-16",
+   "area": 4,
+   "dificultad": 4,
+   "subarea": "Bienes",
+   "tema": "Prestaciones mutuas: mejoras útiles",
+   "semana": 10,
+   "resultado": "Aplica prestaciones mutuas: mejoras útiles en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Un poseedor de buena fe es vencido en juicio reivindicatorio. Construyó un pozo que aumentó el valor del predio antes de ser citado con la demanda. ¿Qué le corresponde?",
+   "opciones": [
+    {
+     "texto": "Que se le abone esa mejora útil.",
+     "justificacion": "Correcta. El art. 953 del Código Civil reconoce al poseedor de buena fe las mejoras útiles hechas antes de ser citado con la demanda."
+    },
+    {
+     "texto": "Nada, porque perdió el juicio.",
+     "justificacion": "Incorrecta. Ser vencido no elimina las prestaciones mutuas."
+    },
+    {
+     "texto": "Solo llevarse los materiales.",
+     "justificacion": "Incorrecta. Esa es la regla para el poseedor de mala fe (art. 954)."
+    },
+    {
+     "texto": "Quedarse con el predio en pago.",
+     "justificacion": "Incorrecta. Puede retener hasta que se le pague su saldo (art. 958), pero no adquiere el dominio."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CC"
+   ]
+  },
+  {
+   "id": "SIC10-17",
+   "area": 4,
+   "dificultad": 4,
+   "subarea": "Bienes",
+   "tema": "Singularización del inmueble",
+   "semana": 10,
+   "resultado": "Analiza singularización del inmueble en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "En una reivindicación, los linderos del título no coinciden con los del terreno que ocupa el demandado, y la pericia no logra identificarlo. ¿Qué requisito falla?",
+   "opciones": [
+    {
+     "texto": "La singularidad e identidad de la cosa reclamada.",
+     "justificacion": "Correcta. La acción recae sobre cosa singular (art. 933); la Resolución 07-2025 de la Corte Nacional trata la singularización del inmueble."
+    },
+    {
+     "texto": "El dominio del actor sobre el terreno descrito.",
+     "justificacion": "Incorrecta. El título puede acreditar dominio sobre un terreno; el problema es que no se sabe si es el ocupado."
+    },
+    {
+     "texto": "La posesión material de parte del demandado.",
+     "justificacion": "Incorrecta. Consta que ocupa un terreno; falta identificarlo con el del título."
+    },
+    {
+     "texto": "La mala fe del demandado al ocupar el terreno.",
+     "justificacion": "Incorrecta. No es requisito de la reivindicación; incide en las prestaciones."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CC",
+    "CNJ07",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC10-18",
+   "area": 4,
+   "dificultad": 3,
+   "subarea": "Bienes",
+   "tema": "Extinción de dominio como modo de adquirir",
+   "semana": 10,
+   "resultado": "Explica extinción de dominio como modo de adquirir en una situación concreta.",
+   "demanda": "Comprender",
+   "enunciado": "¿Por qué la sentencia ejecutoriada de extinción de dominio figura en el art. 603 del Código Civil?",
+   "opciones": [
+    {
+     "texto": "Porque es un modo por el que el Estado adquiere el dominio.",
+     "justificacion": "Correcta. El texto vigente la incluye junto a la ocupación, la accesión, la tradición, la sucesión y la prescripción."
+    },
+    {
+     "texto": "Porque es una pena accesoria de la condena penal.",
+     "justificacion": "Incorrecta. La extinción de dominio es autónoma respecto del proceso penal."
+    },
+    {
+     "texto": "Porque es una forma de tradición a favor del Estado.",
+     "justificacion": "Incorrecta. No hay entrega voluntaria ni intención de transferir."
+    },
+    {
+     "texto": "Porque reemplaza a la expropiación por utilidad pública.",
+     "justificacion": "Incorrecta. La expropiación subsiste y supone una indemnización."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CC",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC11-01",
+   "area": 3,
+   "dificultad": 2,
+   "subarea": "Métodos Alternativos",
+   "tema": "Posiciones e intereses",
+   "semana": 11,
+   "resultado": "Analiza posiciones e intereses en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "Un vecino exige que se corte un árbol. Al conversar, explica que sus raíces levantan el piso donde camina su madre, que ya se cayó. ¿Cuál es su interés?",
+   "opciones": [
+    {
+     "texto": "La seguridad de su madre al caminar.",
+     "justificacion": "Correcta. El interés es la razón que está detrás de lo que se pide."
+    },
+    {
+     "texto": "Que el árbol sea cortado de raíz.",
+     "justificacion": "Incorrecta. Esa es su posición: lo que dice querer."
+    },
+    {
+     "texto": "Que el vecino admita su culpa.",
+     "justificacion": "Incorrecta. No aparece en lo que explicó."
+    },
+    {
+     "texto": "Cobrar una indemnización.",
+     "justificacion": "Incorrecta. No la ha mencionado como motivo."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC11-02",
+   "area": 3,
+   "dificultad": 2,
+   "subarea": "Métodos Alternativos",
+   "tema": "Formas de resolver conflictos",
+   "semana": 11,
+   "resultado": "Aplica formas de resolver conflictos en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Un arrendador cambia la cerradura del local para obligar al inquilino a pagar. ¿Qué forma de gestionar el conflicto usa?",
+   "opciones": [
+    {
+     "texto": "Autotutela, proscrita como regla general.",
+     "justificacion": "Correcta. Impone su solución por su propia fuerza."
+    },
+    {
+     "texto": "Autocomposición, sin ayuda de un tercero.",
+     "justificacion": "Incorrecta. Supone que ambas partes construyan el acuerdo."
+    },
+    {
+     "texto": "Heterocomposición, porque decide el dueño.",
+     "justificacion": "Incorrecta. Exige que decida un tercero imparcial."
+    },
+    {
+     "texto": "Negociación distributiva sobre el canon.",
+     "justificacion": "Incorrecta. No hubo negociación, sino imposición."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC11-03",
+   "area": 3,
+   "dificultad": 3,
+   "subarea": "Métodos Alternativos",
+   "tema": "Zona de posible acuerdo",
+   "semana": 11,
+   "resultado": "Aplica zona de posible acuerdo en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Una vendedora no acepta menos de 20.000 dólares por un terreno y el comprador no pagará más de 23.000. ¿Qué indica la zona de posible acuerdo?",
+   "opciones": [
+    {
+     "texto": "Que existe entre 20.000 y 23.000 dólares.",
+     "justificacion": "Correcta. Es el espacio entre los puntos de reserva de ambas partes."
+    },
+    {
+     "texto": "Que no existe, porque piden cifras distintas.",
+     "justificacion": "Incorrecta. Las cifras se cruzan: ella acepta menos de lo que él está dispuesto a pagar."
+    },
+    {
+     "texto": "Que el acuerdo debe cerrarse en 21.500.",
+     "justificacion": "Incorrecta. El punto medio es solo uno de los acuerdos posibles."
+    },
+    {
+     "texto": "Que existe solo por debajo de los 20.000.",
+     "justificacion": "Incorrecta. Por debajo de esa cifra la vendedora prefiere no vender."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC11-04",
+   "area": 3,
+   "dificultad": 3,
+   "subarea": "Métodos Alternativos",
+   "tema": "Mejor alternativa al acuerdo",
+   "semana": 11,
+   "resultado": "Analiza mejor alternativa al acuerdo en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "En una renegociación de arriendo, la inquilina ya tiene una oferta firme de un local similar por 700 dólares. El dueño le pide 900. ¿Para qué le sirve esa oferta?",
+   "opciones": [
+    {
+     "texto": "Para medir si el acuerdo le conviene más que irse.",
+     "justificacion": "Correcta. Es su mejor alternativa a un acuerdo negociado: el patrón con el que compara cualquier propuesta."
+    },
+    {
+     "texto": "Para fijar el precio que el dueño está obligado a aceptar.",
+     "justificacion": "Incorrecta. La alternativa de una parte no obliga a la otra."
+    },
+    {
+     "texto": "Para probar que el dueño negocia siempre de mala fe.",
+     "justificacion": "Incorrecta. Pedir un precio mayor no es mala fe."
+    },
+    {
+     "texto": "Para definir su posición y ocultar su interés real.",
+     "justificacion": "Incorrecta. La alternativa no es una posición ni exige ocultar intereses."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC11-05",
+   "area": 3,
+   "dificultad": 3,
+   "subarea": "Métodos Alternativos",
+   "tema": "Criterios objetivos",
+   "semana": 11,
+   "resultado": "Aplica criterios objetivos en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Dos socios discuten cuánto vale la parte de uno que se retira. ¿Cuál propuesta sigue el método de Harvard?",
+   "opciones": [
+    {
+     "texto": "Encargar la valoración a un perito elegido por ambos.",
+     "justificacion": "Correcta. Un criterio ajeno a la voluntad de las partes evita ceder por presión."
+    },
+    {
+     "texto": "Partir por la mitad la diferencia entre sus ofertas.",
+     "justificacion": "Incorrecta. Es cómodo, pero premia a quien exagera su oferta inicial."
+    },
+    {
+     "texto": "Aceptar la cifra del socio que tiene más carácter.",
+     "justificacion": "Incorrecta. Eso es ceder ante la presión."
+    },
+    {
+     "texto": "Mantener cada uno su oferta hasta que el otro ceda.",
+     "justificacion": "Incorrecta. Es negociar por posiciones."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC11-06",
+   "area": 3,
+   "dificultad": 3,
+   "subarea": "Métodos Alternativos",
+   "tema": "Materia transigible",
+   "semana": 11,
+   "resultado": "Aplica materia transigible en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "¿Cuál de estos asuntos puede resolverse en un acta de mediación?",
+   "opciones": [
+    {
+     "texto": "El calendario de pago de una deuda entre comerciantes.",
+     "justificacion": "Correcta. Es un derecho patrimonial disponible; la mediación recae en materia transigible (art. 43 de la Ley de Arbitraje y Mediación)."
+    },
+    {
+     "texto": "La declaración de que un matrimonio es nulo.",
+     "justificacion": "Incorrecta. El estado civil no es transigible."
+    },
+    {
+     "texto": "La absolución de una persona acusada de peculado.",
+     "justificacion": "Incorrecta. La acción penal pública no se transige en mediación."
+    },
+    {
+     "texto": "La renuncia definitiva de un niño a los alimentos.",
+     "justificacion": "Incorrecta. El derecho a alimentos no se puede renunciar."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "LAM",
+    "CRE",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC11-07",
+   "area": 3,
+   "dificultad": 2,
+   "subarea": "Métodos Alternativos",
+   "tema": "Papel del mediador",
+   "semana": 11,
+   "resultado": "Aplica papel del mediador en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Cansada de la discusión, una mediadora anuncia: «Como no se deciden, resuelvo que se pague la mitad». ¿Qué principio quebranta?",
+   "opciones": [
+    {
+     "texto": "La autonomía de las partes, porque ella no decide.",
+     "justificacion": "Correcta. El mediador asiste para que las partes procuren un acuerdo voluntario (art. 43)."
+    },
+    {
+     "texto": "La confidencialidad, porque reveló una cifra.",
+     "justificacion": "Incorrecta. No divulgó nada fuera de la mediación."
+    },
+    {
+     "texto": "La publicidad, porque no lo dijo en audiencia pública.",
+     "justificacion": "Incorrecta. La mediación no es pública, sino confidencial."
+    },
+    {
+     "texto": "Ninguno, porque puede decidir si no hay acuerdo.",
+     "justificacion": "Incorrecta. Si no hay acuerdo se levanta un acta de imposibilidad (art. 47)."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "LAM",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC11-08",
+   "area": 3,
+   "dificultad": 3,
+   "subarea": "Métodos Alternativos",
+   "tema": "Inhabilidad del mediador",
+   "semana": 11,
+   "resultado": "Aplica inhabilidad del mediador en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Fracasada una mediación, una de las partes contrata como abogado para el juicio a quien fue el mediador. ¿Es posible?",
+   "opciones": [
+    {
+     "texto": "No, queda inhabilitado para intervenir en ese conflicto.",
+     "justificacion": "Correcta. El art. 49 de la Ley de Arbitraje y Mediación le impide actuar como árbitro, abogado, asesor, apoderado o testigo."
+    },
+    {
+     "texto": "Sí, porque la mediación terminó sin acuerdo alguno.",
+     "justificacion": "Incorrecta. La inhabilidad no depende del resultado."
+    },
+    {
+     "texto": "Sí, si guarda reserva de lo que escuchó.",
+     "justificacion": "Incorrecta. La confidencialidad es otro deber y no levanta la inhabilidad."
+    },
+    {
+     "texto": "No, salvo que lo autorice el centro de mediación.",
+     "justificacion": "Incorrecta. La ley no prevé esa autorización."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "LAM",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC11-09",
+   "area": 3,
+   "dificultad": 3,
+   "subarea": "Métodos Alternativos",
+   "tema": "Efectos del acta de mediación",
+   "semana": 11,
+   "resultado": "Aplica efectos del acta de mediación en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Un acta de acuerdo total fija el pago de una deuda. El deudor incumple y, al ejecutarse el acta, alega que el monto se calculó mal antes de firmar. ¿Se admite?",
+   "opciones": [
+    {
+     "texto": "No, porque solo caben excepciones posteriores al acta.",
+     "justificacion": "Correcta. El acta tiene efecto de sentencia ejecutoriada y cosa juzgada y se ejecuta como tal (art. 47)."
+    },
+    {
+     "texto": "Sí, porque el acta es un contrato que se puede discutir.",
+     "justificacion": "Incorrecta. Su efecto no es el de un simple contrato."
+    },
+    {
+     "texto": "Sí, si un juez aprobó antes el contenido del acta.",
+     "justificacion": "Incorrecta. No necesita esa aprobación para ejecutarse."
+    },
+    {
+     "texto": "No, porque el acta solo obliga en conciencia.",
+     "justificacion": "Incorrecta. Tiene fuerza ejecutiva como una sentencia."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "LAM",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC11-10",
+   "area": 3,
+   "dificultad": 3,
+   "subarea": "Métodos Alternativos",
+   "tema": "Cláusulas defectuosas",
+   "semana": 11,
+   "resultado": "Analiza cláusulas defectuosas en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "Una cláusula dice: «Las partes podrán, si lo desean, acudir a un centro de mediación de la ciudad». ¿Cuál es su defecto principal?",
+   "opciones": [
+    {
+     "texto": "No expresa una voluntad obligatoria ni identifica el centro.",
+     "justificacion": "Correcta. «Podrán» deja la mediación como facultad, y «un centro» no permite saber cuál."
+    },
+    {
+     "texto": "Somete a mediación un asunto que no admite transacción.",
+     "justificacion": "Incorrecta. No menciona la materia del contrato."
+    },
+    {
+     "texto": "Omite la firma del mediador que atenderá el conflicto.",
+     "justificacion": "Incorrecta. El mediador no firma la cláusula."
+    },
+    {
+     "texto": "Excluye el arbitraje, que siempre es obligatorio pactar.",
+     "justificacion": "Incorrecta. No hay obligación de pactar arbitraje."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC11-11",
+   "area": 3,
+   "dificultad": 3,
+   "subarea": "Métodos Alternativos",
+   "tema": "Justicia de paz",
+   "semana": 11,
+   "resultado": "Aplica justicia de paz en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Una jueza de paz conoce una pelea entre vecinos por ruido. No logran un acuerdo. ¿Qué puede hacer?",
+   "opciones": [
+    {
+     "texto": "Resolver en equidad, sin disponer privación de libertad.",
+     "justificacion": "Correcta. El art. 189 de la Constitución le permite decidir en equidad y le prohíbe privar de la libertad."
+    },
+    {
+     "texto": "Archivar el caso, porque solo puede conciliar.",
+     "justificacion": "Incorrecta. Si no hay acuerdo, sí puede resolver."
+    },
+    {
+     "texto": "Ordenar el arresto del vecino que hizo el ruido.",
+     "justificacion": "Incorrecta. La Constitución lo prohíbe expresamente."
+    },
+    {
+     "texto": "Resolver en derecho, si es abogada de profesión.",
+     "justificacion": "Incorrecta. Decide en equidad y no necesita ser abogada."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CRE",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC11-12",
+   "area": 3,
+   "dificultad": 3,
+   "subarea": "Métodos Alternativos",
+   "tema": "Autonomía del convenio arbitral",
+   "semana": 11,
+   "resultado": "Analiza autonomía del convenio arbitral en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "Un contrato con cláusula arbitral es impugnado por nulidad. El demandado dice que, si el contrato es nulo, el tribunal arbitral no puede conocer. ¿Qué responde la ley?",
+   "opciones": [
+    {
+     "texto": "La nulidad del contrato no afecta la vigencia del convenio.",
+     "justificacion": "Correcta. El art. 5 de la Ley de Arbitraje y Mediación reconoce esa autonomía."
+    },
+    {
+     "texto": "El convenio cae con el contrato que lo contiene.",
+     "justificacion": "Incorrecta. Contradice la autonomía del convenio."
+    },
+    {
+     "texto": "El convenio queda suspendido hasta que falle un juez.",
+     "justificacion": "Incorrecta. La ley no prevé esa suspensión."
+    },
+    {
+     "texto": "El convenio vale solo si consta en documento aparte.",
+     "justificacion": "Incorrecta. Puede constar en el mismo contrato."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "LAM",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC11-13",
+   "area": 3,
+   "dificultad": 3,
+   "subarea": "Métodos Alternativos",
+   "tema": "Arbitraje en equidad y en derecho",
+   "semana": 11,
+   "resultado": "Aplica arbitraje en equidad y en derecho en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Un convenio arbitral entre dos empresas privadas no dice si el laudo será en equidad o en derecho. ¿Cómo se decide?",
+   "opciones": [
+    {
+     "texto": "En equidad, por falta de acuerdo entre las partes.",
+     "justificacion": "Correcta. Es la regla supletoria del art. 3 de la Ley de Arbitraje y Mediación."
+    },
+    {
+     "texto": "En derecho, por ser la forma más segura de decidir.",
+     "justificacion": "Incorrecta. El arbitraje en derecho requiere pacto, y sus árbitros deben ser abogados."
+    },
+    {
+     "texto": "Como elija la parte que presente la demanda.",
+     "justificacion": "Incorrecta. La ley no concede esa elección a una sola parte."
+    },
+    {
+     "texto": "De ningún modo, porque el convenio resulta nulo.",
+     "justificacion": "Incorrecta. La omisión se suple con la regla legal."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "LAM",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC11-14",
+   "area": 3,
+   "dificultad": 4,
+   "subarea": "Métodos Alternativos",
+   "tema": "Nulidad del laudo: exceso",
+   "semana": 11,
+   "resultado": "Aplica nulidad del laudo: exceso en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Una empresa pide en arbitraje 30.000 dólares y el laudo le concede 30.000 más 5.000 por daño moral, que nunca reclamó. ¿Procede la acción de nulidad?",
+   "opciones": [
+    {
+     "texto": "Sí, porque el laudo concede más allá de lo reclamado.",
+     "justificacion": "Correcta. Es una de las causales del art. 31 de la Ley de Arbitraje y Mediación."
+    },
+    {
+     "texto": "No, porque el tribunal puede fijar los daños que estime justos.",
+     "justificacion": "Incorrecta. Ni siquiera en equidad puede resolver lo que no se le sometió."
+    },
+    {
+     "texto": "Sí, porque todo laudo puede ser revisado en su fondo.",
+     "justificacion": "Incorrecta. La nulidad no revisa si lo resuelto es correcto."
+    },
+    {
+     "texto": "No, porque los laudos son inapelables y definitivos.",
+     "justificacion": "Incorrecta. Son inapelables, pero admiten la acción de nulidad."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "LAM",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC11-15",
+   "area": 3,
+   "dificultad": 4,
+   "subarea": "Métodos Alternativos",
+   "tema": "Nulidad del laudo: valoración de la prueba",
+   "semana": 11,
+   "resultado": "Analiza nulidad del laudo: valoración de la prueba en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "La parte vencida pide anular un laudo porque el tribunal «creyó a los testigos equivocados». Fue citada, notificada y practicó toda su prueba. ¿Qué corresponde?",
+   "opciones": [
+    {
+     "texto": "Rechazarla, porque la nulidad no revisa el fondo.",
+     "justificacion": "Correcta. Las causales del art. 31 controlan citación, notificación, prueba no practicada, exceso e integración del tribunal."
+    },
+    {
+     "texto": "Aceptarla, porque valorar mal la prueba causa indefensión.",
+     "justificacion": "Incorrecta. Discrepar de la valoración no es una causal."
+    },
+    {
+     "texto": "Aceptarla y ordenar que se escuche otra vez a los testigos.",
+     "justificacion": "Incorrecta. El juez de la nulidad no reemplaza al tribunal arbitral."
+    },
+    {
+     "texto": "Rechazarla, porque la nulidad solo procede sin convenio.",
+     "justificacion": "Incorrecta. La ley prevé otras causales."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "LAM",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC11-16",
+   "area": 3,
+   "dificultad": 4,
+   "subarea": "Métodos Alternativos",
+   "tema": "Trámite de la acción de nulidad",
+   "semana": 11,
+   "resultado": "Aplica trámite de la acción de nulidad en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Una parte quiere anular un laudo ya ejecutoriado. ¿Dónde y en qué plazo propone la acción?",
+   "opciones": [
+    {
+     "texto": "Ante el mismo tribunal arbitral, en diez días.",
+     "justificacion": "Correcta. Se interpone ante el árbitro o tribunal, que remite el proceso al presidente de la Corte Provincial (art. 31)."
+    },
+    {
+     "texto": "Ante el juez civil del domicilio, en treinta días.",
+     "justificacion": "Incorrecta. No es el órgano ni el plazo de la ley; treinta días tiene el presidente de la Corte para resolver."
+    },
+    {
+     "texto": "Ante la Corte Nacional de Justicia, en veinte días.",
+     "justificacion": "Incorrecta. No le corresponde conocer esta acción."
+    },
+    {
+     "texto": "Ante el centro de mediación, en tres días.",
+     "justificacion": "Incorrecta. Tres días es el plazo para pedir aclaración o ampliación (art. 30)."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "LAM",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC11-17",
+   "area": 3,
+   "dificultad": 3,
+   "subarea": "Métodos Alternativos",
+   "tema": "Árbitro y juez",
+   "semana": 11,
+   "resultado": "Explica árbitro y juez en una situación concreta.",
+   "demanda": "Comprender",
+   "enunciado": "Un tribunal arbitral condena a pagar y el deudor no cumple. ¿Quién ordena el embargo de sus bienes?",
+   "opciones": [
+    {
+     "texto": "El juez, porque el árbitro juzga pero no ejecuta.",
+     "justificacion": "Correcta. El laudo se ejecuta como una sentencia de última instancia, por la vía de apremio (art. 32)."
+    },
+    {
+     "texto": "El tribunal arbitral, porque dictó la condena.",
+     "justificacion": "Incorrecta. Su función se agota con el laudo; carece de poder de ejecución forzosa."
+    },
+    {
+     "texto": "El centro de arbitraje, porque administró el caso.",
+     "justificacion": "Incorrecta. Es un ente administrador, sin potestad de ejecución."
+    },
+    {
+     "texto": "El Procurador del Estado, porque hay un laudo.",
+     "justificacion": "Incorrecta. Su intervención se relaciona con entidades públicas, no con la ejecución entre privados."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "LAM",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC11-18",
+   "area": 3,
+   "dificultad": 4,
+   "subarea": "Métodos Alternativos",
+   "tema": "Arbitraje comercial y de inversiones",
+   "semana": 11,
+   "resultado": "Analiza arbitraje comercial y de inversiones en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "Un inversionista extranjero demanda al Estado por violar un tratado de protección de inversiones, sin contrato entre ellos. ¿Dónde está el consentimiento del Estado para arbitrar?",
+   "opciones": [
+    {
+     "texto": "En el tratado, como oferta que el inversionista acepta.",
+     "justificacion": "Correcta. Es el rasgo del arbitraje de inversiones: la oferta consta en el tratado y se acepta al demandar."
+    },
+    {
+     "texto": "En una cláusula arbitral de su contrato de inversión.",
+     "justificacion": "Incorrecta. Así funciona el arbitraje comercial; aquí no hay contrato."
+    },
+    {
+     "texto": "En la ley procesal del país de origen del inversionista.",
+     "justificacion": "Incorrecta. Esa ley no contiene el consentimiento del Estado demandado."
+    },
+    {
+     "texto": "En ninguna parte, porque el Estado nunca puede consentir.",
+     "justificacion": "Incorrecta. Puede hacerlo por tratado, dentro de los límites del art. 422 de la Constitución."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "CRE",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC4-11",
+   "area": 1,
+   "dificultad": 3,
+   "subarea": "Derecho Administrativo",
+   "tema": "Actuaciones administrativas",
+   "semana": 4,
+   "resultado": "Analiza actuaciones administrativas en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "Un municipio resuelve por escrito demoler un muro y luego una cuadrilla lo derriba. ¿Cómo se califican ambas actuaciones?",
+   "opciones": [
+    {
+     "texto": "La orden es acto administrativo; el derribo, hecho administrativo.",
+     "justificacion": "Correcta. El acto es declaración de voluntad (art. 98); el hecho es actividad material, con o sin acto previo (art. 127 del Código Orgánico Administrativo)."
+    },
+    {
+     "texto": "Las dos son actos administrativos, porque producen efectos.",
+     "justificacion": "Incorrecta. El derribo no declara voluntad: es una operación física."
+    },
+    {
+     "texto": "Las dos son hechos administrativos, porque cambian el muro.",
+     "justificacion": "Incorrecta. La orden escrita no es actividad material."
+    },
+    {
+     "texto": "La orden es de simple administración; el derribo, un acto.",
+     "justificacion": "Incorrecta. La orden produce efectos directos sobre un particular."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "COA",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC4-12",
+   "area": 1,
+   "dificultad": 3,
+   "subarea": "Derecho Administrativo",
+   "tema": "Acto de simple administración",
+   "semana": 4,
+   "resultado": "Aplica acto de simple administración en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Un informe interno recomienda negar una licencia. La solicitante quiere impugnar el informe antes de que se resuelva su pedido. ¿Procede?",
+   "opciones": [
+    {
+     "texto": "No, debe impugnar el acto que resuelva sobre la licencia.",
+     "justificacion": "Correcta. El informe es un acto de simple administración, de efectos indirectos (art. 120), y por regla no es impugnable por separado (art. 217)."
+    },
+    {
+     "texto": "Sí, porque el informe le causa ya un perjuicio directo.",
+     "justificacion": "Incorrecta. Sus efectos son indirectos: solo aporta elementos para decidir."
+    },
+    {
+     "texto": "Sí, porque todo documento público puede ser apelado.",
+     "justificacion": "Incorrecta. La impugnación recae en actos administrativos."
+    },
+    {
+     "texto": "No, porque tampoco podrá impugnar la resolución final.",
+     "justificacion": "Incorrecta. La resolución sí es impugnable."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "COA",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC4-13",
+   "area": 1,
+   "dificultad": 3,
+   "subarea": "Derecho Administrativo",
+   "tema": "Eficacia del acto administrativo",
+   "semana": 4,
+   "resultado": "Aplica eficacia del acto administrativo en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Inspectores clausuran un local con base en una resolución que nunca notificaron. ¿Cómo se califica esa ejecución?",
+   "opciones": [
+    {
+     "texto": "Hecho administrativo viciado, que genera responsabilidad.",
+     "justificacion": "Correcta. El acto es eficaz desde su notificación; ejecutarlo sin ella tiene ese efecto respecto de los servidores (art. 101)."
+    },
+    {
+     "texto": "Acto válido y eficaz, porque la resolución ya existía.",
+     "justificacion": "Incorrecta. La existencia o validez no equivale a eficacia."
+    },
+    {
+     "texto": "Acto nulo por falta de competencia de los inspectores.",
+     "justificacion": "Incorrecta. El problema descrito es la falta de notificación."
+    },
+    {
+     "texto": "Simple irregularidad, que se corrige al notificar después.",
+     "justificacion": "Incorrecta. La ley le asigna una consecuencia propia."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "COA",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC4-14",
+   "area": 1,
+   "dificultad": 4,
+   "subarea": "Derecho Administrativo",
+   "tema": "Desviación de poder",
+   "semana": 4,
+   "resultado": "Analiza desviación de poder en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "Un alcalde declara una casa de utilidad pública, pero se prueba que solo buscaba perjudicar a un rival político. ¿Qué vicio tiene el acto?",
+   "opciones": [
+    {
+     "texto": "Viola los fines para los que se otorgó la competencia.",
+     "justificacion": "Correcta. La desviación de poder es causal de nulidad (art. 105 num. 2 del Código Orgánico Administrativo)."
+    },
+    {
+     "texto": "Fue dictado sin competencia en razón de la materia.",
+     "justificacion": "Incorrecta. La potestad existía; se usó para otro fin."
+    },
+    {
+     "texto": "Tiene un vicio de forma que puede ser convalidado.",
+     "justificacion": "Incorrecta. El acto nulo no es convalidable (art. 105)."
+    },
+    {
+     "texto": "Contiene una actuación que es imposible de cumplir.",
+     "justificacion": "Incorrecta. Expropiar es posible; lo torcido es el fin."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "COA",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC4-15",
+   "area": 1,
+   "dificultad": 4,
+   "subarea": "Derecho Administrativo",
+   "tema": "Incompetencia por el tiempo",
+   "semana": 4,
+   "resultado": "Analiza incompetencia por el tiempo en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "Vencido el plazo para ejercer su competencia, una autoridad dicta dos actos: uno impone una multa y otro concede un permiso. ¿Cuál es nulo por el numeral 4 del art. 105?",
+   "opciones": [
+    {
+     "texto": "Solo la multa, porque es gravosa para el interesado.",
+     "justificacion": "Correcta. Esa causal exige que el acto fuera de tiempo sea gravoso."
+    },
+    {
+     "texto": "Solo el permiso, porque concede un beneficio tardío.",
+     "justificacion": "Incorrecta. El acto favorable tardío no encaja en esa causal."
+    },
+    {
+     "texto": "Los dos, porque todo acto fuera de plazo es nulo.",
+     "justificacion": "Incorrecta. El numeral 4 no alcanza a los favorables."
+    },
+    {
+     "texto": "Ninguno, porque el tiempo no afecta la validez.",
+     "justificacion": "Incorrecta. La ley lo prevé como causal en ciertos casos."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "COA",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC4-16",
+   "area": 1,
+   "dificultad": 4,
+   "subarea": "Derecho Administrativo",
+   "tema": "Silencio positivo y acto posterior",
+   "semana": 4,
+   "resultado": "Aplica silencio positivo y acto posterior en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Operado el silencio administrativo positivo, la entidad dicta una resolución expresa que niega lo pedido. ¿Qué efecto tiene?",
+   "opciones": [
+    {
+     "texto": "Es nula, por ser contraria al acto presunto favorable.",
+     "justificacion": "Correcta. Lo dispone el art. 105 num. 6 del Código Orgánico Administrativo."
+    },
+    {
+     "texto": "Es válida, porque la decisión expresa prevalece siempre.",
+     "justificacion": "Incorrecta. No puede contradecir el acto presunto ya nacido."
+    },
+    {
+     "texto": "Es válida, si se notifica dentro del mes siguiente.",
+     "justificacion": "Incorrecta. La notificación no sana la contradicción."
+    },
+    {
+     "texto": "Es anulable, y la entidad puede convalidarla después.",
+     "justificacion": "Incorrecta. Está entre las causales de nulidad, no convalidables."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "COA",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC4-17",
+   "area": 1,
+   "dificultad": 3,
+   "subarea": "Derecho Administrativo",
+   "tema": "Convalidación",
+   "semana": 4,
+   "resultado": "Analiza convalidación en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "Un acto tiene un error de forma que no causó indefensión ni cambió la decisión. ¿Qué debe hacer la administración?",
+   "opciones": [
+    {
+     "texto": "Convalidarlo, con efecto desde la fecha del acto.",
+     "justificacion": "Correcta. Las infracciones distintas de las del art. 105 son subsanables y la convalidación es retroactiva (art. 110)."
+    },
+    {
+     "texto": "Declararlo nulo, porque la forma es siempre esencial.",
+     "justificacion": "Incorrecta. La nulidad se reserva a las causales tasadas."
+    },
+    {
+     "texto": "Declararlo lesivo y demandar ante el tribunal.",
+     "justificacion": "Incorrecta. La lesividad se dirige a retirar actos favorables."
+    },
+    {
+     "texto": "Revocarlo, porque los actos con errores no obligan.",
+     "justificacion": "Incorrecta. El acto se presume válido mientras no se declare su nulidad (art. 104)."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "COA",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC4-18",
+   "area": 1,
+   "dificultad": 4,
+   "subarea": "Derecho Administrativo",
+   "tema": "Improcedencia de la convalidación",
+   "semana": 4,
+   "resultado": "Aplica improcedencia de la convalidación en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "El beneficiario de un permiso presentó un dato falso que originó el vicio del acto. La entidad quiere convalidarlo. ¿Puede?",
+   "opciones": [
+    {
+     "texto": "No, porque el vicio lo originó el propio interesado.",
+     "justificacion": "Correcta. Es uno de los casos en que el art. 111 excluye la convalidación."
+    },
+    {
+     "texto": "Sí, porque todo vicio en los datos es subsanable.",
+     "justificacion": "Incorrecta. La ley mira también de dónde proviene el vicio."
+    },
+    {
+     "texto": "No, porque los actos favorables nunca se convalidan.",
+     "justificacion": "Incorrecta. Pueden convalidarse si se cumplen los requisitos."
+    },
+    {
+     "texto": "Sí, si el beneficiario acepta por escrito el error.",
+     "justificacion": "Incorrecta. La aceptación no elimina el impedimento legal."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "COA",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC4-19",
+   "area": 1,
+   "dificultad": 4,
+   "subarea": "Derecho Administrativo",
+   "tema": "Delegación y cambio de autoridad",
+   "semana": 4,
+   "resultado": "Analiza delegación y cambio de autoridad en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "Un director aprobó planos por delegación del alcalde anterior. El nuevo alcalde los «deja sin efecto» porque «no los firmó él». ¿Es correcto?",
+   "opciones": [
+    {
+     "texto": "No, la delegación no se extingue por el cambio de titular.",
+     "justificacion": "Correcta. Lo dice el art. 73; lo actuado vincula a la entidad y un acto favorable solo se retira por la vía de la lesividad (art. 115)."
+    },
+    {
+     "texto": "Sí, porque toda delegación termina con la autoridad.",
+     "justificacion": "Incorrecta. Se extingue por revocación o por vencer el plazo o la condición."
+    },
+    {
+     "texto": "Sí, porque los actos favorables se revocan libremente.",
+     "justificacion": "Incorrecta. Lo que puede revocarse en cualquier momento es el acto desfavorable (art. 118)."
+    },
+    {
+     "texto": "No, porque una delegación jamás puede ser revocada.",
+     "justificacion": "Incorrecta. Sí puede revocarse, hacia el futuro."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "COA",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC4-20",
+   "area": 1,
+   "dificultad": 3,
+   "subarea": "Derecho Administrativo",
+   "tema": "Lesividad",
+   "semana": 4,
+   "resultado": "Aplica lesividad en una situación concreta.",
+   "demanda": "Aplicar",
+   "enunciado": "Una entidad descubre que una licencia favorable, notificada hace cuatro años, perjudica el interés público. ¿Puede declararla lesiva?",
+   "opciones": [
+    {
+     "texto": "No, porque pasaron más de tres años desde la notificación.",
+     "justificacion": "Correcta. El art. 116 fija ese límite para la declaratoria de lesividad."
+    },
+    {
+     "texto": "Sí, porque el interés público no está sujeto a plazos.",
+     "justificacion": "Incorrecta. La ley sí fija un plazo, por seguridad jurídica."
+    },
+    {
+     "texto": "Sí, si la decide la máxima autoridad de la entidad.",
+     "justificacion": "Incorrecta. Es la autoridad competente, pero ya venció el plazo."
+    },
+    {
+     "texto": "No, porque las licencias no pueden declararse lesivas.",
+     "justificacion": "Incorrecta. Los actos favorables que generan derechos sí pueden serlo (art. 115)."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "COA",
+    "MAT"
+   ]
+  },
+  {
+   "id": "SIC4-21",
+   "area": 1,
+   "dificultad": 4,
+   "subarea": "Derecho Administrativo",
+   "tema": "Equilibrio económico del contrato público",
+   "semana": 4,
+   "resultado": "Analiza equilibrio económico del contrato público en una situación concreta.",
+   "demanda": "Analizar",
+   "enunciado": "Durante una obra pública, una guerra lejana triplica de forma transitoria e imprevisible el precio del acero, sin culpa de las partes. ¿Qué teoría describe el caso?",
+   "opciones": [
+    {
+     "texto": "Imprevisión, por una causa ajena, posterior y extraordinaria.",
+     "justificacion": "Correcta. Según la doctrina, permite repartir la pérdida para sostener la ejecución; el caso clásico es Gas de Burdeos (1916)."
+    },
+    {
+     "texto": "Hecho del príncipe, por una medida general del poder público.",
+     "justificacion": "Incorrecta. Aquí no hubo una medida del Estado, sino una causa externa."
+    },
+    {
+     "texto": "Hecho de la administración, por culpa de la entidad contratante.",
+     "justificacion": "Incorrecta. La entidad no originó el alza."
+    },
+    {
+     "texto": "Fuerza mayor, porque la obra se volvió del todo imposible.",
+     "justificacion": "Incorrecta. La ejecución es más onerosa, pero posible, y la causa es transitoria."
+    }
+   ],
+   "correcta": 0,
+   "referencias": [
+    "MAT"
+   ]
+  }
+ ]
+}

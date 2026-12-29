@@ -1,4 +1,4 @@
-# Simulador Complexivo UTE · v4.6
+# Simulador Complexivo UTE · v4.7
 
 App web instalable (PWA) que funciona sin internet y descarga paquetes de preguntas nuevos cada vez que hay conexión.
 
@@ -21,6 +21,7 @@ Desde la app (Proponer pregunta › Compartir) llega una pregunta en JSON. Reví
 ## Seminario de Integración Curricular (v3.7)
 `banco/pack-008.json` reúne 145 preguntas de las semanas 1 a 6 del seminario INTC-02004-J (identificadores `SIC<semana>-<n>`).
 La app las muestra en «Seminario de Integración Curricular»: práctica por semana, con cronómetro o mini simulacro de 30 preguntas.
+`banco/pack-010.json` agrega 98 preguntas: semanas 7 a 11 y ampliación de la semana 4.
 Para una semana nueva, agrega preguntas con identificador `SIC7-01`, `SIC8-01`, etc. en un paquete nuevo (`pack-009.json`) y súbelo al manifiesto: la app crea sola la tarjeta de esa semana.
 
 ## Casos vivos (v3.9)
