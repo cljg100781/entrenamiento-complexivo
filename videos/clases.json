@@ -424,6 +424,23 @@
    ],
    "dur": 156,
    "fecha": "2026-12-28"
+  },
+  {
+   "id": "2026-12-28-1-pastilla-prescripcion-extintiva",
+   "tema": "¿Por qué prescribe una deuda?",
+   "area": 4,
+   "sub": "Obligaciones y Contratos",
+   "bloques": [
+    "La deuda es cierta. ¿Y aun así pierdes?",
+    "No muere la deuda: se agota la acción",
+    "¿No es injusto? Mira el otro lado",
+    "Tres preguntas, siempre en este orden",
+    "Un solo dato le da la vuelta al resultado",
+    "Dos respuestas que suenan bien, y fallan",
+    "Llévate la razón, no solo el número"
+   ],
+   "dur": 158,
+   "fecha": "2026-12-28"
   }
  ]
 }

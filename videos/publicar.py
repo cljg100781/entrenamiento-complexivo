@@ -12,7 +12,7 @@ for L in importlib.import_module(mod).D:
     if not os.path.exists(o):print('sin video:',o);continue
     n=f"{f}-{L['id']}";v=os.path.join(D,n+'.mp4')
     subprocess.run(['ffmpeg','-y','-loglevel','error','-i',o,'-vf','fps=24,scale=720:1280:flags=lanczos','-c:v','libx264','-preset','slow','-tune','animation','-crf','31','-pix_fmt','yuv420p','-g','96','-c:a','aac','-ac','1','-b:a','48k','-movflags','+faststart',v],check=True)
-    subprocess.run(['ffmpeg','-y','-loglevel','error','-ss','6','-i',o,'-frames:v','1','-vf','crop=1000:588:40:330,scale=320:-2','-q:v','5',v[:-4]+'.jpg'],check=True)
+    subprocess.run(['ffmpeg','-y','-loglevel','error','-ss',str(L.get('mini',6)),'-i',o,'-frames:v','1','-vf',f"crop=1000:588:40:{392 if L.get('pastilla') else 330},scale=320:-2",'-q:v','5',v[:-4]+'.jpg'],check=True)
     d=round(float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',v],capture_output=True,text=True).stdout))
     X['clases']=[c for c in X['clases'] if c['id']!=n]+[dict(id=n,tema=L['tema'],area=S[L['sub']],sub=L['sub'],bloques=[b['titulo'] for b in L['bloques']],dur=d,fecha=f)]
     print(n,round(os.path.getsize(v)/1e6,2),'MB',d,'s')
