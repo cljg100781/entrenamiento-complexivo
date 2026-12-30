@@ -526,6 +526,91 @@
    ],
    "dur": 183,
    "fecha": "2026-12-29"
+  },
+  {
+   "id": "2026-12-30-1-pastilla-control-de-convencionalidad",
+   "tema": "«La ley me lo permitía»",
+   "area": 1,
+   "sub": "Derechos Humanos",
+   "bloques": [
+    "El Estado cumplió su ley. ¿Y responde?",
+    "El pacto del edificio",
+    "¿Por qué no vale esa excusa?",
+    "Compara antes de aplicar",
+    "¿La ley protege menos, o protege más?",
+    "Una excusa y una confusión",
+    "Llévate esta idea al examen"
+   ],
+   "dur": 180,
+   "fecha": "2026-12-30"
+  },
+  {
+   "id": "2026-12-30-2-pastilla-procedimiento-directo",
+   "tema": "Veinte días y sentencia. ¿Es justo?",
+   "area": 2,
+   "sub": "Derecho Procesal Penal",
+   "bloques": [
+    "Lo atrapan hoy. Lo juzgan este mes.",
+    "La herida que se ve",
+    "Correr también tiene un precio",
+    "Cuatro preguntas antes de correr",
+    "La misma bicicleta, una semana después",
+    "Dos ideas que se pegan sin permiso",
+    "Llévate esta idea al examen"
+   ],
+   "dur": 188,
+   "fecha": "2026-12-30"
+  },
+  {
+   "id": "2026-12-30-3-pastilla-nulidad-absoluta-y-relativa",
+   "tema": "¿Quién puede anular un contrato?",
+   "area": 4,
+   "sub": "Obligaciones y Contratos",
+   "bloques": [
+    "El adulto se arrepintió. ¿Puede anular?",
+    "La alarma y el paraguas",
+    "¿Y si te quitan tu propio paraguas?",
+    "De esa razón sale todo lo demás",
+    "No tenía dieciséis. Tenía nueve.",
+    "Dos respuestas con prisa",
+    "Llévate esta idea al examen"
+   ],
+   "dur": 184,
+   "fecha": "2026-12-30"
+  },
+  {
+   "id": "2026-12-30-4-pastilla-principio-de-la-existencia",
+   "tema": "¿Desde cuándo eres persona?",
+   "area": 4,
+   "sub": "Personas y Familia",
+   "bloques": [
+    "Vivió diez minutos. ¿Heredó?",
+    "El paquete que espera en el correo",
+    "¿Por qué basta un instante?",
+    "Sigue el camino del paquete",
+    "Diez minutos cambian quién hereda",
+    "Dos requisitos que nadie pidió",
+    "Llévate esta idea al examen"
+   ],
+   "dur": 170,
+   "fecha": "2026-12-30"
+  },
+  {
+   "id": "2026-12-30-5-pastilla-apelacion-civil",
+   "tema": "Dijiste «apelo». ¿Ya está?",
+   "area": 3,
+   "sub": "Derecho Procesal (COGEP)",
+   "bloques": [
+    "Levantó la mano, y se fue tranquilo",
+    "La sopa que devuelves a la cocina",
+    "Dos personas necesitan tus razones",
+    "Del enojo al recurso",
+    "Las mismas razones, otro día",
+    "Dos confianzas peligrosas",
+    "Llévate esta idea al examen"
+   ],
+   "dur": 185,
+   "fecha": "2026-12-30"
   }
  ]
 }
