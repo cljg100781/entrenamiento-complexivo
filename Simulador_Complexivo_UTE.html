@@ -134,8 +134,12 @@ input[type=date],input[type=text]{width:100%;font:inherit;color:inherit;backgrou
 .tpts{display:flex;gap:5px;margin:0 0 8px}.tpts button{flex:1;height:28px;border:0;background:none;padding:11px 0}.tpts button::before{content:"";display:block;height:6px;border-radius:4px;background:var(--line)}.tpts .ya::before{background:var(--mut)}.tpts .on::before{background:var(--pri)}
 .tstep{font-size:13px;font-weight:800;color:var(--warn)}.tt2{font-size:22px;line-height:1.25;margin:2px 0 12px;text-wrap:balance}
 .timg{display:block;width:100%;max-width:520px;aspect-ratio:1;margin:0 auto;border-radius:16px;background:#fbf7ee}.tlam{display:block;width:100%;height:auto;border-radius:14px}
-.tcla{font-size:18px;line-height:1.5;margin:14px 0}.tcla strong,.art strong,.tpien strong{color:var(--pri)}
-.tpien{background:var(--pri2);border-radius:16px;padding:28px 20px;text-align:center}.tpien p{font-size:21px;line-height:1.4;font-weight:700;margin:10px 0 22px}.tpien small{font-size:13px;color:var(--mut)}
+.ttx{font-size:17px;line-height:1.55}.ttx p{margin:0 0 12px}.ttx h3{font-size:16px;margin:20px 0 6px}.ttx .timg{max-width:300px;margin-bottom:16px}
+.ttx .tpreg{font-size:19px;line-height:1.4;font-weight:800}.ttx .tnota{font-size:14px;color:var(--mut)}.ttx small{display:block;font-size:13px;color:var(--mut);margin:0 0 2px}
+.tcaja{border-radius:14px;padding:16px;margin:0 0 14px}.tcaja p{margin:0}.tcaja.ok{background:var(--okb)}.tcaja.mal{background:var(--badb)}.tcaja b{font-size:18px;line-height:1.45}
+.ttx dl{margin:0 0 16px}.ttx dt{font-weight:800}.ttx dd{margin:0 0 10px}
+.tpaso{list-style:none;counter-reset:p;margin:0;padding:0}.tpaso li{counter-increment:p;display:flex;gap:12px;position:relative;padding-bottom:8px}.tpaso li::before{content:counter(p);flex:0 0 32px;height:32px;border-radius:50%;background:var(--pri);color:var(--bg);font-weight:800;display:grid;place-items:center;font-size:16px}.tpaso li:not(:last-child)::after{content:"";position:absolute;left:15px;top:36px;bottom:0;width:2px;background:var(--line)}.tpaso b{line-height:32px}.tpaso p{margin:0 0 10px}
+.tcmp{display:grid;gap:12px}.tcmp>div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}.tcmp b{color:var(--pri)}.tcmp p:last-child{margin:0}@media (min-width:600px){.tcmp{grid-template-columns:1fr 1fr}}
 .vid{display:block;width:100%;max-height:72vh;background:#0f1a2c;border-radius:14px}
 .chips{display:flex;gap:8px;overflow-x:auto;padding:0 0 12px;margin:0}.chips button{flex:none;min-height:40px}
 .dlg{position:fixed;inset:0;z-index:99;background:rgba(10,18,32,.55);display:flex;align-items:center;justify-content:center;padding:20px}
@@ -180,7 +184,7 @@ const EMB=[{"id": "pack-001", "titulo": "Paquete 1 · 42 preguntas (octubre 2026
 
 const AREAS={1:{n:"Constitucional, DD. HH. y Administrativo",k:10},2:{n:"Penal y Procesal Penal",k:13},3:{n:"Procesal y Métodos Alternativos",k:7},4:{n:"Civil (cuatro componentes)",k:12},5:{n:"Int. Privado, Mercantil, Tributario y Laboral",k:8}};
 const SIM_N=50, SIM_MIN=120, L="ABCD";
-const APP_VERSION="4.8";
+const APP_VERSION="4.9";
 const K={exam:"cx_exam",hist:"cx_hist",errs:"cx_errs",custom:"cx_custom",last:"cx_last",remote:"cx_remote",packs:"cx_packs",sync:"cx_sync",src:"cx_src",lvl:"cx_lvl",qs:"cx_qs",srs:"cx_srs",streak:"cx_streak",daily:"cx_daily",plan:"cx_plan",bk:"cx_bk",arts:"cx_arts",mast:"cx_mast",anc:"cx_ancla",casos:"cx_casos",cau:"cx_causas",cls:"cx_clases",vis:"cx_vistas",tar:"cx_tarjetas"};
 /* Dirección del banco en línea. Si la app se abre desde un sitio web (GitHub Pages), usa ./banco/manifest.json del mismo sitio.
    Si se abre como archivo local, usa la dirección guardada en Banco › Actualización en línea (o DEFAULT_SRC). */
@@ -507,38 +511,45 @@ if(ENC){let ult=null,ok=null;
 let TAF="nuevas",TJ=null;
 const tarBase=()=>clsBase().replace(/videos\/$/,"tarjetas/");
 function tarjetas(){return store.get(K.tar,[]).filter(clsOk).sort((x,y)=>x.fecha<y.fecha?1:x.fecha>y.fecha?-1:x.id<y.id?-1:1)}
-const tarVista=id=>!!store.get(K.vis,{})["t-"+id];
+const tarVista=id=>!!store.get(K.vis,{})["t2-"+id];
 async function syncTarjetas(){
   try{const r=await fetch(tarBase()+"tarjetas.json"+(ENC?"":"?t="+Date.now()),{cache:"no-store"});if(!r.ok)return;const d=await r.json();if(!Array.isArray(d.tarjetas))return;
     const antes=JSON.stringify(store.get(K.tar,[]));store.set(K.tar,d.tarjetas);if(antes!==JSON.stringify(d.tarjetas)){if(VIEW==="home")home();else if(VIEW==="tarjetas")tarjetasView()}}catch(e){}
 }
-function tarSummary(){const l=tarjetas(),n=l.filter(c=>!tarVista(c.id)).length;return !l.length?"Conéctate a internet para cargarlas":n?plural(n,"tema")+" por ver · siete tarjetas y una lámina cada uno":"Todas vistas · "+plural(l.length,"tema")}
+function tarSummary(){const l=tarjetas(),n=l.filter(c=>!tarVista(c.id)).length;return !l.length?"Conéctate a internet para cargarlas":n?plural(n,"tema")+" por ver · un caso resuelto paso a paso en cada uno":"Todas vistas · "+plural(l.length,"tema")}
 function tarjetasView(){
   VIEW="tarjetas";stopTick();stopSpeak();const l=tarjetas(),flojas=new Set(weakTopics(2).map(w=>w.s)),vid=clases().length;
   const F=[["nuevas","Por ver"],["reforzar","Para reforzar"],["todas","Todas"],...Object.keys(AREAS).filter(a=>l.some(c=>c.area==a)).map(a=>[a,AREAS[a].n.split(",")[0].split(" (")[0]])];
   const s=l.filter(c=>TAF==="nuevas"?!tarVista(c.id):TAF==="reforzar"?flojas.has(c.sub):TAF==="todas"?true:c.area==TAF);
   const nada=!l.length?"Todavía no se cargan las tarjetas. Conéctate a internet y vuelve a entrar.":TAF==="nuevas"?"Ya viste todas. Las nuevas aparecerán aquí.":"Aún no hay tarjetas de tus subáreas débiles, o falta que respondas más preguntas.";
-  app().innerHTML=`<header class="top"><button class="ic" onclick="home()" aria-label="Volver">‹</button><div class="mid"><div class="kicker">Una duda, siete tarjetas</div><b>Tarjetas visuales</b></div></header>
+  app().innerHTML=`<header class="top"><button class="ic" onclick="home()" aria-label="Volver">‹</button><div class="mid"><div class="kicker">Un caso resuelto paso a paso</div><b>Tarjetas visuales</b></div></header>
   <main class="wrap"><div class="chips">${F.map(([k,n])=>`<button class="btn ${TAF===k?"pri":""}" aria-pressed="${TAF===k}" onclick="TAF='${k}';tarjetasView()">${esc(n)}</button>`).join("")}</div>
-  ${s.length?s.map(c=>`<button class="tile cl tj" onclick="tarjetaView('${c.id}')"><img alt="" loading="lazy" src="${esc(tarBase()+"img/"+c.id)}-mini.png" onerror="this.style.visibility='hidden'"><span><span class="tt">${esc(c.tema)}</span><span class="ds">${esc(c.sub)}${tarVista(c.id)?" · ✓ Vista":""}</span></span></button>`).join(""):`<div class="card">${nada}</div>`}
+  ${s.length?s.map(c=>`<button class="tile cl tj" onclick="tarjetaView('${c.id}')"><img alt="" loading="lazy" src="${esc(tarBase()+"img/"+c.id)}-mini.png" onerror="this.style.visibility='hidden'"><span><span class="tt">${esc(c.tema)}</span><span class="ds">${esc(c.figura||c.sub)}${tarVista(c.id)?" · ✓ Vista":""}</span></span></button>`).join(""):`<div class="card">${nada}</div>`}
   ${vid?`<button class="btn" style="width:100%;margin-top:6px" onclick="CLF='todas';clasesView()">Videos anteriores (${vid})</button>`:""}</main>`;window.scrollTo(0,0);
 }
 async function tarjetaView(id){
   const c=tarjetas().find(x=>x.id===id);if(!c)return tarjetasView();VIEW="tarjeta";stopTick();stopSpeak();TJ={c,i:0,ver:false,d:null};tarPinta();
-  try{const r=await fetch(tarBase()+"datos/"+id+".json");if(!r.ok)throw 0;const d=await r.json();if(!TJ||TJ.c.id!==id)return;TJ.d=d.pasos}catch(e){if(TJ&&TJ.c.id===id)TJ.mal=true}
+  try{const r=await fetch(tarBase()+"datos/"+id+".json",{cache:"no-cache"});if(!r.ok)throw 0;const d=await r.json();if(!TJ||TJ.c.id!==id)return;if(!Array.isArray(d.compara))throw 0;TJ.d=d}catch(e){if(TJ&&TJ.c.id===id)TJ.mal=true}
   if(VIEW==="tarjeta"&&TJ.c.id===id)tarPinta();
 }
-const tarTx=s=>esc(s).replace(/\*([^*]+)\*/g,"<strong>$1</strong>");
-function tarIr(i){if(!TJ||!TJ.d||i<0||i>7)return;TJ.i=i;TJ.ver=false;if(i>=6){const v=store.get(K.vis,{});if(!v["t-"+TJ.c.id]){v["t-"+TJ.c.id]=Date.now();store.set(K.vis,v)}}tarPinta()}
+const TPAS=["El caso","La respuesta","Por qué existe esta regla","Cómo se resuelve, paso a paso","Compara estos dos casos","Error frecuente","Practica tú"];
+function tarIr(i){if(!TJ||!TJ.d||i<0||i>7)return;TJ.i=i;TJ.ver=false;if(i>=6){const v=store.get(K.vis,{});if(!v["t2-"+TJ.c.id]){v["t2-"+TJ.c.id]=Date.now();store.set(K.vis,v)}}tarPinta()}
+function tarCarta(i,d){
+  const P=x=>`<p>${esc(x)}</p>`,img=/^data:image\/png;base64,[\w+/=]+$/.test(d.dibujo)?d.dibujo:"";
+  if(i===0)return `<img class="timg" src="${img}" alt="Dibujo del caso">${P(d.caso)}<p class="tpreg">${esc(d.pregunta)}</p><p class="tnota">Piensa tu respuesta y una razón antes de pasar a la siguiente tarjeta.</p>`;
+  if(i===1)return `<div class="tcaja ok"><b>${esc(d.respuesta)}</b></div><h3>La regla</h3>${P(d.regla)}<h3>Palabras clave</h3><dl>${d.palabras.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join("")}</dl><p class="tnota">${esc(d.norma)}</p>`;
+  if(i===2)return d.porque.map(P).join("");
+  if(i===3)return `<p class="tnota">Volvemos al caso y respondemos una pregunta a la vez.</p><ol class="tpaso">${d.pasos.map(([a,b])=>`<li><div><b>${esc(a)}</b>${P(b)}</div></li>`).join("")}</ol>`;
+  if(i===4)return `<p class="tnota">Una diferencia en los hechos cambia el resultado.</p><div class="tcmp">${d.compara.map(([a,b,c])=>`<div><small>Si ocurre esto</small>${P(a)}<small>El resultado es</small><p><b>${esc(b)}</b></p><small>Porque</small>${P(c)}</div>`).join("")}</div>`;
+  if(i===5)return `<div class="tcaja mal"><small>Lo que muchos responden</small><b>${esc(d.error[0])}</b></div><div class="tcaja ok"><small>Lo correcto</small>${P(d.error[1])}</div>`;
+  return `<p class="tpreg">${esc(d.practica[0])}</p>${TJ.ver?`<div class="tcaja ok"><small>Respuesta razonada</small>${P(d.practica[1])}</div><h3>Para recordar</h3><p class="tpreg">${esc(d.frase)}</p>`:`<p class="tnota">Responde en voz alta: primero el resultado y después la razón.</p><button class="btn" style="width:100%" onclick="TJ.ver=true;tarPinta()">Comparar con la respuesta</button>`}`;
+}
 function tarPinta(){
-  const {c,i,d}=TJ,img=q=>esc(tarBase()+"img/"+c.id+"-"+q+".png"),top=`<header class="top"><button class="ic" onclick="tarjetasView()" aria-label="Volver a las tarjetas">‹</button><div class="mid"><div class="kicker">${esc(c.sub)}</div><b>${esc(c.tema)}</b></div></header>`;
+  const {c,i,d}=TJ,top=`<header class="top"><button class="ic" onclick="tarjetasView()" aria-label="Volver a las tarjetas">‹</button><div class="mid"><div class="kicker">${esc(c.sub)}</div><b>${esc(c.figura||c.tema)}</b></div></header>`;
   if(!d){app().innerHTML=top+`<main class="wrap"><div class="card">${TJ.mal?"No se pudieron cargar estas tarjetas. Necesitas conexión a internet la primera vez.":"Cargando…"}</div></main>`;return}
-  const pts=`<div class="tpts" role="group" aria-label="Tarjetas">${[0,1,2,3,4,5,6,7].map(k=>`<button class="${k===i?"on":k<i?"ya":""}" aria-label="${k<7?"Tarjeta "+(k+1)+": "+esc(d[k].p):"Lámina resumen"}" ${k===i?'aria-current="step"':""} onclick="tarIr(${k})"></button>`).join("")}</div>`;
-  let cu;
-  if(i===7)cu=`<div class="tstep">Lámina resumen</div><h2 class="tt2">Todo el tema en una sola imagen</h2><img class="tlam" src="${img("lamina")}" alt="Lámina resumen: ${d.map(x=>esc(x.c.replace(/\*/g,"").replace("||"," "))).join(" ")}"><p class="muted" style="font-size:13.5px;text-align:center">Mantén presionada la imagen para guardarla en tu teléfono.</p>`;
-  else{const x=d[i],[q,a]=x.c.split("||"),tapa=a&&!TJ.ver;
-    cu=`<div class="tstep">${i+1}. ${esc(x.p)}</div><h2 class="tt2">${esc(x.t)}</h2>${tapa?`<div class="tpien"><small>Piensa antes de tocar</small><p>${tarTx(q)}</p><button class="btn" onclick="TJ.ver=true;tarPinta()">Ver la respuesta y qué la cambia</button></div>`
-      :`<img class="timg" src="${/^data:image\/png;base64,[\w+/=]+$/.test(x.g)?x.g:""}" alt="Dibujo de la tarjeta: ${esc(x.t)}"><p class="tcla">${tarTx(a||q)}</p><details class="art"><summary>El maestro te lo explica</summary>${x.x.map(v=>`<p>${tarTx(v)}</p>`).join("")}</details>`}`}
+  const pts=`<div class="tpts" role="group" aria-label="Tarjetas">${[0,1,2,3,4,5,6,7].map(k=>`<button class="${k===i?"on":k<i?"ya":""}" aria-label="${k<7?"Tarjeta "+(k+1)+": "+TPAS[k]:"Lámina resumen"}" ${k===i?'aria-current="step"':""} onclick="tarIr(${k})"></button>`).join("")}</div>`;
+  const cu=i===7?`<h2 class="tt2">Lámina resumen</h2><img class="tlam" src="${esc(tarBase()+"img/"+c.id)}-lamina.png" alt="Resumen de ${esc(c.tema)} ${esc(d.respuesta)} ${esc(d.regla)} ${esc(d.frase)}"><p class="muted" style="font-size:13.5px;text-align:center">Mantén presionada la imagen para guardarla en tu teléfono.</p>`
+    :`<div class="tstep">${i+1} de 7</div><h2 class="tt2">${i?TPAS[i]:esc(c.tema)}</h2><div class="ttx">${tarCarta(i,d)}</div>`;
   const n=bank().filter(q=>q.a==c.area&&q.s===c.sub).length;
   app().innerHTML=top+`<main class="wrap" id="tj">${pts}${cu}</main><footer class="bar"><button class="btn" onclick="tarIr(${i-1})" ${i?"":"disabled"}>Anterior</button>${i<7?`<button class="btn pri" onclick="tarIr(${i+1})">${i===6?"Ver la lámina":"Siguiente"}</button>`:n?`<button class="btn pri" onclick="startTopic(${c.area},'${esc(c.sub)}')">Practicar</button>`:""}</footer>`;window.scrollTo(0,0);
   const z=document.getElementById("tj");let x0=null,y0=0;
@@ -926,7 +937,7 @@ function diagView(){
   let tn=0,tms=0;for(const id in QS){if(QS[id][2]){tn+=QS[id][0];tms+=QS[id][2]}}
   app().innerHTML=head+`<main class="wrap">
   <button class="btn pri" style="width:100%;margin:0 0 14px" onclick="copiarDiag()">Copiar mi diagnóstico para Claude</button>${ENC?`<p class="muted" style="font-size:13.5px;margin:-6px 0 14px;line-height:1.5">No necesitas copiarlo: tus clases diarias ya lo leen desde aquí.</p>`:""}
-  <div class="card"><h3>Subáreas para reforzar</h3>${WEAK.length?WEAK.slice(0,6).map((w,i)=>`<div class="task"><span>${esc(w.s)}<small>${esc(AREAS[w.a].n)} · ${Math.round(w.acc*100)} % en ${plural(w.n,"respuesta")}</small></span>${tarjetas().some(c=>c.sub===w.s)?`<button onclick="tarjetaView('${(tarjetas().find(c=>c.sub===w.s&&!store.get(K.vis,{})["t-"+c.id])||tarjetas().find(c=>c.sub===w.s)).id}')">Ver tarjetas</button>`:""}<button onclick="startWeak(${i})">Practicar</button></div>`).join(""):`<p class="muted" style="margin:0;font-size:14px">Ninguna subárea por debajo del 75 % con al menos dos respuestas. ¡Bien!</p>`}</div>
+  <div class="card"><h3>Subáreas para reforzar</h3>${WEAK.length?WEAK.slice(0,6).map((w,i)=>`<div class="task"><span>${esc(w.s)}<small>${esc(AREAS[w.a].n)} · ${Math.round(w.acc*100)} % en ${plural(w.n,"respuesta")}</small></span>${tarjetas().some(c=>c.sub===w.s)?`<button onclick="tarjetaView('${(tarjetas().find(c=>c.sub===w.s&&!store.get(K.vis,{})["t2-"+c.id])||tarjetas().find(c=>c.sub===w.s)).id}')">Ver tarjetas</button>`:""}<button onclick="startWeak(${i})">Practicar</button></div>`).join(""):`<p class="muted" style="margin:0;font-size:14px">Ninguna subárea por debajo del 75 % con al menos dos respuestas. ¡Bien!</p>`}</div>
   ${weakTem.length?`<div class="card"><h3>Temas puntuales que fallas</h3>${weakTem.map(x=>`<div class="pk"><span>${esc(x.t)}<br><small class="muted">${esc(x.s)}</small></span><b style="color:var(--bad)">${x.ok}/${x.n}</b></div>`).join("")}</div>`:""}
   ${causasCard()}
   ${tn?`<div class="card"><h3>Ritmo general</h3><p class="muted" style="font-size:14px;margin:0">Promedio de <b>${mmss(tms/tn)}</b> por pregunta en ${plural(tn,"respuesta")} cronometrada${tn===1?"":"s"} · objetivo ${mmss(PACE)}.</p></div>`:""}
