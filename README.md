@@ -1,4 +1,4 @@
-# Simulador Complexivo UTE · v4.7
+# Simulador Complexivo UTE · v4.8
 
 App web instalable (PWA) que funciona sin internet y descarga paquetes de preguntas nuevos cada vez que hay conexión.
 
@@ -27,3 +27,6 @@ Para una semana nueva, agrega preguntas con identificador `SIC7-01`, `SIC8-01`, 
 ## Casos vivos (v3.9)
 Una pregunta con el campo `historia` (`quien`, `escenas`, `pregunta`, `gana`, `pierde`, `frase`) aparece además en «Casos vivos». Ejemplo: `banco/pack-009.json`.
 Los campos opcionales `escenaImg` y `reglaImg` (texto SVG), con `escenaAlt` y `reglaAlt`, agregan la escena y el dibujo de la regla.
+
+## Tarjetas visuales (v4.8)
+Reemplazan a los videos desde el 30 de diciembre de 2026. Cada tema tiene siete tarjetas ilustradas y una lámina resumen. Se crean con `tarjetas/crear.py`; ver `tarjetas/LEEME.md`.

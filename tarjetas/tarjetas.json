@@ -1,0 +1,144 @@
+{
+ "tarjetas": [
+  {
+   "id": "2026-12-28-1-usufructo",
+   "tema": "El usufructo: el árbol y sus naranjas",
+   "area": 4,
+   "sub": "Bienes",
+   "fecha": "2026-12-28"
+  },
+  {
+   "id": "2026-12-28-2-accion-por-incumplimiento",
+   "tema": "Cuando la norma manda y nadie obedece",
+   "area": 1,
+   "sub": "Procesal Constitucional",
+   "fecha": "2026-12-28"
+  },
+  {
+   "id": "2026-12-28-3-posesion-y-prescripcion",
+   "tema": "¿Cuándo el tiempo te hace dueño?",
+   "area": 4,
+   "sub": "Bienes",
+   "fecha": "2026-12-28"
+  },
+  {
+   "id": "2026-12-28-4-relojes-tributarios",
+   "tema": "El Fisco también tiene reloj",
+   "area": 5,
+   "sub": "Tributario",
+   "fecha": "2026-12-28"
+  },
+  {
+   "id": "2026-12-28-5-impuesto-a-la-renta",
+   "tema": "¿Sobre qué pagas el impuesto a la renta?",
+   "area": 5,
+   "sub": "Tributario",
+   "fecha": "2026-12-28"
+  },
+  {
+   "id": "2026-12-28-1-justicia-indigena",
+   "tema": "¿Quién revisa a la justicia indígena?",
+   "area": 1,
+   "sub": "Procesal Constitucional",
+   "fecha": "2026-12-28"
+  },
+  {
+   "id": "2026-12-28-2-garantias",
+   "tema": "¿Qué llave abre cada puerta?",
+   "area": 1,
+   "sub": "Procesal Constitucional",
+   "fecha": "2026-12-28"
+  },
+  {
+   "id": "2026-12-28-3-pago-indebido-y-en-exceso",
+   "tema": "Pagaste de más. ¿Lo pierdes?",
+   "area": 5,
+   "sub": "Tributario",
+   "fecha": "2026-12-28"
+  },
+  {
+   "id": "2026-12-28-4-reivindicatoria-y-posesorias",
+   "tema": "Te quitaron el terreno. ¿Qué pides?",
+   "area": 4,
+   "sub": "Bienes",
+   "fecha": "2026-12-28"
+  },
+  {
+   "id": "2026-12-28-5-prescripcion-extintiva",
+   "tema": "¿Por qué prescribe una deuda?",
+   "area": 4,
+   "sub": "Obligaciones y Contratos",
+   "fecha": "2026-12-28"
+  },
+  {
+   "id": "2026-12-29-1-extraordinaria-de-proteccion",
+   "tema": "La Corte no es un piso más",
+   "area": 1,
+   "sub": "Procesal Constitucional",
+   "fecha": "2026-12-29"
+  },
+  {
+   "id": "2026-12-29-2-etapas-del-proceso-penal",
+   "tema": "¿Por qué el papel del fiscal no basta?",
+   "area": 2,
+   "sub": "Derecho Procesal Penal",
+   "fecha": "2026-12-29"
+  },
+  {
+   "id": "2026-12-29-3-servidumbre-de-transito",
+   "tema": "Un terreno encerrado, ¿sin salida?",
+   "area": 4,
+   "sub": "Bienes",
+   "fecha": "2026-12-29"
+  },
+  {
+   "id": "2026-12-29-4-reforma-del-testamento",
+   "tema": "El hijo que no está en el testamento",
+   "area": 4,
+   "sub": "Sucesiones",
+   "fecha": "2026-12-29"
+  },
+  {
+   "id": "2026-12-29-5-silencio-tributario",
+   "tema": "Si el Fisco calla, ¿ganaste o perdiste?",
+   "area": 5,
+   "sub": "Tributario",
+   "fecha": "2026-12-29"
+  },
+  {
+   "id": "2026-12-30-1-control-de-convencionalidad",
+   "tema": "«La ley me lo permitía»",
+   "area": 1,
+   "sub": "Derechos Humanos",
+   "fecha": "2026-12-30"
+  },
+  {
+   "id": "2026-12-30-2-procedimiento-directo",
+   "tema": "Veinte días y sentencia. ¿Es justo?",
+   "area": 2,
+   "sub": "Derecho Procesal Penal",
+   "fecha": "2026-12-30"
+  },
+  {
+   "id": "2026-12-30-3-nulidad-absoluta-y-relativa",
+   "tema": "¿Quién puede anular un contrato?",
+   "area": 4,
+   "sub": "Obligaciones y Contratos",
+   "fecha": "2026-12-30"
+  },
+  {
+   "id": "2026-12-30-4-principio-de-la-existencia",
+   "tema": "¿Desde cuándo eres persona?",
+   "area": 4,
+   "sub": "Personas y Familia",
+   "fecha": "2026-12-30"
+  },
+  {
+   "id": "2026-12-30-5-apelacion-civil",
+   "tema": "Dijiste «apelo». ¿Ya está?",
+   "area": 3,
+   "sub": "Derecho Procesal (COGEP)",
+   "fecha": "2026-12-30"
+  }
+ ]
+}

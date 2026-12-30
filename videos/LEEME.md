@@ -1,5 +1,7 @@
 # Clases en video
 
+> Desde el 30 de diciembre de 2026 ya no se producen videos. El formato vigente son las tarjetas visuales: ver `../tarjetas/LEEME.md`. Lo que sigue queda como archivo y como biblioteca de dibujos.
+
 ## Formato vigente desde el 28 de diciembre de 2026: pastillas jurídicas
 Modelos: `pastillas2.py` y `pastillas3.py`. Motor: `pastilla.py` (`python3 pastilla.py pastillasN muestra`, luego `video 1`, etc.; publicar igual, con `publicar.py pastillasN AAAA-MM-DD`). Las instrucciones de `clase.py` y `clasesN.py`, más abajo, son del formato anterior y solo sirven como biblioteca de dibujos y para la preparación.
 

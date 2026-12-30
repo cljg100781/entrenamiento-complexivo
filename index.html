@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#1f3a63">
 <title>Simulador Complexivo</title>
-<meta name="claude:search" content="Simulador para practicar el examen complexivo de Derecho en Ecuador. Tiene simulacros de 50 preguntas de opción múltiple, rondas cortas, clases en video, repaso espaciado y diagnóstico por tema. Funciona como una aplicación de estudio y guarda el avance de quien la usa.">
+<meta name="claude:search" content="Simulador para practicar el examen complexivo de Derecho en Ecuador. Tiene simulacros de 50 preguntas de opción múltiple, rondas cortas, tarjetas visuales, repaso espaciado y diagnóstico por tema. Funciona como una aplicación de estudio y guarda el avance de quien la usa.">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -130,6 +130,12 @@ input[type=date],input[type=text]{width:100%;font:inherit;color:inherit;backgrou
 .vivoq{font-size:20px;line-height:1.35;font-weight:800;margin:6px 0 14px}
 .tile.cl{display:flex;flex-direction:row;gap:12px;align-items:center;width:100%;text-align:left;padding:10px;margin:0 0 10px}
 .cl img{width:112px;height:66px;object-fit:cover;border-radius:10px;flex:none;background:#dfe5ee}.cl span{display:block}
+.tj img{width:84px;height:84px}
+.tpts{display:flex;gap:5px;margin:0 0 8px}.tpts button{flex:1;height:28px;border:0;background:none;padding:11px 0}.tpts button::before{content:"";display:block;height:6px;border-radius:4px;background:var(--line)}.tpts .ya::before{background:var(--mut)}.tpts .on::before{background:var(--pri)}
+.tstep{font-size:13px;font-weight:800;color:var(--warn)}.tt2{font-size:22px;line-height:1.25;margin:2px 0 12px;text-wrap:balance}
+.timg{display:block;width:100%;max-width:520px;aspect-ratio:1;margin:0 auto;border-radius:16px;background:#fbf7ee}.tlam{display:block;width:100%;height:auto;border-radius:14px}
+.tcla{font-size:18px;line-height:1.5;margin:14px 0}.tcla strong,.art strong,.tpien strong{color:var(--pri)}
+.tpien{background:var(--pri2);border-radius:16px;padding:28px 20px;text-align:center}.tpien p{font-size:21px;line-height:1.4;font-weight:700;margin:10px 0 22px}.tpien small{font-size:13px;color:var(--mut)}
 .vid{display:block;width:100%;max-height:72vh;background:#0f1a2c;border-radius:14px}
 .chips{display:flex;gap:8px;overflow-x:auto;padding:0 0 12px;margin:0}.chips button{flex:none;min-height:40px}
 .dlg{position:fixed;inset:0;z-index:99;background:rgba(10,18,32,.55);display:flex;align-items:center;justify-content:center;padding:20px}
@@ -174,8 +180,8 @@ const EMB=[{"id": "pack-001", "titulo": "Paquete 1 · 42 preguntas (octubre 2026
 
 const AREAS={1:{n:"Constitucional, DD. HH. y Administrativo",k:10},2:{n:"Penal y Procesal Penal",k:13},3:{n:"Procesal y Métodos Alternativos",k:7},4:{n:"Civil (cuatro componentes)",k:12},5:{n:"Int. Privado, Mercantil, Tributario y Laboral",k:8}};
 const SIM_N=50, SIM_MIN=120, L="ABCD";
-const APP_VERSION="4.7";
-const K={exam:"cx_exam",hist:"cx_hist",errs:"cx_errs",custom:"cx_custom",last:"cx_last",remote:"cx_remote",packs:"cx_packs",sync:"cx_sync",src:"cx_src",lvl:"cx_lvl",qs:"cx_qs",srs:"cx_srs",streak:"cx_streak",daily:"cx_daily",plan:"cx_plan",bk:"cx_bk",arts:"cx_arts",mast:"cx_mast",anc:"cx_ancla",casos:"cx_casos",cau:"cx_causas",cls:"cx_clases",vis:"cx_vistas"};
+const APP_VERSION="4.8";
+const K={exam:"cx_exam",hist:"cx_hist",errs:"cx_errs",custom:"cx_custom",last:"cx_last",remote:"cx_remote",packs:"cx_packs",sync:"cx_sync",src:"cx_src",lvl:"cx_lvl",qs:"cx_qs",srs:"cx_srs",streak:"cx_streak",daily:"cx_daily",plan:"cx_plan",bk:"cx_bk",arts:"cx_arts",mast:"cx_mast",anc:"cx_ancla",casos:"cx_casos",cau:"cx_causas",cls:"cx_clases",vis:"cx_vistas",tar:"cx_tarjetas"};
 /* Dirección del banco en línea. Si la app se abre desde un sitio web (GitHub Pages), usa ./banco/manifest.json del mismo sitio.
    Si se abre como archivo local, usa la dirección guardada en Banco › Actualización en línea (o DEFAULT_SRC). */
 const DEFAULT_SRC="";
@@ -392,7 +398,7 @@ function home(){
   ${planCard()}
   <button class="tile main" onclick="startSim()"><span class="tt">Simulacro completo</span><span class="ds">${SIM_N} preguntas · ${fmt(LEVELS[globalLv()].min*60000)} · nivel ${LEVELS[globalLv()].n} · distribución oficial</span></button>
   <button class="tile main ronda" onclick="startRonda()"><span class="tt">Ronda de examen</span><span class="ds">10 preguntas · 24 minutos · como el examen, en pequeño</span></button>
-  <button class="tile vivo" onclick="clasesView()"><span class="tt">Clases en video</span><span class="ds">${clasesSummary()}</span></button>
+  <button class="tile vivo" onclick="tarjetasView()"><span class="tt">Tarjetas visuales</span><span class="ds">${tarSummary()}</span></button>
   <button class="tile" onclick="casosView()"><span class="tt">Casos vivos</span><span class="ds">${casosSummary()}</span></button>
   <button class="tile" onclick="seminarView()"><span class="tt">Seminario de Integración Curricular</span><span class="ds">${semSummary()}</span></button>
   <div class="grid2">
@@ -481,7 +487,7 @@ async function nubeInicia(){
       if((x.t||0)>(t[d.id]||0)){try{store.set(d.id,JSON.parse(x.v));t[d.id]=x.t;cambio=true}catch(e){}}else if((x.t||0)<(t[d.id]||0))NUBE.cola.add(d.id)});
     NUBE.muda=false;nubeSetT(t);NUBE_K().forEach(k=>{if(!vistos.has(k)&&t[k])NUBE.cola.add(k)});
     NUBE.listo=true;NUBE.falla=false;NUBE.ultima=Date.now();
-    if(cambio&&["home","diag","hist","clases","backup"].includes(VIEW))home();else nubePinta();
+    if(cambio&&["home","diag","hist","clases","tarjetas","backup"].includes(VIEW))home();else nubePinta();
     if(NUBE.cola.size)nubeProg(500);
   }catch(e){NUBE.muda=false;NUBE.falla=true;nubePinta();setTimeout(nubeInicia,20000)}
 }
@@ -496,13 +502,57 @@ if(ENC){let ult=null,ok=null;
   window.confirm=m=>{if(ok===m){ok=null;return true}const b=ult;dlg(m,()=>{if(b&&b.isConnected){ok=m;b.click();ok=null}else home()});return false};
 }else window.confirmar=(m,si)=>{if(confirm(m))si()};
 
-/* ---------- CLASES EN VIDEO ----------
+/* ---------- TARJETAS VISUALES ----------
+   Índice en tarjetas/tarjetas.json; textos en tarjetas/datos/ID.json; dibujos y lámina en tarjetas/img/. Reemplazan a los videos desde el 30 de diciembre de 2026. */
+let TAF="nuevas",TJ=null;
+const tarBase=()=>clsBase().replace(/videos\/$/,"tarjetas/");
+function tarjetas(){return store.get(K.tar,[]).filter(clsOk).sort((x,y)=>x.fecha<y.fecha?1:x.fecha>y.fecha?-1:x.id<y.id?-1:1)}
+const tarVista=id=>!!store.get(K.vis,{})["t-"+id];
+async function syncTarjetas(){
+  try{const r=await fetch(tarBase()+"tarjetas.json"+(ENC?"":"?t="+Date.now()),{cache:"no-store"});if(!r.ok)return;const d=await r.json();if(!Array.isArray(d.tarjetas))return;
+    const antes=JSON.stringify(store.get(K.tar,[]));store.set(K.tar,d.tarjetas);if(antes!==JSON.stringify(d.tarjetas)){if(VIEW==="home")home();else if(VIEW==="tarjetas")tarjetasView()}}catch(e){}
+}
+function tarSummary(){const l=tarjetas(),n=l.filter(c=>!tarVista(c.id)).length;return !l.length?"Conéctate a internet para cargarlas":n?plural(n,"tema")+" por ver · siete tarjetas y una lámina cada uno":"Todas vistas · "+plural(l.length,"tema")}
+function tarjetasView(){
+  VIEW="tarjetas";stopTick();stopSpeak();const l=tarjetas(),flojas=new Set(weakTopics(2).map(w=>w.s)),vid=clases().length;
+  const F=[["nuevas","Por ver"],["reforzar","Para reforzar"],["todas","Todas"],...Object.keys(AREAS).filter(a=>l.some(c=>c.area==a)).map(a=>[a,AREAS[a].n.split(",")[0].split(" (")[0]])];
+  const s=l.filter(c=>TAF==="nuevas"?!tarVista(c.id):TAF==="reforzar"?flojas.has(c.sub):TAF==="todas"?true:c.area==TAF);
+  const nada=!l.length?"Todavía no se cargan las tarjetas. Conéctate a internet y vuelve a entrar.":TAF==="nuevas"?"Ya viste todas. Las nuevas aparecerán aquí.":"Aún no hay tarjetas de tus subáreas débiles, o falta que respondas más preguntas.";
+  app().innerHTML=`<header class="top"><button class="ic" onclick="home()" aria-label="Volver">‹</button><div class="mid"><div class="kicker">Una duda, siete tarjetas</div><b>Tarjetas visuales</b></div></header>
+  <main class="wrap"><div class="chips">${F.map(([k,n])=>`<button class="btn ${TAF===k?"pri":""}" aria-pressed="${TAF===k}" onclick="TAF='${k}';tarjetasView()">${esc(n)}</button>`).join("")}</div>
+  ${s.length?s.map(c=>`<button class="tile cl tj" onclick="tarjetaView('${c.id}')"><img alt="" loading="lazy" src="${esc(tarBase()+"img/"+c.id)}-mini.png" onerror="this.style.visibility='hidden'"><span><span class="tt">${esc(c.tema)}</span><span class="ds">${esc(c.sub)}${tarVista(c.id)?" · ✓ Vista":""}</span></span></button>`).join(""):`<div class="card">${nada}</div>`}
+  ${vid?`<button class="btn" style="width:100%;margin-top:6px" onclick="CLF='todas';clasesView()">Videos anteriores (${vid})</button>`:""}</main>`;window.scrollTo(0,0);
+}
+async function tarjetaView(id){
+  const c=tarjetas().find(x=>x.id===id);if(!c)return tarjetasView();VIEW="tarjeta";stopTick();stopSpeak();TJ={c,i:0,ver:false,d:null};tarPinta();
+  try{const r=await fetch(tarBase()+"datos/"+id+".json");if(!r.ok)throw 0;const d=await r.json();if(!TJ||TJ.c.id!==id)return;TJ.d=d.pasos}catch(e){if(TJ&&TJ.c.id===id)TJ.mal=true}
+  if(VIEW==="tarjeta"&&TJ.c.id===id)tarPinta();
+}
+const tarTx=s=>esc(s).replace(/\*([^*]+)\*/g,"<strong>$1</strong>");
+function tarIr(i){if(!TJ||!TJ.d||i<0||i>7)return;TJ.i=i;TJ.ver=false;if(i>=6){const v=store.get(K.vis,{});if(!v["t-"+TJ.c.id]){v["t-"+TJ.c.id]=Date.now();store.set(K.vis,v)}}tarPinta()}
+function tarPinta(){
+  const {c,i,d}=TJ,img=q=>esc(tarBase()+"img/"+c.id+"-"+q+".png"),top=`<header class="top"><button class="ic" onclick="tarjetasView()" aria-label="Volver a las tarjetas">‹</button><div class="mid"><div class="kicker">${esc(c.sub)}</div><b>${esc(c.tema)}</b></div></header>`;
+  if(!d){app().innerHTML=top+`<main class="wrap"><div class="card">${TJ.mal?"No se pudieron cargar estas tarjetas. Necesitas conexión a internet la primera vez.":"Cargando…"}</div></main>`;return}
+  const pts=`<div class="tpts" role="group" aria-label="Tarjetas">${[0,1,2,3,4,5,6,7].map(k=>`<button class="${k===i?"on":k<i?"ya":""}" aria-label="${k<7?"Tarjeta "+(k+1)+": "+esc(d[k].p):"Lámina resumen"}" ${k===i?'aria-current="step"':""} onclick="tarIr(${k})"></button>`).join("")}</div>`;
+  let cu;
+  if(i===7)cu=`<div class="tstep">Lámina resumen</div><h2 class="tt2">Todo el tema en una sola imagen</h2><img class="tlam" src="${img("lamina")}" alt="Lámina resumen: ${d.map(x=>esc(x.c.replace(/\*/g,"").replace("||"," "))).join(" ")}"><p class="muted" style="font-size:13.5px;text-align:center">Mantén presionada la imagen para guardarla en tu teléfono.</p>`;
+  else{const x=d[i],[q,a]=x.c.split("||"),tapa=a&&!TJ.ver;
+    cu=`<div class="tstep">${i+1}. ${esc(x.p)}</div><h2 class="tt2">${esc(x.t)}</h2>${tapa?`<div class="tpien"><small>Piensa antes de tocar</small><p>${tarTx(q)}</p><button class="btn" onclick="TJ.ver=true;tarPinta()">Ver la respuesta y qué la cambia</button></div>`
+      :`<img class="timg" src="${/^data:image\/png;base64,[\w+/=]+$/.test(x.g)?x.g:""}" alt="Dibujo de la tarjeta: ${esc(x.t)}"><p class="tcla">${tarTx(a||q)}</p><details class="art"><summary>El maestro te lo explica</summary>${x.x.map(v=>`<p>${tarTx(v)}</p>`).join("")}</details>`}`}
+  const n=bank().filter(q=>q.a==c.area&&q.s===c.sub).length;
+  app().innerHTML=top+`<main class="wrap" id="tj">${pts}${cu}</main><footer class="bar"><button class="btn" onclick="tarIr(${i-1})" ${i?"":"disabled"}>Anterior</button>${i<7?`<button class="btn pri" onclick="tarIr(${i+1})">${i===6?"Ver la lámina":"Siguiente"}</button>`:n?`<button class="btn pri" onclick="startTopic(${c.area},'${esc(c.sub)}')">Practicar</button>`:""}</footer>`;window.scrollTo(0,0);
+  const z=document.getElementById("tj");let x0=null,y0=0;
+  z.addEventListener("touchstart",e=>{x0=e.touches.length===1?e.touches[0].clientX:null;y0=e.touches[0].clientY},{passive:true});
+  z.addEventListener("touchend",e=>{if(x0===null)return;const t=e.changedTouches[0],dx=t.clientX-x0;if(Math.abs(dx)>60&&Math.abs(dx)>2*Math.abs(t.clientY-y0))tarIr(i+(dx<0?1:-1))},{passive:true});
+}
+addEventListener("keydown",e=>{if(VIEW!=="tarjeta"||!TJ||e.target.closest("input,textarea"))return;if(e.key==="ArrowRight")tarIr(TJ.i+1);else if(e.key==="ArrowLeft")tarIr(TJ.i-1)});
+/* ---------- VIDEOS ANTERIORES (archivo) ----------
    Índice en videos/clases.json (se pide a la red y se guarda la última copia). Los videos se ven en línea. */
 const CLS_WEB="https://cljg100781.github.io/entrenamiento-complexivo/videos/";
 let CLF="nuevas";
 const clsBase=()=>ENC?new URL("videos/",document.baseURI).href:isWeb()?new URL("videos/",location.href).href:CLS_WEB;
 const clsOk=c=>c&&/^[\w-]+$/.test(c.id)&&AREAS[c.area]&&typeof c.tema==="string";
-function clases(){return store.get(K.cls,[]).filter(clsOk).sort((x,y)=>x.fecha<y.fecha?1:x.fecha>y.fecha?-1:x.id<y.id?-1:1)}
+function clases(){const t=new Set(tarjetas().map(x=>x.id));return store.get(K.cls,[]).filter(clsOk).filter(c=>!t.has(c.id.replace("pastilla-",""))).sort((x,y)=>x.fecha<y.fecha?1:x.fecha>y.fecha?-1:x.id<y.id?-1:1)}
 async function syncClases(){
   try{const r=await fetch(clsBase()+"clases.json"+(ENC?"":"?t="+Date.now()),{cache:"no-store"});if(!r.ok)return;const d=await r.json();if(!Array.isArray(d.clases))return;
     const antes=JSON.stringify(store.get(K.cls,[]));store.set(K.cls,d.clases);if(antes!==JSON.stringify(d.clases)){if(VIEW==="home")home();else if(VIEW==="clases")clasesView()}}catch(e){}
@@ -514,7 +564,7 @@ function clasesView(){
   const F=[["nuevas","Por ver"],["reforzar","Para reforzar"],["todas","Todas"],...Object.keys(AREAS).filter(a=>l.some(c=>c.area==a)).map(a=>[a,AREAS[a].n.split(",")[0].split(" (")[0]])];
   const s=l.filter(c=>CLF==="nuevas"?!v[c.id]:CLF==="reforzar"?flojas.has(c.sub):CLF==="todas"?true:c.area==CLF);
   const nada=!l.length?"Todavía no se cargan las clases. Conéctate a internet y vuelve a entrar.":CLF==="nuevas"?"Ya viste todas. Las nuevas aparecerán aquí.":CLF==="reforzar"?"Aún no hay clases de tus subáreas débiles, o falta que respondas más preguntas.":"No hay clases en este grupo.";
-  app().innerHTML=`<header class="top"><button class="ic" onclick="home()" aria-label="Volver">‹</button><div class="mid"><div class="kicker">Explicaciones cortas</div><b>Clases en video</b></div></header>
+  app().innerHTML=`<header class="top"><button class="ic" onclick="tarjetasView()" aria-label="Volver a las tarjetas">‹</button><div class="mid"><div class="kicker">Archivo</div><b>Videos anteriores</b></div></header>
   <main class="wrap"><div class="chips">${F.map(([k,n])=>`<button class="btn ${CLF===k?"pri":""}" aria-pressed="${CLF===k}" onclick="CLF='${k}';clasesView()">${esc(n)}</button>`).join("")}</div>
   ${s.length?s.map(claseRow).join(""):`<div class="card">${nada}</div>`}</main>`;window.scrollTo(0,0);
 }
@@ -876,7 +926,7 @@ function diagView(){
   let tn=0,tms=0;for(const id in QS){if(QS[id][2]){tn+=QS[id][0];tms+=QS[id][2]}}
   app().innerHTML=head+`<main class="wrap">
   <button class="btn pri" style="width:100%;margin:0 0 14px" onclick="copiarDiag()">Copiar mi diagnóstico para Claude</button>${ENC?`<p class="muted" style="font-size:13.5px;margin:-6px 0 14px;line-height:1.5">No necesitas copiarlo: tus clases diarias ya lo leen desde aquí.</p>`:""}
-  <div class="card"><h3>Subáreas para reforzar</h3>${WEAK.length?WEAK.slice(0,6).map((w,i)=>`<div class="task"><span>${esc(w.s)}<small>${esc(AREAS[w.a].n)} · ${Math.round(w.acc*100)} % en ${plural(w.n,"respuesta")}</small></span>${clases().some(c=>c.sub===w.s)?`<button onclick="claseView('${clases().find(c=>c.sub===w.s).id}')">Ver clase</button>`:""}<button onclick="startWeak(${i})">Practicar</button></div>`).join(""):`<p class="muted" style="margin:0;font-size:14px">Ninguna subárea por debajo del 75 % con al menos dos respuestas. ¡Bien!</p>`}</div>
+  <div class="card"><h3>Subáreas para reforzar</h3>${WEAK.length?WEAK.slice(0,6).map((w,i)=>`<div class="task"><span>${esc(w.s)}<small>${esc(AREAS[w.a].n)} · ${Math.round(w.acc*100)} % en ${plural(w.n,"respuesta")}</small></span>${tarjetas().some(c=>c.sub===w.s)?`<button onclick="tarjetaView('${(tarjetas().find(c=>c.sub===w.s&&!store.get(K.vis,{})["t-"+c.id])||tarjetas().find(c=>c.sub===w.s)).id}')">Ver tarjetas</button>`:""}<button onclick="startWeak(${i})">Practicar</button></div>`).join(""):`<p class="muted" style="margin:0;font-size:14px">Ninguna subárea por debajo del 75 % con al menos dos respuestas. ¡Bien!</p>`}</div>
   ${weakTem.length?`<div class="card"><h3>Temas puntuales que fallas</h3>${weakTem.map(x=>`<div class="pk"><span>${esc(x.t)}<br><small class="muted">${esc(x.s)}</small></span><b style="color:var(--bad)">${x.ok}/${x.n}</b></div>`).join("")}</div>`:""}
   ${causasCard()}
   ${tn?`<div class="card"><h3>Ritmo general</h3><p class="muted" style="font-size:14px;margin:0">Promedio de <b>${mmss(tms/tn)}</b> por pregunta en ${plural(tn,"respuesta")} cronometrada${tn===1?"":"s"} · objetivo ${mmss(PACE)}.</p></div>`:""}
@@ -909,7 +959,7 @@ async function doBackup(share){
 function restoreFile(inp){const f=inp.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{let d;try{d=JSON.parse(String(r.result))}catch(e){alert("El archivo no es un respaldo válido.");return}
   if(!d||d.app!=="simulador-complexivo-ute"||typeof d.datos!=="object"){alert("Este archivo no es un respaldo del Simulador Complexivo.");return}
   const n=(d.datos[K.hist]||[]).length;confirmar(`Respaldo del ${new Date(d.fecha).toLocaleString("es-EC",{dateStyle:"medium",timeStyle:"short"})} con ${plural(n,"evaluación","evaluaciones")}. ¿Reemplazar tu progreso actual?`,()=>{
-  for(const k of Object.values(K)){if(ENC&&(k===K.remote||k===K.packs||k===K.cls||k===K.src))continue;store.set(k,k in d.datos?d.datos[k]:null)}store.set(K.bk,Date.now());EX=null;toast("Progreso restaurado.");home()})};r.readAsText(f)}
+  for(const k of Object.values(K)){if(ENC&&(k===K.remote||k===K.packs||k===K.cls||k===K.tar||k===K.src))continue;store.set(k,k in d.datos?d.datos[k]:null)}store.set(K.bk,Date.now());EX=null;toast("Progreso restaurado.");home()})};r.readAsText(f)}
 
 /* ---------- PROPONER PREGUNTA ---------- */
 function proposeView(){
@@ -969,6 +1019,7 @@ window.addEventListener("popstate",()=>{
   else if(VIEW==="grid")go(0,true);
   else if(VIEW==="caso"||VIEW==="album")casosView();
   else if(VIEW==="clase")clasesView();
+  else if(VIEW==="tarjeta"||VIEW==="clases")tarjetasView();
   else if(VIEW==="review")resultsView(store.get(K.last));
   else if(VIEW==="propose"&&!confirm("¿Salir sin guardar la pregunta?"))return;
   else if(VIEW!=="home")home();
@@ -985,7 +1036,7 @@ if(isWeb()&&"serviceWorker" in navigator){navigator.serviceWorker.register("sw.j
 
 home();
 setTimeout(()=>sync(false),800);
-syncClases();addEventListener("online",syncClases);
+syncClases();syncTarjetas();addEventListener("online",()=>{syncClases();syncTarjetas()});
 nubeInicia();addEventListener("online",()=>nubeProg(500));document.addEventListener("visibilitychange",()=>{if(document.hidden)nubeSube()});
 </script>
 </body>
