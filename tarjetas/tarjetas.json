@@ -159,6 +159,46 @@
    "area": 3,
    "sub": "Derecho Procesal (COGEP)",
    "fecha": "2026-12-30"
+  },
+  {
+   "id": "2026-12-31-1-instruccion-fiscal",
+   "tema": "¿Cuánto tiempo tiene el fiscal para investigar después de formular cargos?",
+   "figura": "Duración de la instrucción fiscal",
+   "area": 2,
+   "sub": "Derecho Procesal Penal",
+   "fecha": "2026-12-31"
+  },
+  {
+   "id": "2026-12-31-2-obligaciones-solidarias",
+   "tema": "Firmamos cuatro la deuda: ¿me la pueden cobrar toda a mí?",
+   "figura": "Obligaciones solidarias",
+   "area": 4,
+   "sub": "Obligaciones y Contratos",
+   "fecha": "2026-12-31"
+  },
+  {
+   "id": "2026-12-31-3-recurso-de-casacion",
+   "tema": "Perdí dos veces: ¿la Corte Nacional puede volver a revisar las pruebas?",
+   "figura": "Recurso de casación civil",
+   "area": 3,
+   "sub": "Derecho Procesal (COGEP)",
+   "fecha": "2026-12-31"
+  },
+  {
+   "id": "2026-12-31-4-derecho-de-representacion",
+   "tema": "Mi madre murió antes que mi abuelo: ¿heredo de él?",
+   "figura": "Derecho de representación en la sucesión sin testamento",
+   "area": 4,
+   "sub": "Sucesiones",
+   "fecha": "2026-12-31"
+  },
+  {
+   "id": "2026-12-31-5-sarayaku-y-otros-casos",
+   "tema": "¿Qué resolvió la Corte Interamericana en los casos contra el Ecuador?",
+   "figura": "Sarayaku, Suárez Rosero y Camba Campos",
+   "area": 1,
+   "sub": "Derechos Humanos",
+   "fecha": "2026-12-31"
   }
  ]
 }
