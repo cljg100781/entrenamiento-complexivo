@@ -199,6 +199,46 @@
    "area": 1,
    "sub": "Derechos Humanos",
    "fecha": "2026-12-31"
+  },
+  {
+   "id": "2027-01-01-1-principio-de-oportunidad",
+   "tema": "La víctima quiere seguir el caso: ¿el fiscal puede pedir que se cierre?",
+   "figura": "Principio de oportunidad",
+   "area": 2,
+   "sub": "Derecho Procesal Penal",
+   "fecha": "2027-01-01"
+  },
+  {
+   "id": "2027-01-01-2-cuarta-de-mejoras",
+   "tema": "¿Puede una madre dejar más a una hija que a sus otros hijos?",
+   "figura": "Legítimas y cuarta de mejoras",
+   "area": 4,
+   "sub": "Sucesiones",
+   "fecha": "2027-01-01"
+  },
+  {
+   "id": "2027-01-01-3-nulidad-del-matrimonio",
+   "tema": "Llevan diez años casados y son hermanos: ¿todavía se puede anular el matrimonio?",
+   "figura": "Nulidad del matrimonio y plazo para pedirla",
+   "area": 4,
+   "sub": "Personas y Familia",
+   "fecha": "2027-01-01"
+  },
+  {
+   "id": "2027-01-01-4-dolo-de-un-tercero",
+   "tema": "Me engañó alguien que no era el vendedor: ¿puedo anular la compra?",
+   "figura": "Dolo de una parte y dolo de un tercero",
+   "area": 4,
+   "sub": "Obligaciones y Contratos",
+   "fecha": "2027-01-01"
+  },
+  {
+   "id": "2027-01-01-5-accion-de-proteccion-y-otra-via",
+   "tema": "Existe otro juicio para mi reclamo: ¿procede la acción de protección?",
+   "figura": "Acción de protección y vía judicial ordinaria",
+   "area": 1,
+   "sub": "Procesal Constitucional",
+   "fecha": "2027-01-01"
   }
  ]
 }
