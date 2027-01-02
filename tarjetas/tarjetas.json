@@ -239,6 +239,46 @@
    "area": 1,
    "sub": "Procesal Constitucional",
    "fecha": "2027-01-01"
+  },
+  {
+   "id": "2027-01-02-1-prision-preventiva",
+   "tema": "El delito es grave: ¿basta eso para ordenar prisión preventiva?",
+   "figura": "Requisitos de la prisión preventiva",
+   "area": 2,
+   "sub": "Derecho Procesal Penal",
+   "fecha": "2027-01-02"
+  },
+  {
+   "id": "2027-01-02-2-revision-penal",
+   "tema": "La condena es firme, pero el informe pericial era falso: ¿se puede corregir?",
+   "figura": "Recurso de revisión penal",
+   "area": 2,
+   "sub": "Derecho Penal (parte general)",
+   "fecha": "2027-01-02"
+  },
+  {
+   "id": "2027-01-02-3-resolucion-por-incumplimiento",
+   "tema": "El comprador no paga: ¿puedo terminar el contrato con una carta?",
+   "figura": "Resolución del contrato por incumplimiento",
+   "area": 4,
+   "sub": "Obligaciones y Contratos",
+   "fecha": "2027-01-02"
+  },
+  {
+   "id": "2027-01-02-4-demanda-tributaria",
+   "tema": "Negaron mi reclamo tributario: ¿cuánto tiempo tengo para demandar?",
+   "figura": "Reclamo administrativo y demanda tributaria",
+   "area": 5,
+   "sub": "Tributario",
+   "fecha": "2027-01-02"
+  },
+  {
+   "id": "2027-01-02-5-tercerias",
+   "tema": "Embargaron una máquina mía por la deuda de otra persona: ¿qué presento?",
+   "figura": "Tercería excluyente y tercería coadyuvante",
+   "area": 3,
+   "sub": "Derecho Procesal (COGEP)",
+   "fecha": "2027-01-02"
   }
  ]
 }
